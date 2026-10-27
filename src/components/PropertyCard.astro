@@ -10,107 +10,116 @@ const isLease = property.dealType === 'lease';
 const isRent = property.dealType === 'rent';
 ---
 
-<div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
-  <!-- Top Image Placeholder with Badges -->
-  <div class="relative h-48 bg-slate-800 flex items-center justify-center overflow-hidden">
-    <!-- Visual Gradient Pattern -->
-    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10"></div>
-    <div class="absolute inset-0 bg-[#0b172a] group-hover:scale-105 transition-transform duration-500 flex items-center justify-center text-slate-600 font-bold text-xs uppercase tracking-wider">
-      <span>{property.propertyType} Space Photo</span>
-    </div>
+<div class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-2xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+  
+  <!-- Image Banner with badges & overlays -->
+  <div class="relative h-56 overflow-hidden bg-slate-900">
+    <img 
+      src={property.imageUrl} 
+      alt={property.title} 
+      loading="lazy" 
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+    />
+    
+    <!-- Gradient shadow -->
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
 
-    <!-- Status Badges -->
-    <div class="absolute top-3 left-3 z-20 flex gap-1.5 flex-wrap">
+    <!-- Top Left Deal Tag -->
+    <div class="absolute top-3 left-3 z-10 flex flex-wrap gap-1.5">
       {property.dealType === 'both' && (
-        <span class="bg-amber-400 text-slate-950 font-black text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+        <span class="bg-amber-400 text-slate-950 font-black text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md">
           Rent & Lease
         </span>
       )}
       {isLease && (
-        <span class="bg-indigo-600 text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+        <span class="bg-blue-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md">
           Long-Term Lease
         </span>
       )}
       {isRent && (
-        <span class="bg-emerald-600 text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+        <span class="bg-emerald-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-md shadow-md">
           11-Mo Rent
         </span>
       )}
-      <span class="bg-slate-900/80 backdrop-blur text-white text-[10px] px-2 py-0.5 rounded">
+      <span class="bg-slate-900/80 backdrop-blur text-slate-200 text-[10px] font-semibold px-2 py-1 rounded-md">
         {property.furnishing}
       </span>
     </div>
 
-    <!-- Verified Badge -->
-    <div class="absolute top-3 right-3 z-20 bg-emerald-500 text-white text-[10px] font-bold px-2 py-0.5 rounded flex items-center gap-1 shadow">
-      ✓ Verified
+    <!-- Verified Badge Top Right -->
+    <div class="absolute top-3 right-3 z-10 bg-emerald-500/90 backdrop-blur text-white text-[10px] font-bold px-2.5 py-1 rounded-md flex items-center gap-1 shadow-md">
+      <span>✓</span> Verified Space
     </div>
 
-    <!-- Location Overlay -->
-    <div class="absolute bottom-3 left-3 right-3 z-20 text-white">
-      <div class="text-[11px] font-medium text-amber-300 flex items-center gap-1">
-        📍 {property.microLocation}, {property.city}
+    <!-- Location at Bottom of Image -->
+    <div class="absolute bottom-3 left-3 right-3 z-10 text-white">
+      <div class="text-xs font-semibold text-amber-300 flex items-center gap-1.5 drop-shadow">
+        <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+        </svg>
+        {property.microLocation}, {property.city}
       </div>
     </div>
   </div>
 
-  <!-- Body Content -->
-  <div class="p-5 flex-grow flex flex-col justify-between">
+  <!-- Content Body -->
+  <div class="p-6 flex-grow flex flex-col justify-between">
     <div>
-      <h4 class="text-base font-bold text-slate-900 mb-2 line-clamp-1 group-hover:text-amber-600 transition-colors">
+      <h3 class="text-lg font-bold text-slate-900 group-hover:text-blue-700 transition-colors leading-snug mb-2 line-clamp-1">
         {property.title}
-      </h4>
+      </h3>
 
-      <p class="text-xs text-slate-500 mb-4 line-clamp-2">
+      <p class="text-xs text-slate-500 line-clamp-2 leading-relaxed mb-5">
         {property.description}
       </p>
 
-      <!-- Key Specs Grid -->
-      <div class="grid grid-cols-2 gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-100 text-xs mb-4">
+      <!-- Key Metrics / Specs Card -->
+      <div class="grid grid-cols-2 gap-2.5 bg-slate-50 p-3 rounded-xl border border-slate-100 text-xs mb-5">
         <div>
-          <span class="text-slate-400 text-[10px] block uppercase font-medium">Area</span>
-          <span class="font-bold text-slate-800">{property.areaSqFt.toLocaleString()} sq.ft</span>
+          <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Carpet Area</span>
+          <span class="font-bold text-slate-900 text-sm">{property.areaSqFt.toLocaleString()} sq.ft</span>
         </div>
         <div>
-          <span class="text-slate-400 text-[10px] block uppercase font-medium">Rate</span>
-          <span class="font-bold text-slate-800">₹{property.ratePerSqFt}/sq.ft</span>
+          <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Rate / Sq.Ft</span>
+          <span class="font-bold text-slate-900 text-sm">₹{property.ratePerSqFt}<span class="text-[10px] text-slate-400 font-normal">/mo</span></span>
         </div>
         <div>
-          <span class="text-slate-400 text-[10px] block uppercase font-medium">Est. Monthly</span>
-          <span class="font-bold text-[#0b172a]">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k/mo</span>
+          <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Approx Monthly</span>
+          <span class="font-bold text-blue-700 text-sm">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k<span class="text-[10px] text-slate-400 font-normal">/mo</span></span>
         </div>
         <div>
-          <span class="text-slate-400 text-[10px] block uppercase font-medium">Lock-In</span>
-          <span class="font-bold text-slate-800">{property.lockInPeriod || 'Flexible'}</span>
+          <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Lock-In Tenure</span>
+          <span class="font-bold text-slate-900 text-sm">{property.lockInPeriod || 'Flexible'}</span>
         </div>
       </div>
 
       <!-- Feature Tags -->
-      <div class="flex flex-wrap gap-1 mb-4">
-        {property.tags.slice(0, 3).map((tag) => (
-          <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-medium">
+      <div class="flex flex-wrap gap-1.5 mb-6">
+        {property.tags.map((tag) => (
+          <span class="text-[10px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded-md font-medium border border-slate-200/50">
             {tag}
           </span>
         ))}
       </div>
     </div>
 
-    <!-- CTAs -->
-    <div class="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2">
+    <!-- Dual Action CTA Buttons -->
+    <div class="pt-4 border-t border-slate-100 grid grid-cols-2 gap-2.5">
       <a 
-        href={`https://wa.me/917989697898?text=I%20am%20interested%20in%20${encodeURIComponent(property.title)}%20(${property.microLocation})`}
+        href={`https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20am%20interested%20in%20visiting%3A%20${encodeURIComponent(property.title)}%20(${property.microLocation})`}
         target="_blank"
         rel="noopener noreferrer"
-        class="bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold py-2 px-2 rounded-lg text-center transition-colors flex items-center justify-center gap-1"
+        class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 px-3 rounded-xl text-center transition-all flex items-center justify-center gap-1.5 shadow-sm hover:shadow"
       >
-        WhatsApp
+        <span class="text-sm">💬</span> WhatsApp
       </a>
       <a 
         href={`/requirement-wizard?property=${encodeURIComponent(property.slug)}`}
-        class="bg-[#0b172a] hover:bg-[#162d54] text-white text-[11px] font-bold py-2 px-2 rounded-lg text-center transition-colors flex items-center justify-center gap-1"
+        class="bg-[#0b172a] hover:bg-[#162d54] text-white font-bold text-xs py-2.5 px-3 rounded-xl text-center transition-all flex items-center justify-center gap-1 shadow-sm hover:shadow"
       >
-        Book Site Visit
+        Schedule Visit →
       </a>
     </div>
+
   </div>
 </div>
