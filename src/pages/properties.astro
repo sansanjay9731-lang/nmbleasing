@@ -1,0 +1,103 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PropertyCard from '../components/PropertyCard.astro';
+import { PROPERTIES, CITIES } from '../data/properties';
+
+const url = new URL(Astro.request.url);
+const dealFilter = url.searchParams.get('deal') || 'all';
+const typeFilter = url.searchParams.get('type') || 'all';
+const cityFilter = url.searchParams.get('city') || 'all';
+const locFilter = url.searchParams.get('loc') || '';
+
+let filtered = PROPERTIES.filter((p) => {
+  if (dealFilter !== 'all' && p.dealType !== dealFilter && p.dealType !== 'both') return false;
+  if (typeFilter !== 'all' && p.propertyType !== typeFilter) return false;
+  if (cityFilter !== 'all' && p.city !== cityFilter) return false;
+  if (locFilter && !p.microLocation.toLowerCase().includes(locFilter.toLowerCase())) return false;
+  return true;
+});
+
+const pageTitle = dealFilter === 'rent' 
+  ? "Commercial Spaces for Rent in Andhra Pradesh | NMB Leasing"
+  : dealFilter === 'lease'
+  ? "Commercial Properties for Long-Term Lease in AP | NMB Leasing"
+  : "Verified Commercial Real Estate for Rent & Lease | NMB Leasing";
+---
+
+<Layout title={pageTitle}>
+  <div class="bg-[#0b172a] text-white py-12 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-xs text-amber-400 font-semibold mb-2 uppercase tracking-widest">
+        {dealFilter === 'rent' ? 'Short-Term Commercial Rent' : dealFilter === 'lease' ? 'Long-Term Commercial Lease' : 'All Listings'}
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-black mb-3">
+        Commercial Properties in Andhra Pradesh
+      </h1>
+      <p class="text-xs text-slate-400 max-w-2xl">
+        Filtered by curated verified status, lease terms, and spatial configurations. Contact our Dwarakanagar advisory desk directly for off-market commercial listings.
+      </p>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    
+    <!-- Filter Bar -->
+    <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-8 flex flex-wrap gap-4 items-center justify-between text-xs">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-slate-700">Filter Intent:</span>
+        <a 
+          href="/properties" 
+          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'all' ? 'bg-[#0b172a] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        >
+          All
+        </a>
+        <a 
+          href="/properties?deal=rent" 
+          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'rent' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        >
+          For Rent (11-Mo)
+        </a>
+        <a 
+          href="/properties?deal=lease" 
+          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'lease' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        >
+          For Lease (3-9 Yrs)
+        </a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-slate-700">Type:</span>
+        <a href="/properties?type=office" class="text-slate-600 hover:text-slate-900 underline">Office</a>
+        <span class="text-slate-300">•</span>
+        <a href="/properties?type=retail" class="text-slate-600 hover:text-slate-900 underline">Retail</a>
+        <span class="text-slate-300">•</span>
+        <a href="/properties?type=warehouse" class="text-slate-600 hover:text-slate-900 underline">Warehouse</a>
+        <span class="text-slate-300">•</span>
+        <a href="/properties?type=land" class="text-slate-600 hover:text-slate-900 underline">Land</a>
+      </div>
+    </div>
+
+    <!-- Results Count -->
+    <div class="text-xs text-slate-500 mb-6 font-semibold">
+      Showing {filtered.length} verified commercial properties matching your parameters
+    </div>
+
+    <!-- Properties Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {filtered.map((prop) => (
+        <PropertyCard property={prop} />
+      ))}
+    </div>
+
+    {filtered.length === 0 && (
+      <div class="text-center py-16 bg-white rounded-2xl border border-slate-200 p-8">
+        <p class="text-base font-bold text-slate-800 mb-2">No exact match found in current public listings.</p>
+        <p class="text-xs text-slate-500 mb-6">We maintain over 500+ private offline listings across Dwarakanagar, MVP Colony, Gajuwaka & Vijayawada.</p>
+        <a href="/requirement-wizard" class="inline-block bg-[#0b172a] text-white font-bold text-xs px-6 py-3 rounded-xl">
+          Submit Your Requirement (We Source in 24 Hrs) →
+        </a>
+      </div>
+    )}
+
+  </div>
+</Layout>

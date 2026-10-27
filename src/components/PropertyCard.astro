@@ -1,0 +1,116 @@
+---
+import type { Property } from '../data/properties';
+
+interface Props {
+  property: Property;
+}
+
+const { property } = Astro.props;
+const isLease = property.dealType === 'lease';
+const isRent = property.dealType === 'rent';
+---
+
+<div class="bg-white rounded-2xl overflow-hidden border border-slate-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col group">
+  <!-- Top Image Placeholder with Badges -->
+  <div class="relative h-48 bg-slate-800 flex items-center justify-center overflow-hidden">
+    <!-- Visual Gradient Pattern -->
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent z-10"></div>
+    <div class="absolute inset-0 bg-[#0b172a] group-hover:scale-105 transition-transform duration-500 flex items-center justify-center text-slate-600 font-bold text-xs uppercase tracking-wider">
+      <span>{property.propertyType} Space Photo</span>
+    </div>
+
+    <!-- Status Badges -->
+    <div class="absolute top-3 left-3 z-20 flex gap-1.5 flex-wrap">
+      {property.dealType === 'both' && (
+        <span class="bg-amber-400 text-slate-950 font-black text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+          Rent & Lease
+        </span>
+      )}
+      {isLease && (
+        <span class="bg-indigo-600 text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+          Long-Term Lease
+        </span>
+      )}
+      {isRent && (
+        <span class="bg-emerald-600 text-white font-bold text-[10px] uppercase px-2.5 py-0.5 rounded shadow">
+          11-Mo Rent
+        </span>
+      )}
+      <span class="bg-slate-900/80 backdrop-blur text-white text-[10px] px-2 py-0.5 rounded">
+        {property.furnishing}
+      </span>
+    </div>
+
+    <!-- Verified Badge -->
+    <div class="absolute top-3 right-3 z-20 bg-emerald-500 text-white text-[10px] font-bold px-2 py-0.5 rounded flex items-center gap-1 shadow">
+      ✓ Verified
+    </div>
+
+    <!-- Location Overlay -->
+    <div class="absolute bottom-3 left-3 right-3 z-20 text-white">
+      <div class="text-[11px] font-medium text-amber-300 flex items-center gap-1">
+        📍 {property.microLocation}, {property.city}
+      </div>
+    </div>
+  </div>
+
+  <!-- Body Content -->
+  <div class="p-5 flex-grow flex flex-col justify-between">
+    <div>
+      <h4 class="text-base font-bold text-slate-900 mb-2 line-clamp-1 group-hover:text-amber-600 transition-colors">
+        {property.title}
+      </h4>
+
+      <p class="text-xs text-slate-500 mb-4 line-clamp-2">
+        {property.description}
+      </p>
+
+      <!-- Key Specs Grid -->
+      <div class="grid grid-cols-2 gap-2 bg-slate-50 p-2.5 rounded-xl border border-slate-100 text-xs mb-4">
+        <div>
+          <span class="text-slate-400 text-[10px] block uppercase font-medium">Area</span>
+          <span class="font-bold text-slate-800">{property.areaSqFt.toLocaleString()} sq.ft</span>
+        </div>
+        <div>
+          <span class="text-slate-400 text-[10px] block uppercase font-medium">Rate</span>
+          <span class="font-bold text-slate-800">₹{property.ratePerSqFt}/sq.ft</span>
+        </div>
+        <div>
+          <span class="text-slate-400 text-[10px] block uppercase font-medium">Est. Monthly</span>
+          <span class="font-bold text-[#0b172a]">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k/mo</span>
+        </div>
+        <div>
+          <span class="text-slate-400 text-[10px] block uppercase font-medium">Lock-In</span>
+          <span class="font-bold text-slate-800">{property.lockInPeriod || 'Flexible'}</span>
+        </div>
+      </div>
+
+      <!-- Feature Tags -->
+      <div class="flex flex-wrap gap-1 mb-4">
+        {property.tags.slice(0, 3).map((tag) => (
+          <span class="text-[10px] bg-slate-100 text-slate-600 px-2 py-0.5 rounded font-medium">
+            {tag}
+          </span>
+        ))}
+      </div>
+    </div>
+
+    <!-- CTAs -->
+    <div class="pt-3 border-t border-slate-100 grid grid-cols-2 gap-2">
+      <a 
+        href={`https://wa.me/917989697898?text=I%20am%20interested%20in%20${encodeURIComponent(property.title)}%20(${property.microLocation})`}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold py-2 px-2 rounded-lg text-center transition-colors flex items-center justify-center gap-1"
+      >
+        WhatsApp
+      </a>
+      <a 
+        href={`/requirement-wizard?property=${encodeURIComponent(property.slug)}`}
+        class="bg-[#0b172a] hover:bg-[#162d54] text-white text-[11px] font-bold py-2 px-2 rounded-lg text-center transition-colors flex items-center justify-center gap-1"
+      >
+        Book Site Visit
+      </a>
+    </div>
+  </div>
+</div>

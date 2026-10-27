@@ -1,0 +1,228 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+  dealType?: 'rent' | 'lease' | 'all';
+  canonicalUrl?: string;
+}
+
+const {
+  title = "NMB Leasing Solutions | Commercial Property for Rent & Lease in AP",
+  description = "Andhra Pradesh's premier commercial real estate firm with 10+ years of local expertise. Verified office spaces, retail showrooms, warehouses & commercial land for rent and lease across Vizag & Vijayawada.",
+  canonicalUrl = Astro.url.href
+} = Astro.props;
+
+const PHONE = "+91 79896 97898";
+const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20am%20looking%20for%20a%20commercial%20space.";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="NMB Leasing Solutions" />
+
+    <!-- LocalBusiness & RealEstateAgency Schema -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "NMB Leasing Solutions",
+      "image": "https://nmbleasingsolutions.com/og-image.jpg",
+      "telephone": "+91 79896 97898",
+      "email": "nmbrentals1248@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "#47-7-44/3, 204, 1st Floor, Sridevi Nilayam, 4th Lane, Dwarakanagar",
+        "addressLocality": "Visakhapatnam",
+        "addressRegion": "Andhra Pradesh",
+        "postalCode": "530016",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.7288,
+        "longitude": 83.3088
+      },
+      "url": "https://nmbleasingsolutions.com",
+      "priceRange": "₹₹ - ₹₹₹₹",
+      "areaServed": ["Visakhapatnam", "Vijayawada", "Gajuwaka", "Rajahmundry", "Kakinada", "Srikakulam"]
+    })} />
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col font-sans">
+    
+    <!-- Top Announcement / Trust Banner -->
+    <header class="bg-[#0b172a] text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+      <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+        <div class="flex items-center gap-4">
+          <span class="inline-flex items-center gap-1.5 text-amber-400 font-medium">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            10+ Years Serving AP Commercial Spaces
+          </span>
+          <span class="hidden md:inline text-slate-500">|</span>
+          <span class="hidden md:inline text-slate-400">HQ: Dwarakanagar, Visakhapatnam</span>
+        </div>
+        <div class="flex items-center gap-4 ml-auto">
+          <a href={`tel:${PHONE.replace(/\s+/g, '')}`} class="hover:text-amber-400 transition-colors font-medium">
+            📞 {PHONE}
+          </a>
+          <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-500 text-white px-2.5 py-0.5 rounded text-[11px] font-semibold transition-colors">
+            WhatsApp Live
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Navigation Bar -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur shadow-sm border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+        
+        <!-- Logo -->
+        <a href="/" class="flex flex-col">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl font-black tracking-tight text-[#0b172a]">NMB</span>
+            <span class="text-xs uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-900 font-bold">Leasing</span>
+          </div>
+          <span class="text-[11px] text-slate-500 font-medium tracking-tight">Commercial Property Solutions · AP</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <div class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700">
+          <div class="relative group py-2">
+            <button class="flex items-center gap-1 hover:text-[#0b172a] transition-colors">
+              Property Types <span class="text-xs">▼</span>
+            </button>
+            <div class="absolute left-0 top-full hidden group-hover:block bg-white shadow-xl rounded-xl border border-slate-100 p-3 w-64">
+              <a href="/properties?type=office" class="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-800">
+                <div class="font-bold text-xs text-[#0b172a]">Office Spaces</div>
+                <div class="text-[11px] text-slate-500">Plug & Play, Bare Shell, Tech Parks</div>
+              </a>
+              <a href="/properties?type=retail" class="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-800">
+                <div class="font-bold text-xs text-[#0b172a]">Retail & Showrooms</div>
+                <div class="text-[11px] text-slate-500">Main Road Frontage & High Footfall</div>
+              </a>
+              <a href="/properties?type=warehouse" class="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-800">
+                <div class="font-bold text-xs text-[#0b172a]">Warehouses & Godowns</div>
+                <div class="text-[11px] text-slate-500">NH-16 connected industrial hubs</div>
+              </a>
+              <a href="/properties?type=land" class="block px-3 py-2 rounded-lg hover:bg-slate-50 text-slate-800">
+                <div class="font-bold text-xs text-[#0b172a]">Commercial Land / Plots</div>
+                <div class="text-[11px] text-slate-500">Highways, Yards & Build-to-Suit</div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Dual Intent Nav -->
+          <a href="/properties?deal=rent" class="hover:text-amber-600 transition-colors">
+            For Rent (Short Term)
+          </a>
+          <a href="/properties?deal=lease" class="hover:text-amber-600 transition-colors">
+            For Lease (Long Term)
+          </a>
+          <a href="/compare-rent-vs-lease" class="text-xs bg-slate-100 text-slate-800 px-3 py-1.5 rounded-full font-bold hover:bg-amber-100 hover:text-amber-900 transition-colors">
+            ⚖️ Rent vs Lease Guide
+          </a>
+          <a href="/locations" class="hover:text-[#0b172a] transition-colors">
+            Cities & Localities
+          </a>
+        </div>
+
+        <!-- Action CTAs -->
+        <div class="flex items-center gap-3">
+          <a href="/list-your-property" class="text-xs font-bold text-slate-700 hover:text-[#0b172a] hidden sm:inline-block px-3 py-2 rounded-lg border border-slate-300 hover:bg-slate-50">
+            List Free (Owners)
+          </a>
+          <a href="/requirement-wizard" class="bg-[#0b172a] hover:bg-[#162d54] text-white text-xs font-bold px-4 py-2.5 rounded-lg shadow-md transition-all hover:shadow-lg">
+            Find Space Free →
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Page Content Slot -->
+    <main class="flex-grow">
+      <slot />
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="bg-[#070e1b] text-slate-400 text-sm mt-20 border-t border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 py-14 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10">
+        
+        <div>
+          <div class="flex items-center gap-2 mb-4">
+            <span class="text-2xl font-black tracking-tight text-white">NMB</span>
+            <span class="text-xs uppercase tracking-widest px-2 py-0.5 rounded bg-amber-400 text-slate-900 font-bold">Leasing</span>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed mb-4">
+            Andhra Pradesh's verified commercial real estate agency. Bridging businesses with premium commercial offices, retail shops, industrial sheds, and godowns.
+          </p>
+          <div class="text-xs text-slate-400 space-y-1">
+            <p><strong class="text-slate-200">Phone:</strong> {PHONE}</p>
+            <p><strong class="text-slate-200">Email:</strong> nmbrentals1248@gmail.com</p>
+            <p><strong class="text-slate-200">Address:</strong> #47-7-44/3, 204, 1st Floor, Sridevi Nilayam, 4th Lane, Dwarakanagar, Visakhapatnam – 530016</p>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Commercial Solutions</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/properties?type=office&deal=rent" class="hover:text-amber-400">Office Spaces for Rent (11-Month)</a></li>
+            <li><a href="/properties?type=office&deal=lease" class="hover:text-amber-400">Corporate Offices for Long Lease (3-9 Yrs)</a></li>
+            <li><a href="/properties?type=retail&deal=lease" class="hover:text-amber-400">Retail Showrooms & Commercial Shops</a></li>
+            <li><a href="/properties?type=warehouse&deal=lease" class="hover:text-amber-400">Warehouses & Industrial Sheds (NH-16)</a></li>
+            <li><a href="/properties?type=land" class="hover:text-amber-400">Commercial Plots & Yards</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Prime Localities</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="/properties?city=Visakhapatnam&loc=Dwarakanagar" class="hover:text-amber-400">Dwarakanagar Commercial Core</a></li>
+            <li><a href="/properties?city=Visakhapatnam&loc=Siripuram" class="hover:text-amber-400">Siripuram & VIP Road</a></li>
+            <li><a href="/properties?city=Visakhapatnam&loc=Madhurawada" class="hover:text-amber-400">Madhurawada IT & Tech Corridor</a></li>
+            <li><a href="/properties?city=Visakhapatnam&loc=Gajuwaka" class="hover:text-amber-400">Gajuwaka & Autonagar Industrial</a></li>
+            <li><a href="/properties?city=Vijayawada" class="hover:text-amber-400">Vijayawada (Benz Circle & MG Road)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white text-sm font-bold uppercase tracking-wider mb-4">Property Owners & Quick Links</h4>
+          <p class="text-xs text-slate-400 mb-3">Have a commercial space in AP? Reach 1000+ verified corporate tenants looking for space.</p>
+          <a href="/list-your-property" class="inline-block bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs px-4 py-2.5 rounded-lg mb-4">
+            List Your Property For Free →
+          </a>
+          <ul class="space-y-1 text-xs">
+            <li><a href="/compare-rent-vs-lease" class="hover:text-amber-400">Understanding Rent vs Lease in AP</a></li>
+            <li><a href="/requirement-wizard" class="hover:text-amber-400">Find Space Requirement Wizard</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
+        <p>© {new Date().getFullYear()} NMB Leasing Solutions. All rights reserved. Visakhapatnam, Andhra Pradesh, India.</p>
+      </div>
+    </footer>
+
+    <!-- Fixed Floating WhatsApp Button -->
+    <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-white p-3.5 rounded-full shadow-2xl flex items-center gap-2 group transition-all hover:scale-105" aria-label="Chat on WhatsApp">
+      <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+      </svg>
+      <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-bold pr-1">
+        Chat with Commercial Agent
+      </span>
+    </a>
+
+  </body>
+</html>

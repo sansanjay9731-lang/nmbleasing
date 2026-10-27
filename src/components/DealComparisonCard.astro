@@ -1,0 +1,70 @@
+---
+interface Props {
+  dealType: 'rent' | 'lease';
+  title: string;
+  subtitle: string;
+  badge: string;
+  tenure: string;
+  deposit: string;
+  legalDoc: string;
+  bestFor: string;
+  href: string;
+}
+
+const { dealType, title, subtitle, badge, tenure, deposit, legalDoc, bestFor, href } = Astro.props;
+const isLease = dealType === 'lease';
+---
+
+<div class={`rounded-2xl p-6 sm:p-8 border transition-all ${
+  isLease 
+    ? 'bg-gradient-to-br from-[#0c1c38] to-[#081224] text-white border-amber-500/30 shadow-xl' 
+    : 'bg-white text-slate-900 border-slate-200 shadow-lg'
+}`}>
+  <div class="flex items-center justify-between gap-4 mb-4">
+    <span class={`text-[11px] font-black tracking-wider uppercase px-3 py-1 rounded-full ${
+      isLease ? 'bg-amber-400 text-slate-950' : 'bg-blue-100 text-blue-900'
+    }`}>
+      {badge}
+    </span>
+    <span class="text-xs font-semibold text-slate-400">
+      {isLease ? 'Strategic Asset Placement' : 'Fast Move-In Ready'}
+    </span>
+  </div>
+
+  <h3 class={`text-2xl font-black mb-2 ${isLease ? 'text-white' : 'text-slate-900'}`}>
+    {title}
+  </h3>
+  <p class={`text-sm mb-6 ${isLease ? 'text-slate-300' : 'text-slate-600'}`}>
+    {subtitle}
+  </p>
+
+  <div class="space-y-3 py-4 border-y border-slate-700/40 text-xs mb-6">
+    <div class="flex justify-between items-center">
+      <span class={isLease ? 'text-slate-400' : 'text-slate-500'}>Typical Tenure:</span>
+      <span class="font-bold">{tenure}</span>
+    </div>
+    <div class="flex justify-between items-center">
+      <span class={isLease ? 'text-slate-400' : 'text-slate-500'}>Security Deposit:</span>
+      <span class="font-bold">{deposit}</span>
+    </div>
+    <div class="flex justify-between items-center">
+      <span class={isLease ? 'text-slate-400' : 'text-slate-500'}>Agreement Type:</span>
+      <span class="font-bold">{legalDoc}</span>
+    </div>
+    <div class="flex justify-between items-center">
+      <span class={isLease ? 'text-slate-400' : 'text-slate-500'}>Best Suited For:</span>
+      <span class="font-bold">{bestFor}</span>
+    </div>
+  </div>
+
+  <a 
+    href={href} 
+    class={`block w-full text-center text-xs font-bold py-3.5 px-4 rounded-xl transition-all shadow-md ${
+      isLease 
+        ? 'bg-amber-400 hover:bg-amber-300 text-slate-950 font-black hover:shadow-amber-500/20' 
+        : 'bg-[#0b172a] hover:bg-[#162d54] text-white'
+    }`}
+  >
+    Browse {title} Properties →
+  </a>
+</div>
