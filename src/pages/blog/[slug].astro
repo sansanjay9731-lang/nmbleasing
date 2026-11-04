@@ -1,0 +1,272 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { BLOG_POSTS, type BlogPost } from '../../data/blogs';
+
+export function getStaticPaths() {
+  return BLOG_POSTS.map((post) => ({
+    params: { slug: post.slug },
+    props: { post },
+  }));
+}
+
+interface Props {
+  post: BlogPost;
+}
+
+const { post } = Astro.props;
+
+// Contextual WhatsApp pre-filled enquiry message
+const whatsappMsg = encodeURIComponent(
+  `Hello NMB Leasing Solutions, I read your article on "${post.title}".\nI am looking for commercial space in this area. Please share available options and rates.`
+);
+const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMsg}`;
+
+// Related posts
+const relatedPosts = BLOG_POSTS
+  .filter((p) => p.slug !== post.slug && (p.category === post.category || p.intent === post.intent))
+  .slice(0, 3);
+---
+
+<Layout 
+  title={`${post.metaTitle}`}
+  description={post.metaDescription}
+>
+  <!-- Article Breadcrumb & Header -->
+  <div class="bg-gradient-to-b from-[#030814] via-[#071326] to-[#0d2242] text-white pt-16 pb-20 px-4 border-b border-slate-800">
+    <div class="max-w-4xl mx-auto">
+      
+      <!-- Breadcrumb -->
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-6 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span>/</span>
+        <a href="/blog" class="hover:text-amber-400 transition-colors">Commercial Research</a>
+        <span>/</span>
+        <span class="text-amber-300 line-clamp-1">{post.title}</span>
+      </nav>
+
+      <!-- Category & Intent Badges -->
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="bg-amber-400 text-slate-950 font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+          {post.category}
+        </span>
+        <span class="bg-slate-800/90 border border-slate-700 text-slate-300 font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">
+          Focus: {post.intent} Intent
+        </span>
+        <span class="text-slate-400 text-xs">
+          · {post.readTime}
+        </span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight sm:leading-tight mb-6">
+        {post.title}
+      </h1>
+
+      <!-- Author & Date Strip -->
+      <div class="flex items-center gap-3 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
+        <div class="w-8 h-8 rounded-full bg-amber-400 text-slate-950 font-black flex items-center justify-center text-xs">
+          NMB
+        </div>
+        <div>
+          <div class="font-bold text-white">{post.author}</div>
+          <div class="text-[11px] text-slate-400">Published on {post.date} · Visakhapatnam Advisory Desk</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Main Article Body -->
+  <article class="max-w-4xl mx-auto px-4 py-12">
+    
+    <!-- AEO / GEO QUICK SUMMARY BOX (Engineered for Google AI Overviews, Perplexity & Gemini) -->
+    <div class="bg-gradient-to-br from-amber-50 to-orange-50/40 border-2 border-amber-300/80 rounded-3xl p-6 sm:p-8 mb-12 shadow-sm">
+      <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 mb-2">
+        <span class="text-base">⚡</span>
+        <span>Executive Summary & Key Takeaway (AEO & GEO Insight)</span>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">
+        {post.aeoSummary}
+      </p>
+    </div>
+
+    <!-- Core Markdown / HTML Content -->
+    <div class="prose prose-slate max-w-none prose-headings:font-black prose-headings:text-slate-900 prose-p:text-slate-700 prose-p:leading-relaxed prose-li:text-slate-700 prose-table:text-xs sm:prose-table:text-sm prose-th:bg-slate-100 prose-th:p-3 prose-td:p-3">
+      <Fragment set:html={post.content.replace(/\n/g, '<br />')} />
+    </div>
+
+    <!-- CONTEXTUAL HIGH-CONVERTING WHATSAPP CTA BOX -->
+    <div class="my-14 bg-gradient-to-r from-[#030814] via-[#071326] to-[#0f2240] text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-amber-500/25 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="space-y-2">
+        <div class="inline-flex items-center gap-1.5 text-amber-400 font-bold text-xs uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Verified Commercial Inventory</span>
+        </div>
+        <h3 class="text-xl sm:text-2xl font-black text-white leading-snug">
+          Looking to Rent or Lease in this Corridor?
+        </h3>
+        <p class="text-xs text-slate-300 max-w-md leading-relaxed">
+          Our Dwarakanagar leasing desk maintains verified offline inventory with zero hidden brokerage for direct enterprise tenants.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+        <a 
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-6 rounded-2xl shadow-xl transition-all flex items-center justify-center gap-2 whitespace-nowrap active-press cursor-pointer"
+        >
+          <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+          </svg>
+          <span>Chat on WhatsApp →</span>
+        </a>
+        <a 
+          href="/requirement-wizard" 
+          class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3.5 px-5 rounded-2xl border border-slate-700 text-center whitespace-nowrap active-press"
+        >
+          Submit Requirement
+        </a>
+      </div>
+    </div>
+
+    <!-- STRUCTURED FAQ SECTION (AEO & RICH SNIPPETS) -->
+    {post.faqs && post.faqs.length > 0 && (
+      <section class="my-14 pt-10 border-t border-slate-200">
+        <div class="mb-8">
+          <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+            Frequently Asked Questions
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
+            Common Questions on {post.title}
+          </h2>
+        </div>
+
+        <div class="space-y-4">
+          {post.faqs.map((faq, index) => (
+            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/90 shadow-sm">
+              <h3 class="text-sm sm:text-base font-bold text-slate-900 mb-2 flex items-start gap-2">
+                <span class="text-amber-600 font-extrabold">Q{index + 1}:</span>
+                <span>{faq.question}</span>
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
+                {faq.answer}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <!-- RELATED RESEARCH ARTICLES -->
+    {relatedPosts.length > 0 && (
+      <section class="my-14 pt-10 border-t border-slate-200">
+        <div class="flex justify-between items-end mb-6">
+          <div>
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+              Related Research
+            </span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+              Continue Reading Commercial Insights
+            </h2>
+          </div>
+          <a href="/blog" class="text-xs font-bold text-blue-700 hover:text-blue-900">
+            View All 30 Insights →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          {relatedPosts.map((rel) => (
+            <a 
+              href={`/blog/${rel.slug}`} 
+              class="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
+            >
+              <div>
+                <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mb-2">
+                  {rel.category}
+                </span>
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-blue-800 transition-colors line-clamp-2 mb-2">
+                  {rel.title}
+                </h3>
+                <p class="text-[11px] text-slate-500 line-clamp-2">
+                  {rel.excerpt}
+                </p>
+              </div>
+              <div class="text-[11px] font-bold text-amber-600 mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <span>Read Full Analysis</span>
+                <span>→</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+  </article>
+
+  <!-- SCHEMA.ORG JSON-LD FOR ARTICLE & FAQPAGE (AEO & RICH RESULTS) -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": post.title,
+        "description": post.metaDescription,
+        "author": {
+          "@type": "Organization",
+          "name": "NMB Leasing Solutions",
+          "url": "https://nmbleasingsolutions.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "NMB Leasing Solutions",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://nmbleasingsolutions.com/images/nmb-logo.png"
+          }
+        },
+        "datePublished": post.date,
+        "dateModified": post.date,
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": `https://nmbleasingsolutions.com/blog/${post.slug}`
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": post.faqs.map((f) => ({
+          "@type": "Question",
+          "name": f.question,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.answer
+          }
+        }))
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nmbleasingsolutions.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Blog",
+            "item": "https://nmbleasingsolutions.com/blog"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": post.title,
+            "item": `https://nmbleasingsolutions.com/blog/${post.slug}`
+          }
+        ]
+      }
+    ]
+  })} />
+</Layout>
