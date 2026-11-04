@@ -18,68 +18,84 @@ let filtered = PROPERTIES.filter((p) => {
 });
 
 const pageTitle = dealFilter === 'rent' 
-  ? "Commercial Spaces for Rent in Andhra Pradesh | NMB Leasing"
+  ? "Commercial Spaces for Rent in Andhra Pradesh | NMB Leasing Solutions"
   : dealFilter === 'lease'
-  ? "Commercial Properties for Long-Term Lease in AP | NMB Leasing"
-  : "Verified Commercial Real Estate for Rent & Lease | NMB Leasing";
+  ? "Commercial Properties for Long-Term Lease in AP | NMB Leasing Solutions"
+  : "Verified Commercial Real Estate for Rent & Lease | NMB Leasing Solutions";
 ---
 
 <Layout title={pageTitle}>
-  <div class="bg-[#0b172a] text-white py-12 px-4 border-b border-slate-800">
+  
+  <!-- Header Banner -->
+  <div class="bg-gradient-to-b from-[#030814] to-[#09172d] text-white py-14 px-4 border-b border-slate-800">
     <div class="max-w-7xl mx-auto">
-      <div class="text-xs text-amber-400 font-semibold mb-2 uppercase tracking-widest">
-        {dealFilter === 'rent' ? 'Short-Term Commercial Rent' : dealFilter === 'lease' ? 'Long-Term Commercial Lease' : 'All Listings'}
+      <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-3 uppercase tracking-widest bg-amber-950/60 border border-amber-500/30 px-3 py-1 rounded-full">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        {dealFilter === 'rent' ? 'Short-Term Commercial Rent' : dealFilter === 'lease' ? 'Long-Term Commercial Lease' : 'Direct Verified Inventory'}
       </div>
-      <h1 class="text-3xl sm:text-4xl font-black mb-3">
+      <h1 class="text-3xl sm:text-5xl font-black mb-4">
         Commercial Properties in Andhra Pradesh
       </h1>
-      <p class="text-xs text-slate-400 max-w-2xl">
-        Filtered by curated verified status, lease terms, and spatial configurations. Contact our Dwarakanagar advisory desk directly for off-market commercial listings.
+      <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
+        Curated commercial spaces with verified titles, clear lease agreements, and transparent pricing. Need custom square footage? Contact our advisory desk on WhatsApp for 500+ private listings.
       </p>
     </div>
   </div>
 
   <div class="max-w-7xl mx-auto px-4 py-8">
     
-    <!-- Filter Bar -->
-    <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-8 flex flex-wrap gap-4 items-center justify-between text-xs">
-      <div class="flex items-center gap-2">
-        <span class="font-bold text-slate-700">Filter Intent:</span>
+    <!-- Filter Bar (Optimized for Mobile & Desktop) -->
+    <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/90 shadow-sm mb-8 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-xs">
+      
+      <!-- Deal Intent Chips -->
+      <div class="flex items-center gap-1.5 overflow-x-auto hide-scrollbar w-full md:w-auto pb-1 md:pb-0">
+        <span class="font-bold text-slate-700 mr-1 whitespace-nowrap">Deal:</span>
         <a 
           href="/properties" 
-          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'all' ? 'bg-[#0b172a] text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'all' ? 'bg-[#0b172a] text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
         >
-          All
+          All Deals
         </a>
         <a 
           href="/properties?deal=rent" 
-          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'rent' ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'rent' ? 'bg-emerald-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
         >
           For Rent (11-Mo)
         </a>
         <a 
           href="/properties?deal=lease" 
-          class={`px-3 py-1.5 rounded-lg font-bold ${dealFilter === 'lease' ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'lease' ? 'bg-blue-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
         >
           For Lease (3-9 Yrs)
         </a>
       </div>
 
-      <div class="flex items-center gap-2">
-        <span class="font-bold text-slate-700">Type:</span>
-        <a href="/properties?type=office" class="text-slate-600 hover:text-slate-900 underline">Office</a>
-        <span class="text-slate-300">•</span>
-        <a href="/properties?type=retail" class="text-slate-600 hover:text-slate-900 underline">Retail</a>
-        <span class="text-slate-300">•</span>
-        <a href="/properties?type=warehouse" class="text-slate-600 hover:text-slate-900 underline">Warehouse</a>
-        <span class="text-slate-300">•</span>
-        <a href="/properties?type=land" class="text-slate-600 hover:text-slate-900 underline">Land</a>
+      <!-- Type Filters -->
+      <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar w-full md:w-auto text-xs font-semibold">
+        <span class="font-bold text-slate-700 mr-1 whitespace-nowrap">Category:</span>
+        <a href="/properties?type=office" class="text-slate-600 hover:text-blue-700 px-2 py-1 rounded-lg hover:bg-slate-100 whitespace-nowrap">🏢 Office</a>
+        <a href="/properties?type=retail" class="text-slate-600 hover:text-blue-700 px-2 py-1 rounded-lg hover:bg-slate-100 whitespace-nowrap">🛍️ Retail</a>
+        <a href="/properties?type=warehouse" class="text-slate-600 hover:text-blue-700 px-2 py-1 rounded-lg hover:bg-slate-100 whitespace-nowrap">🏭 Warehouse</a>
+        <a href="/properties?type=land" class="text-slate-600 hover:text-blue-700 px-2 py-1 rounded-lg hover:bg-slate-100 whitespace-nowrap">🏗️ Land</a>
       </div>
+
     </div>
 
-    <!-- Results Count -->
-    <div class="text-xs text-slate-500 mb-6 font-semibold">
-      Showing {filtered.length} verified commercial properties matching your parameters
+    <!-- Results Banner with WhatsApp Help Pill -->
+    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-6 text-xs">
+      <span class="text-slate-500 font-semibold">
+        Showing <strong class="text-slate-900">{filtered.length}</strong> verified commercial properties
+      </span>
+
+      <a 
+        href="https://wa.me/917989697898?text=Hello%20NMB%2C%20I%20am%20browsing%20the%20properties%20catalog%20and%20need%20help%20finding%20a%20commercial%20space."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-emerald-50 text-emerald-800 border border-emerald-300 font-bold px-3 py-1.5 rounded-full flex items-center gap-1.5 hover:bg-emerald-100 transition-colors"
+      >
+        <span>💬 Can't find exact size? Request Offline Listings on WhatsApp</span>
+        <span>→</span>
+      </a>
     </div>
 
     <!-- Properties Grid -->
@@ -89,13 +105,27 @@ const pageTitle = dealFilter === 'rent'
       ))}
     </div>
 
+    <!-- Empty State Funnel -->
     {filtered.length === 0 && (
-      <div class="text-center py-16 bg-white rounded-2xl border border-slate-200 p-8">
-        <p class="text-base font-bold text-slate-800 mb-2">No exact match found in current public listings.</p>
-        <p class="text-xs text-slate-500 mb-6">We maintain over 500+ private offline listings across Dwarakanagar, MVP Colony, Gajuwaka & Vijayawada.</p>
-        <a href="/requirement-wizard" class="inline-block bg-[#0b172a] text-white font-bold text-xs px-6 py-3 rounded-xl">
-          Submit Your Requirement (We Source in 24 Hrs) →
-        </a>
+      <div class="text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 shadow-sm">
+        <div class="text-4xl mb-3">🔍</div>
+        <h3 class="text-lg font-bold text-slate-800 mb-2">No matching public listings for this filter.</h3>
+        <p class="text-xs text-slate-500 max-w-md mx-auto mb-6">
+          We maintain over 500+ private offline commercial listings across Dwarakanagar, MVP Colony, Gajuwaka & Vijayawada not listed publicly to protect tenant confidentiality.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <a 
+            href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20did%20not%20find%20my%20exact%20size%20online.%20Can%20you%20share%20offline%20properties%3F"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-1.5"
+          >
+            <span>💬 Ask Consultant on WhatsApp</span>
+          </a>
+          <a href="/requirement-wizard" class="bg-[#0b172a] text-white font-bold text-xs px-5 py-3 rounded-xl hover:bg-[#162d54] transition-all">
+            Submit Spatial Requirement Form →
+          </a>
+        </div>
       </div>
     )}
 

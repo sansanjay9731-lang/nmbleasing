@@ -2,93 +2,109 @@
 import Layout from '../layouts/Layout.astro';
 import PropertyCard from '../components/PropertyCard.astro';
 import DealComparisonCard from '../components/DealComparisonCard.astro';
-import { PROPERTIES, CITIES, VIZAG_LOCALITIES } from '../data/properties';
+import { PROPERTIES, CITIES, VIZAG_LOCALITIES, TESTIMONIALS } from '../data/properties';
 
 const featuredProperties = PROPERTIES.filter(p => p.featured);
+const officeProperties = PROPERTIES.filter(p => p.propertyType === 'office');
+const retailProperties = PROPERTIES.filter(p => p.propertyType === 'retail');
+const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse');
 ---
 
 <Layout 
-  title="Commercial Property for Rent & Lease in Visakhapatnam & AP | NMB Leasing Solutions"
-  description="Andhra Pradesh's leading commercial real estate agency. 10+ years specializing in verified office spaces, retail showrooms, warehouses & land across Vizag & Vijayawada."
+  title="NMB Leasing Solutions | Commercial Property Consultants Visakhapatnam & AP"
+  description="Verified commercial offices, retail showrooms, logistics warehouses & plots for rent and lease across Visakhapatnam, Vijayawada & AP. 10+ years local market leadership."
 >
 
-  <!-- HERO SECTION: Institutional Visual Weight & Dual-Funnel Search -->
-  <section class="relative bg-gradient-to-b from-[#060d19] via-[#0a1628] to-[#0f213d] text-white pt-20 pb-32 px-4 overflow-hidden">
+  <!-- HERO SECTION: Institutional Prestige + WhatsApp Instant Matcher -->
+  <section class="relative bg-gradient-to-b from-[#030814] via-[#071326] to-[#0c1f3d] text-white pt-16 sm:pt-24 pb-28 px-4 overflow-hidden">
     
-    <!-- Atmospheric subtle grid / glow -->
-    <div class="absolute inset-0 opacity-15 bg-[linear-gradient(to_right,#1f2937_1px,transparent_1px),linear-gradient(to_bottom,#1f2937_1px,transparent_1px)] bg-[size:3rem_3rem] pointer-events-none"></div>
-    <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <!-- Ambient Gold & Radial Lighting Effect matching NMB metallic logo -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-[radial-gradient(ellipse_at_top,rgba(245,158,11,0.18),transparent_65%)] pointer-events-none"></div>
+    <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#334155_1px,transparent_1px),linear-gradient(to_bottom,#334155_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none"></div>
 
     <div class="max-w-7xl mx-auto relative z-10 text-center">
       
-      <!-- Top Trust Pill -->
-      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 text-xs font-semibold text-amber-300 mb-8 backdrop-blur shadow-inner">
+      <!-- Top Trust Pill with NMB Emblem Glow -->
+      <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/80 border border-amber-500/30 text-xs font-semibold text-amber-300 mb-8 backdrop-blur shadow-lg shadow-amber-950/20">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span>10+ Years in Andhra Pradesh Commercial Real Estate</span>
-        <span class="text-slate-600">•</span>
-        <span class="text-slate-300">Dwarakanagar HQ</span>
+        <span class="tracking-wide">Dwarakanagar HQ · 10+ Years Trust · 500+ Housed Enterprises</span>
       </div>
 
-      <!-- Main Headline -->
-      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-5xl mx-auto leading-tight sm:leading-none mb-6">
-        Commercial Spaces for <br class="hidden sm:inline" />
+      <!-- Main Headline with Metallic Gold Accents -->
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight max-w-5xl mx-auto leading-tight sm:leading-none mb-6">
+        Verified Commercial Spaces for <br class="hidden sm:inline" />
         <span class="text-gradient-gold">Rent & Long-Term Lease</span> in AP
       </h1>
 
-      <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto mb-12 font-normal leading-relaxed">
+      <p class="text-sm sm:text-lg text-slate-300 max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
         Connecting startups, corporate enterprises, retail brands, and 3PL logistics with verified physical properties across Visakhapatnam, Vijayawada, and Andhra Pradesh.
       </p>
 
-      <!-- Instant Search Filter Funnel (Desktop & Mobile) -->
-      <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-2xl max-w-4xl mx-auto text-slate-800 border border-slate-100 text-left">
+      <!-- INSTANT WHATSAPP LEAD FUNNEL WIDGET (Zero Friction for Mobile & Desktop) -->
+      <div class="glass-dark rounded-3xl p-5 sm:p-7 shadow-2xl max-w-4xl mx-auto border border-amber-400/25 text-left relative overflow-hidden">
         
-        <div class="flex items-center justify-between mb-3 pb-3 border-b border-slate-100">
-          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Search Direct Commercial Inventory</span>
-          <span class="text-xs font-bold text-emerald-600 flex items-center gap-1">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> 500+ Active Spaces
+        <!-- Subtle Top Glow -->
+        <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-500 via-yellow-300 to-amber-600"></div>
+
+        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4 pb-3 border-b border-slate-700/60">
+          <div>
+            <span class="text-xs font-black uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
+              <span>⚡ 1-Click WhatsApp Property Matcher</span>
+            </span>
+            <span class="text-[11px] text-slate-400">Get 3 handpicked verified options sent to your WhatsApp in 10 minutes</span>
+          </div>
+          <span class="text-[11px] font-bold text-emerald-400 bg-emerald-950/70 border border-emerald-500/30 px-2.5 py-1 rounded-full flex items-center gap-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span> Live Desk Available
           </span>
         </div>
 
-        <form action="/properties" method="GET" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+        <form id="hero-whatsapp-matcher" class="grid grid-cols-1 sm:grid-cols-4 gap-3">
           
           <!-- Intent Selector -->
           <div>
-            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">1. Deal Type</label>
-            <select name="deal" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none">
-              <option value="all">All (Rent & Lease)</option>
-              <option value="rent">Short-Term Rent (11-Mo)</option>
-              <option value="lease">Long-Term Lease (3-9 Yrs)</option>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">1. Deal Intent</label>
+            <select id="hero-deal" class="w-full bg-slate-900/90 border border-slate-700 text-white rounded-xl p-3 text-xs font-bold focus:border-amber-400 focus:outline-none">
+              <option value="Short-Term Rent (11-Mo)">Short-Term Rent (11-Mo)</option>
+              <option value="Long-Term Lease (3-9 Yrs)">Long-Term Lease (3-9 Yrs)</option>
+              <option value="Open to Rent or Lease">Open to Both</option>
             </select>
           </div>
 
-          <!-- Property Class Selector -->
+          <!-- Space Type -->
           <div>
-            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">2. Property Type</label>
-            <select name="type" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none">
-              <option value="all">All Commercial Types</option>
-              <option value="office">Corporate Office / IT Space</option>
-              <option value="retail">Retail Shop / Showroom</option>
-              <option value="warehouse">Warehouse & Godown (NH-16)</option>
-              <option value="land">Commercial Land / Open Yard</option>
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">2. Space Category</label>
+            <select id="hero-type" class="w-full bg-slate-900/90 border border-slate-700 text-white rounded-xl p-3 text-xs font-bold focus:border-amber-400 focus:outline-none">
+              <option value="Corporate Office Floor">Corporate Office / IT</option>
+              <option value="Retail Showroom / Shop">Retail Showroom</option>
+              <option value="Warehouse / PEB Godown">Warehouse & Godown</option>
+              <option value="Commercial Land Parcel">Commercial Plot / Land</option>
             </select>
           </div>
 
-          <!-- Region / City Selector -->
+          <!-- Preferred Locality -->
           <div>
-            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1.5">3. Location</label>
-            <select name="city" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none">
-              <option value="all">All AP Locations</option>
-              {CITIES.map((c) => (
-                <option value={c}>{c}</option>
-              ))}
+            <label class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">3. Prime Corridor</label>
+            <select id="hero-loc" class="w-full bg-slate-900/90 border border-slate-700 text-white rounded-xl p-3 text-xs font-bold focus:border-amber-400 focus:outline-none">
+              <option value="Dwarakanagar Commercial Core">Dwarakanagar, Vizag</option>
+              <option value="Siripuram VIP Boulevard">Siripuram, Vizag</option>
+              <option value="MVP Colony Sector">MVP Colony, Vizag</option>
+              <option value="Madhurawada IT Corridor">Madhurawada, Vizag</option>
+              <option value="Gajuwaka / Autonagar NH-16">Autonagar / Gajuwaka</option>
+              <option value="Vijayawada Benz Circle">Vijayawada Hub</option>
+              <option value="Any Prime AP Location">Any Prime Location</option>
             </select>
           </div>
 
-          <!-- Submit CTA -->
+          <!-- Direct WhatsApp Dispatch Action Button -->
           <div class="flex items-end">
-            <button type="submit" class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3.5 px-4 rounded-xl shadow-md transition-all hover:shadow-amber-500/30 uppercase tracking-wider flex items-center justify-center gap-1.5 cursor-pointer">
-              <span>Search Spaces</span>
-              <span>→</span>
+            <button 
+              type="submit" 
+              class="w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-3 rounded-xl shadow-lg transition-all flex items-center justify-center gap-1.5 cursor-pointer uppercase tracking-wider"
+            >
+              <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+              </svg>
+              <span>Match On WhatsApp</span>
             </button>
           </div>
 
@@ -97,25 +113,25 @@ const featuredProperties = PROPERTIES.filter(p => p.featured);
       </div>
 
       <!-- Trust Counters Row -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 max-w-4xl mx-auto mt-16 pt-10 border-t border-slate-800/80 text-left">
-        <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 backdrop-blur">
-          <div class="text-3xl font-black text-amber-400">10+ Yrs</div>
-          <div class="text-xs text-slate-300 font-semibold mt-1">Local AP Leadership</div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto mt-12 pt-8 border-t border-slate-800/80 text-left">
+        <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
+          <div class="text-2xl sm:text-3xl font-black text-amber-400">10+ Yrs</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">AP Market Leadership</div>
           <div class="text-[10px] text-slate-500">Founded in Visakhapatnam</div>
         </div>
-        <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 backdrop-blur">
-          <div class="text-3xl font-black text-amber-400">1,000+</div>
-          <div class="text-xs text-slate-300 font-semibold mt-1">Curated Spaces</div>
+        <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
+          <div class="text-2xl sm:text-3xl font-black text-amber-400">1,000+</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">Curated Spaces</div>
           <div class="text-[10px] text-slate-500">Strict legal verification</div>
         </div>
-        <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 backdrop-blur">
-          <div class="text-3xl font-black text-amber-400">500+</div>
-          <div class="text-xs text-slate-300 font-semibold mt-1">Housed Businesses</div>
-          <div class="text-[10px] text-slate-500">Startups to MNCs</div>
+        <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
+          <div class="text-2xl sm:text-3xl font-black text-amber-400">500+</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">Enterprises Housed</div>
+          <div class="text-[10px] text-slate-500">Startups to Corporate HQs</div>
         </div>
-        <div class="p-4 rounded-2xl bg-slate-900/40 border border-slate-800 backdrop-blur">
-          <div class="text-3xl font-black text-amber-400">50+</div>
-          <div class="text-xs text-slate-300 font-semibold mt-1">Micro-Markets</div>
+        <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
+          <div class="text-2xl sm:text-3xl font-black text-amber-400">50+</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">Micro-Markets</div>
           <div class="text-[10px] text-slate-500">Across 6 major AP cities</div>
         </div>
       </div>
@@ -123,27 +139,84 @@ const featuredProperties = PROPERTIES.filter(p => p.featured);
     </div>
   </section>
 
+  <!-- INTERACTIVE CAROUSEL: FEATURED FLAGSHIP PROPERTIES -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 sm:-mt-14 relative z-20">
+    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-200">
+      
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-3 mb-6">
+        <div>
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-1">
+            ⭐ Exclusive Portfolio
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
+            Featured Commercial Opportunities
+          </h2>
+        </div>
+        
+        <!-- Carousel Nav Buttons -->
+        <div class="flex items-center gap-2">
+          <span class="text-xs text-slate-500 hidden sm:inline mr-2">Swipe or click to browse</span>
+          <button 
+            id="carousel-prev" 
+            class="p-2.5 rounded-full border border-slate-300 hover:bg-slate-100 text-slate-700 transition-colors cursor-pointer"
+            aria-label="Previous properties"
+          >
+            ←
+          </button>
+          <button 
+            id="carousel-next" 
+            class="p-2.5 rounded-full bg-[#0b172a] hover:bg-[#162d54] text-white transition-colors cursor-pointer"
+            aria-label="Next properties"
+          >
+            →
+          </button>
+        </div>
+      </div>
+
+      <!-- Horizontal Scrollable Snap Carousel -->
+      <div 
+        id="property-carousel" 
+        class="flex gap-6 overflow-x-auto hide-scrollbar snap-carousel pb-4 -mx-2 px-2"
+      >
+        {featuredProperties.map((prop) => (
+          <div class="min-w-[290px] sm:min-w-[360px] max-w-[380px] snap-card flex-shrink-0">
+            <PropertyCard property={prop} />
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+
   <!-- STRATEGY SECTION: DUAL INTENT CARDS (Rent vs Lease) -->
-  <section class="max-w-7xl mx-auto px-4 -mt-16 relative z-20">
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2">Deal Architecture</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-slate-900">Should You Rent or Lease in AP?</h2>
+      <p class="text-xs sm:text-sm text-slate-500 mt-2">
+        We structure both agile short-term arrangements and multi-year institutional registered deeds with full legal protection.
+      </p>
+    </div>
+
     <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
       
       <DealComparisonCard 
         dealType="rent"
-        badge="Short-Term Agility"
+        badge="Agile 11-Month Term"
         title="Commercial Rent"
-        subtitle="Designed for startups, branch pilots, and fast-moving teams seeking minimal capital lock-in."
-        tenure="11 Months (Renewable Leave & License)"
+        subtitle="Engineered for startups, regional branch pilots, and fast-moving teams wanting low security deposits and minimal lock-in."
+        tenure="11 Months (Leave & License)"
         deposit="2 to 3 Months Rent"
-        legalDoc="Leave & License (Notarized / Non-transferable)"
-        bestFor="Plug & play offices, test retail stores, compact storage"
+        legalDoc="Leave & License (Simple Agreement)"
+        bestFor="Plug & play offices, pop-up retail, compact storage"
         href="/properties?deal=rent"
       />
 
       <DealComparisonCard 
         dealType="lease"
-        badge="Strategic Institutional Placement"
+        badge="Institutional 3-9 Year Term"
         title="Commercial Lease"
-        subtitle="Engineered for corporations, retail flagships, and logistics networks requiring multi-year tenure."
+        subtitle="Designed for corporate regional HQs, retail flagship showrooms, and 3PL logistics needing stability and customization rights."
         tenure="3 to 9+ Years (Registered Lease Deed)"
         deposit="6 to 12 Months Rent (Locked)"
         legalDoc="Registered Lease Deed (Transfer of Property Act, 1882)"
@@ -154,74 +227,85 @@ const featuredProperties = PROPERTIES.filter(p => p.featured);
     </div>
   </section>
 
-  <!-- FEATURED COMMERCIAL INVENTORY SECTION -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 mb-12">
-      <div>
-        <div class="flex items-center gap-2 text-amber-600 font-bold text-xs uppercase tracking-widest mb-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span>
-          <span>Verified Portfolios</span>
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-black text-slate-900">Featured Properties for Rent & Lease</h2>
-      </div>
-      <a href="/properties" class="text-xs font-bold text-blue-700 hover:text-blue-900 flex items-center gap-1 group py-2">
-        <span>View Complete Inventory (500+ spaces)</span>
-        <span class="group-hover:translate-x-1 transition-transform">→</span>
-      </a>
-    </div>
-
-    <!-- Properties 3-column Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {featuredProperties.map((prop) => (
-        <PropertyCard property={prop} />
-      ))}
-    </div>
-  </section>
-
-  <!-- MICRO-MARKETS TAXONOMY GRID (Hyper-local SEO) -->
-  <section class="bg-white py-20 px-4 border-y border-slate-200">
+  <!-- MICRO-MARKETS TAXONOMY GRID (Hyper-Local Visual Cards) -->
+  <section class="bg-gradient-to-b from-slate-100 to-white py-20 px-4 border-y border-slate-200">
     <div class="max-w-7xl mx-auto">
       
-      <div class="text-center max-w-2xl mx-auto mb-12">
-        <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2">Local Market Intelligence</span>
-        <h2 class="text-2xl sm:text-4xl font-black text-slate-900">Browse by Commercial Micro-Market</h2>
-        <p class="text-xs sm:text-sm text-slate-500 mt-3 leading-relaxed">
-          Commercial real estate in Visakhapatnam is highly corridor-specific. Select your preferred business cluster to explore targeted options.
-        </p>
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-3 mb-10">
+        <div>
+          <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-1">Local Market Intelligence</span>
+          <h2 class="text-2xl sm:text-4xl font-black text-slate-900">Explore Visakhapatnam Commercial Hubs</h2>
+        </div>
+        <a 
+          href="https://wa.me/917989697898?text=Hello%20NMB%2C%20which%20commercial%20area%20is%20best%20for%20my%20business%20in%20Vizag%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-xs font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1"
+        >
+          <span>Ask Advisor on WhatsApp</span>
+          <span>→</span>
+        </a>
       </div>
 
+      <!-- Micro-Markets Grid with Images & Counts -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {VIZAG_LOCALITIES.map((loc) => (
           <a 
             href={`/properties?city=Visakhapatnam&loc=${encodeURIComponent(loc.name)}`}
-            class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-amber-400 hover:bg-white hover:shadow-lg transition-all group flex flex-col justify-between"
+            class="group rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col"
           >
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition-colors">{loc.name}</h3>
-                <span class="text-[10px] bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full font-bold">{loc.count}+</span>
+            <div class="h-36 overflow-hidden relative bg-slate-900">
+              <img 
+                src={loc.image} 
+                alt={loc.name} 
+                loading="lazy" 
+                class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+              <span class="absolute top-3 right-3 bg-slate-900/80 backdrop-blur text-amber-300 text-[10px] font-black px-2.5 py-1 rounded-full border border-amber-400/30">
+                {loc.count}+ Spaces
+              </span>
+              <div class="absolute bottom-2.5 left-3 text-white">
+                <div class="text-sm font-bold">{loc.name}</div>
               </div>
-              <p class="text-[11px] text-slate-500">{loc.type}</p>
             </div>
-            <div class="text-[11px] text-amber-600 font-bold mt-4 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
-              Explore Spaces <span>→</span>
+            
+            <div class="p-4 flex-grow flex flex-col justify-between">
+              <p class="text-xs text-slate-500 mb-3">{loc.type}</p>
+              <div class="text-[11px] font-bold text-blue-700 flex items-center gap-1 group-hover:text-amber-600 transition-colors">
+                <span>View Verified Spaces</span>
+                <span class="group-hover:translate-x-1 transition-transform">→</span>
+              </div>
             </div>
           </a>
         ))}
 
+        <!-- Vijayawada Special Card -->
         <a 
           href="/properties?city=Vijayawada"
-          class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-amber-400 hover:bg-white hover:shadow-lg transition-all group flex flex-col justify-between"
+          class="group rounded-2xl overflow-hidden bg-[#0a172c] text-white border border-amber-500/30 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col"
         >
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-1">
-              <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-700 transition-colors">Vijayawada Hub</h3>
-              <span class="text-[10px] bg-slate-200 text-slate-700 px-2 py-0.5 rounded-full font-bold">45+</span>
+          <div class="h-36 overflow-hidden relative bg-slate-900">
+            <img 
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" 
+              alt="Vijayawada Commercial" 
+              loading="lazy" 
+              class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
+            <span class="absolute top-3 right-3 bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-1 rounded-full">
+              45+ Spaces
+            </span>
+            <div class="absolute bottom-2.5 left-3 text-white">
+              <div class="text-sm font-bold">Vijayawada Hub</div>
             </div>
-            <p class="text-[11px] text-slate-500">Benz Circle, MG Road & Enikepadu Logistics</p>
           </div>
-          <div class="text-[11px] text-amber-600 font-bold mt-4 flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
-            Explore Spaces <span>→</span>
+          
+          <div class="p-4 flex-grow flex flex-col justify-between">
+            <p class="text-xs text-slate-300 mb-3">Benz Circle, MG Road & Enikepadu Logistics Corridor</p>
+            <div class="text-[11px] font-bold text-amber-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+              <span>View Vijayawada Inventory →</span>
+            </div>
           </div>
         </a>
       </div>
@@ -229,80 +313,133 @@ const featuredProperties = PROPERTIES.filter(p => p.featured);
     </div>
   </section>
 
-  <!-- WHY NMB LEASING / VALUE PROPOSITION -->
-  <section class="max-w-7xl mx-auto px-4 py-24">
-    <div class="text-center max-w-2xl mx-auto mb-16">
-      <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-2">Our Advantage</span>
-      <h2 class="text-3xl sm:text-4xl font-black text-slate-900">Why Andhra Pradesh Businesses Choose NMB</h2>
-      <p class="text-xs sm:text-sm text-slate-500 mt-2">More than spaces, we deliver confidence and legal peace of mind.</p>
+  <!-- SOCIAL PROOF & CLOSED DEALS (Artistic Client Proof) -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-1">Track Record</span>
+      <h2 class="text-2xl sm:text-4xl font-black text-slate-900">Recent Mandates & Client Trust</h2>
+      <p class="text-xs sm:text-sm text-slate-500 mt-2">How we help occupiers move fast and landlords maximize yield.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      
-      <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-800 flex items-center justify-center text-xl font-bold mb-6">
-          🛡️
-        </div>
-        <h3 class="text-lg font-bold text-slate-900 mb-2">100% Verified Inventory</h3>
-        <p class="text-xs text-slate-600 leading-relaxed">
-          Zero ghost or misleading listings. Every commercial building, floor, or plot is physically inspected, title-vetted, and pricing-validated by our on-ground team.
-        </p>
-      </div>
+      {TESTIMONIALS.map((item) => (
+        <div class="p-6 sm:p-7 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-amber-500 text-xs mb-4">
+              <span>★★★★★</span>
+              <span class="text-slate-400 text-[10px] ml-1 font-semibold">Verified Mandate</span>
+            </div>
+            <p class="text-xs text-slate-700 leading-relaxed italic mb-6">
+              "{item.quote}"
+            </p>
+          </div>
 
-      <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-12 h-12 rounded-2xl bg-blue-100 text-blue-800 flex items-center justify-center text-xl font-bold mb-6">
-          📑
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <div>
+              <div class="text-xs font-bold text-slate-900">{item.client}</div>
+              <div class="text-[11px] text-slate-500">{item.company}</div>
+            </div>
+            <div class="text-right">
+              <span class="text-[10px] font-bold bg-amber-50 text-amber-900 border border-amber-200 px-2 py-0.5 rounded">
+                {item.deal}
+              </span>
+            </div>
+          </div>
         </div>
-        <h3 class="text-lg font-bold text-slate-900 mb-2">End-to-End Legal Closure</h3>
-        <p class="text-xs text-slate-600 leading-relaxed">
-          From first site visit to sub-registrar lease deed registration, stamp duty valuation, and hand-over checklist. We ensure compliance with the AP Transfer of Property guidelines.
-        </p>
-      </div>
-
-      <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm hover:shadow-md transition-shadow">
-        <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl font-bold mb-6">
-          🤝
-        </div>
-        <h3 class="text-lg font-bold text-slate-900 mb-2">Landlord & Tenant Alignment</h3>
-        <p class="text-xs text-slate-600 leading-relaxed">
-          We balance fair market valuations for property owners with transparent lease covenants, escalation caps, and rent-free fit-out periods for occupiers.
-        </p>
-      </div>
-
+      ))}
     </div>
   </section>
 
-  <!-- DUAL FUNNEL ACTION BANNER -->
+  <!-- DUAL FUNNEL ACTION BANNER (Zero-Friction WhatsApp & Owner Listing) -->
   <section class="max-w-7xl mx-auto px-4 pb-24">
-    <div class="bg-gradient-to-r from-[#070e1b] via-[#0b172a] to-[#14294a] rounded-3xl p-8 sm:p-14 text-white shadow-2xl grid grid-cols-1 lg:grid-cols-2 gap-10 items-center border border-slate-800">
+    <div class="bg-gradient-to-r from-[#030814] via-[#071326] to-[#0d2242] rounded-3xl p-8 sm:p-14 text-white shadow-2xl grid grid-cols-1 lg:grid-cols-2 gap-10 items-center border border-amber-500/20">
       
-      <!-- Supply Funnel: Property Owners -->
+      <!-- Owner Funnel -->
       <div class="space-y-4">
         <span class="text-amber-400 text-xs font-bold uppercase tracking-wider block">Commercial Property Owners</span>
-        <h3 class="text-3xl font-black leading-tight">Have a Vacant Commercial Space in Andhra Pradesh?</h3>
-        <p class="text-xs text-slate-300 leading-relaxed">
-          Connect your office floor, retail storefront, or warehouse directly with our network of over 1,000+ verified corporate tenants, MNCs, and brand occupiers. Zero listing fees.
+        <h3 class="text-2xl sm:text-4xl font-black leading-tight">
+          Have a Vacant Building or Floor in Andhra Pradesh?
+        </h3>
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          List your commercial asset directly with NMB. Reach 1,000+ verified corporate tenants, MNCs, retail brands, and warehouse operators actively searching right now. Zero upfront listing fees.
         </p>
-        <div>
-          <a href="/list-your-property" class="inline-block bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-6 py-3.5 rounded-xl shadow-lg transition-all hover:shadow-amber-500/20">
-            List Your Property For Free →
+        <div class="flex flex-wrap items-center gap-3 pt-2">
+          <a 
+            href="/list-your-property" 
+            class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3.5 px-6 rounded-xl shadow-lg transition-all"
+          >
+            List Property For Free →
+          </a>
+          <a 
+            href="https://wa.me/917989697898?text=Hello%20NMB%2C%20I%20am%20a%20property%20owner%20and%20want%20to%20list%20my%20commercial%20space."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3.5 px-5 rounded-xl transition-all flex items-center gap-1.5"
+          >
+            <span>💬 List Via WhatsApp</span>
           </a>
         </div>
       </div>
 
-      <!-- Demand Funnel: Space Requirement Matcher -->
-      <div class="bg-white/10 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-white/15">
-        <span class="text-emerald-400 text-xs font-bold uppercase tracking-wider block mb-1">Corporate & Startup Occupiers</span>
-        <h4 class="text-xl font-bold text-white mb-2">Fast Space Matching Wizard</h4>
+      <!-- Occupier Funnel Box -->
+      <div class="glass-dark rounded-2xl p-6 sm:p-8 border border-white/15">
+        <span class="text-emerald-400 text-xs font-bold uppercase tracking-wider block mb-1">Instant Space Shortlist</span>
+        <h4 class="text-xl font-bold text-white mb-2">Need a Curated Space Shortlist?</h4>
         <p class="text-xs text-slate-300 mb-6 leading-relaxed">
-          Share your spatial requirement (sq.ft, budget, and rental vs lease tenure). Our Dwarakanagar commercial desk will curate 3 top properties within 24 hours.
+          Tell our Dwarakanagar commercial advisory desk your budget, square footage, and lease timeline. We'll send you 3 vetted options on WhatsApp within 24 hours.
         </p>
-        <a href="/requirement-wizard" class="block w-full bg-white hover:bg-slate-100 text-[#0b172a] font-bold text-xs py-3.5 px-4 rounded-xl text-center transition-all shadow-md">
-          Start Requirement Wizard (2 Mins) →
-        </a>
+        <div class="space-y-2.5">
+          <a 
+            href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20need%20a%20curated%20commercial%20space%20shortlist."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="block w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-4 rounded-xl text-center shadow-lg transition-all flex items-center justify-center gap-2"
+          >
+            <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+            </svg>
+            <span>Request Shortlist on WhatsApp</span>
+          </a>
+          <a 
+            href="/requirement-wizard" 
+            class="block w-full bg-white/10 hover:bg-white/20 text-white font-bold text-xs py-3 px-4 rounded-xl text-center transition-all border border-white/15"
+          >
+            Fill 2-Minute Requirement Form →
+          </a>
+        </div>
       </div>
 
     </div>
   </section>
+
+  <!-- Interactive Scripts for Hero WhatsApp Funnel & Carousel -->
+  <script>
+    // 1. Hero 1-Click WhatsApp Lead Generator
+    const heroForm = document.getElementById('hero-whatsapp-matcher');
+    heroForm?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const deal = (document.getElementById('hero-deal') as HTMLSelectElement)?.value || 'Rent or Lease';
+      const type = (document.getElementById('hero-type') as HTMLSelectElement)?.value || 'Commercial Space';
+      const loc = (document.getElementById('hero-loc') as HTMLSelectElement)?.value || 'Visakhapatnam';
+      
+      const message = encodeURIComponent(
+        `Hello NMB Leasing Solutions, I am looking for:\n• Deal Type: ${deal}\n• Property Type: ${type}\n• Preferred Area: ${loc}\nPlease share 3 verified options and pricing.`
+      );
+      window.open(`https://wa.me/917989697898?text=${message}`, '_blank');
+    });
+
+    // 2. Smooth Property Carousel Scroll Controls
+    const carousel = document.getElementById('property-carousel');
+    const prevBtn = document.getElementById('carousel-prev');
+    const nextBtn = document.getElementById('carousel-next');
+
+    prevBtn?.addEventListener('click', () => {
+      carousel?.scrollBy({ left: -340, behavior: 'smooth' });
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      carousel?.scrollBy({ left: 340, behavior: 'smooth' });
+    });
+  </script>
 
 </Layout>

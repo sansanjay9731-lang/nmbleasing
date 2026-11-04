@@ -4,36 +4,41 @@ import Layout from '../layouts/Layout.astro';
 
 <Layout 
   title="Commercial Property Requirement Form | NMB Leasing Solutions"
-  description="Tell us your commercial space requirement in Andhra Pradesh. Receive 3 vetted matches for rent or lease within 24 hours."
+  description="Tell us your commercial space requirement in Andhra Pradesh. Receive 3 vetted matches for rent or lease directly on WhatsApp within 24 hours."
 >
-  <div class="max-w-3xl mx-auto px-4 py-16">
+  <div class="max-w-3xl mx-auto px-4 py-14 sm:py-20">
+    
     <div class="text-center mb-10">
-      <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">Fast Space Matching Desk</span>
-      <h1 class="text-3xl font-black text-slate-900 mb-3">Find Your Ideal Commercial Space</h1>
-      <p class="text-xs text-slate-500 max-w-lg mx-auto">
-        Skip endless searching. Tell us your business spatial criteria, and our local leasing brokers in Dwarakanagar will shortlist off-market verified spaces.
+      <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-2">
+        ⚡ 2-Minute Commercial Space Matcher
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black text-slate-900 mb-3">
+        Find Your Ideal Commercial Space
+      </h1>
+      <p class="text-xs sm:text-sm text-slate-500 max-w-lg mx-auto">
+        Skip endless phone calls and fake listings. Tell us your business spatial criteria, and our local leasing brokers in Dwarakanagar will shortlist off-market verified spaces.
       </p>
     </div>
 
-    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-xl">
+    <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-2xl">
       <form id="requirement-form" class="space-y-6">
         
         <!-- Step 1: Intent -->
         <div>
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">1. What type of deal are you planning?</label>
-          <div class="grid grid-cols-2 gap-3">
-            <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-slate-50">
-              <input type="radio" name="intent" value="rent" class="text-amber-500" checked />
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">1. Preferred Agreement Structure</label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3 p-4 rounded-2xl border-2 border-emerald-500 bg-emerald-50/40 cursor-pointer">
+              <input type="radio" name="intent" value="Short-Term Rent (11-Mo)" class="text-emerald-600" checked />
               <div>
-                <div class="text-xs font-bold text-slate-800">Short-Term Rent</div>
-                <div class="text-[10px] text-slate-400">11-Month Leave & License</div>
+                <div class="text-xs font-black text-slate-900">Commercial Rent (11-Mo)</div>
+                <div class="text-[10px] text-slate-500">Agile, low security deposit (2-3 mo), quick start</div>
               </div>
             </label>
-            <label class="flex items-center gap-3 p-3.5 rounded-xl border border-slate-200 cursor-pointer hover:bg-slate-50">
-              <input type="radio" name="intent" value="lease" class="text-amber-500" />
+            <label class="flex items-center gap-3 p-4 rounded-2xl border border-slate-200 hover:border-blue-400 cursor-pointer transition-colors">
+              <input type="radio" name="intent" value="Long-Term Lease (3-9 Yrs)" class="text-blue-600" />
               <div>
-                <div class="text-xs font-bold text-slate-800">Long-Term Lease</div>
-                <div class="text-[10px] text-slate-400">3 to 9 Years Registered Deed</div>
+                <div class="text-xs font-black text-slate-900">Commercial Lease (3-9 Yrs)</div>
+                <div class="text-[10px] text-slate-500">Registered lease deed, full custom fit-out rights</div>
               </div>
             </label>
           </div>
@@ -42,11 +47,11 @@ import Layout from '../layouts/Layout.astro';
         <!-- Step 2: Property Type -->
         <div>
           <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">2. What property type?</label>
-          <select name="propertyType" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none">
-            <option value="office">Corporate Office / Plug & Play</option>
-            <option value="retail">Retail Shop / Showroom / Commercial Building</option>
-            <option value="warehouse">Logistics Warehouse / Industrial Godown</option>
-            <option value="land">Commercial Land Parcel / Open Plot</option>
+          <select name="propertyType" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-bold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+            <option value="Corporate Office Floor / Plug & Play">Corporate Office / Plug & Play Tech Floor</option>
+            <option value="Retail Shop / High Street Showroom">Retail Showroom / Commercial Main-Road Shop</option>
+            <option value="Logistics Warehouse / PEB Godown">Logistics Warehouse / Industrial PEB Godown (NH-16)</option>
+            <option value="Commercial Land Parcel / Open Plot">Commercial Land Parcel / Yard / Build-to-Suit</option>
           </select>
         </div>
 
@@ -54,8 +59,8 @@ import Layout from '../layouts/Layout.astro';
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">3. City</label>
-            <select name="city" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none">
-              <option value="Visakhapatnam">Visakhapatnam (Vizag)</option>
+            <select name="city" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-bold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none">
+              <option value="Visakhapatnam (Vizag)">Visakhapatnam (Vizag)</option>
               <option value="Vijayawada">Vijayawada</option>
               <option value="Rajahmundry">Rajahmundry</option>
               <option value="Kakinada">Kakinada</option>
@@ -64,8 +69,8 @@ import Layout from '../layouts/Layout.astro';
             </select>
           </div>
           <div>
-            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Preferred Locality / Area</label>
-            <input type="text" name="locality" placeholder="e.g. Dwarakanagar, MVP, Gajuwaka" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Target Locality / Corridor</label>
+            <input type="text" name="locality" placeholder="e.g. Dwarakanagar, MVP, Autonagar" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none" />
           </div>
         </div>
 
@@ -73,29 +78,36 @@ import Layout from '../layouts/Layout.astro';
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Approx Carpet Area (Sq.Ft)</label>
-            <input type="number" name="area" placeholder="e.g. 2500" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            <input type="number" name="area" placeholder="e.g. 3500" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none" />
           </div>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1">Monthly Budget (₹)</label>
-            <input type="text" name="budget" placeholder="e.g. ₹50,000 - ₹1,50,000" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            <input type="text" name="budget" placeholder="e.g. ₹75,000 - ₹2,00,000" class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none" />
           </div>
         </div>
 
         <!-- Step 5: Contact Info -->
         <div class="pt-4 border-t border-slate-100">
-          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-3">5. Where should we send matched options?</label>
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-3">5. Contact Information for WhatsApp Dispatch</label>
           <div class="space-y-3">
-            <input type="text" name="fullName" placeholder="Your Name or Company Name" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none" />
-            <input type="tel" name="phone" placeholder="WhatsApp / Mobile Number (e.g. +91 9876543210)" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3 text-xs font-medium focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            <input type="text" name="fullName" placeholder="Your Name or Enterprise / Brand Name" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none" />
+            <input type="tel" name="phone" placeholder="WhatsApp / Mobile Number (e.g. +91 98765 43210)" required class="w-full bg-slate-50 border border-slate-300 rounded-xl p-3.5 text-xs font-semibold text-slate-800 focus:ring-2 focus:ring-amber-500 focus:outline-none" />
           </div>
         </div>
 
-        <button type="submit" class="w-full bg-[#0b172a] hover:bg-[#162d54] text-white font-black text-xs py-4 px-6 rounded-xl shadow-lg transition-all uppercase tracking-wider">
-          Submit Requirement (Get 3 Curated Options in 24h) →
+        <!-- Submit to WhatsApp Button -->
+        <button 
+          type="submit" 
+          class="w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs sm:text-sm py-4 px-6 rounded-2xl shadow-xl transition-all uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <svg class="w-5 h-5 fill-current text-slate-950" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+          </svg>
+          <span>Send To WhatsApp & Receive Curated Spaces →</span>
         </button>
 
         <p class="text-[11px] text-slate-400 text-center">
-          🔒 100% confidential. No spam. You will be assigned a senior commercial real estate advisor.
+          🔒 100% confidential. No spam calls. You will be connected directly with a senior commercial leasing consultant in Dwarakanagar.
         </p>
 
       </form>
@@ -109,10 +121,19 @@ import Layout from '../layouts/Layout.astro';
       const formData = new FormData(form as HTMLFormElement);
       const data = Object.fromEntries(formData);
       
-      const text = `*New Commercial Space Requirement*%0A%0A*Name:* ${data.fullName}%0A*Phone:* ${data.phone}%0A*Deal Type:* ${data.intent}%0A*Type:* ${data.propertyType}%0A*City:* ${data.city} (${data.locality || 'Any'})%0A*Area:* ${data.area} sqft%0A*Budget:* ${data.budget}`;
+      const text = encodeURIComponent(
+        `*New Commercial Space Requirement - NMB Leasing*\n\n` +
+        `• Name / Brand: ${data.fullName}\n` +
+        `• WhatsApp: ${data.phone}\n` +
+        `• Agreement Type: ${data.intent}\n` +
+        `• Space Category: ${data.propertyType}\n` +
+        `• Location: ${data.city} (${data.locality || 'Any Prime Corridor'})\n` +
+        `• Area Needed: ${data.area} sq.ft\n` +
+        `• Monthly Budget: ${data.budget || 'Flexible'}\n\n` +
+        `Please send 3 curated off-market options with photos and floor plans.`
+      );
       
       window.open(`https://wa.me/917989697898?text=${text}`, '_blank');
-      alert('Thank you! Redirecting you to our senior leasing desk on WhatsApp for instant confirmation.');
     });
   </script>
 </Layout>

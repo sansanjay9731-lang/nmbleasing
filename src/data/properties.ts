@@ -17,6 +17,7 @@ export interface Property {
   imageUrl: string;
   description: string;
   highlights: string[];
+  badge?: string;
 }
 
 export const PROPERTIES: Property[] = [
@@ -35,15 +36,16 @@ export const PROPERTIES: Property[] = [
     lockInPeriod: '3 Yrs (Lease) / 11 Mo (Rent)',
     depositMonths: 6,
     furnishing: 'Plug & Play',
-    imageUrl: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80',
-    tags: ['100% DG Backup', 'High Speed Lift', '4 Director Cabins', '40 Workstations'],
-    description: 'High visibility modern office floor positioned directly on Dwarakanagar commercial artery. Fully furnished with modular workstations, conference suite, server room, and reserved basement parking.',
-    highlights: ['Corner commercial building', 'Main road arterial access', 'Ideal for IT/BFSI/Consultancies', 'Ready to move immediately']
+    badge: 'Exclusive Mandate',
+    imageUrl: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=85',
+    tags: ['100% DG Backup', 'High-Speed Elevators', '4 Executive Cabins', '42 Ergonomic Workstations'],
+    description: 'Bespoke corporate floor plate positioned directly on the Dwarakanagar financial artery. Fully integrated acoustic conference suite, server room, cafeteria corner, and 8 dedicated underground car parks.',
+    highlights: ['Prime corner building facing 80ft arterial road', 'Walking distance to RTC Complex & Diamond Park', 'Ideal for IT/ITeS, BFSI, Regional Corporate HQs', 'Immediate possession available']
   },
   {
     id: 'p-2',
     slug: 'high-visibility-retail-showroom-siripuram',
-    title: 'Flagship Ground Floor Retail Showroom Frontage',
+    title: 'Flagship Ground Floor Boulevard Retail Showroom',
     dealType: 'lease',
     propertyType: 'retail',
     city: 'Visakhapatnam',
@@ -55,10 +57,11 @@ export const PROPERTIES: Property[] = [
     lockInPeriod: '5 to 9 Years',
     depositMonths: 9,
     furnishing: 'Warm Shell',
-    imageUrl: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80',
-    tags: ['45ft Glass Facade', 'Huge Footfall', 'High Ceiling', 'Valet Parking'],
-    description: 'Premier retail space on Siripuram commercial hub. Unmatched pedestrian and vehicular exposure, ideal for jewelry, luxury apparel, consumer tech, or flagship cafes.',
-    highlights: ['Unrivaled VIP road visibility', 'Dedicated customer parking', 'Three-phase 50kVA commercial power', 'Long-term corporate lease registered']
+    badge: 'High Footfall Core',
+    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85',
+    tags: ['48ft Ultra-Clear Glass Facade', 'Triple-Height Ceilings', 'Dedicated Customer Valet', '50kVA Power'],
+    description: 'Premier retail presence on Visakhapatnam\'s most affluent retail boulevard. Unmatched vehicular sightlines and pedestrian density, ideal for jewelry flagships, designer apparel, premium consumer electronics, or lifestyle dining.',
+    highlights: ['Direct VIP Road visibility with unobstructed signage', '12 dedicated customer parking slots', 'Registered long-term lease with fair escalations', 'Zero landlord commission for direct brands']
   },
   {
     id: 'p-3',
@@ -75,15 +78,16 @@ export const PROPERTIES: Property[] = [
     lockInPeriod: '5 to 9 Years',
     depositMonths: 6,
     furnishing: 'Bare Shell',
-    imageUrl: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80',
-    tags: ['NH-16 Direct Access', '30ft Clear Height', '4 Hydraulic Docks', 'FM2 Laser Flooring'],
-    description: 'Modern pre-engineered building (PEB) warehouse facility designed for logistics, 3PL distributors, e-commerce regional distribution, and industrial manufacturing.',
-    highlights: ['Port and NH-16 proximity', 'Wide turning radius for multi-axle trailers', 'Fire hydrant & sprinkler system installed', '24/7 security perimeter']
+    badge: 'NH-16 Corridor',
+    imageUrl: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85',
+    tags: ['NH-16 Direct Access', '32ft Clear Eaves Height', '4 Hydraulic Dock Levelers', 'FM2 Laser Screed Floor'],
+    description: 'Engineered pre-engineered steel structure (PEB) warehouse compliant with international logistics, regional FMCG fulfillment, cold storage, and 3PL distribution mandates.',
+    highlights: ['Port and National Highway connectivity within minutes', 'Dedicated staging yard for 40ft multi-axle trailers', 'Fire hydrant, smoke extraction & NOC certified', '24/7 security checkpoint & driver amenities']
   },
   {
     id: 'p-4',
     slug: 'startup-furnished-office-madhurawada',
-    title: 'Ready-to-Move Furnished Office Suite for Startups',
+    title: 'Turnkey Furnished IT Suite in Tech Corridor',
     dealType: 'rent',
     propertyType: 'office',
     city: 'Visakhapatnam',
@@ -92,16 +96,59 @@ export const PROPERTIES: Property[] = [
     ratePerSqFt: 38,
     approxTotalPerMonth: 45600,
     featured: true,
-    lockInPeriod: '11 Months',
+    lockInPeriod: '11 Months (Agile)',
     depositMonths: 3,
     furnishing: 'Plug & Play',
-    imageUrl: 'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80',
-    tags: ['25 Workstations', 'Fiber Optic Internet', 'Pantry & Lounge', 'Low Capital Outlay'],
-    description: 'Turnkey startup office with agile 11-month Leave & License agreement. Skip upfront capital expenditure and start operations within 48 hours.',
-    highlights: ['Low deposit requirement (3 months)', 'Walk to Hill No. 3 IT parks', 'Fully air-conditioned', 'Includes reception and meeting room']
+    badge: 'Ready to Move',
+    imageUrl: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1200&q=85',
+    tags: ['26 Furnished Desks', 'High-Speed Dual Fiber', 'Pantry & Breakout Zone', 'Low Security Deposit'],
+    description: 'Agile 11-month Leave & License rental suite designed for fast-scaling software teams, offshore development centers, and branch pilots seeking zero Capex upfront.',
+    highlights: ['Just 3 months refundable security deposit', 'Walking distance from Hill No. 3 tech parks', '100% centralized air-conditioning & power backup', 'Move in with laptops within 24 hours']
   },
   {
     id: 'p-5',
+    slug: 'boutique-retail-showroom-mvp-colony',
+    title: 'Modern High-Street Commercial Showroom / Cafe',
+    dealType: 'both',
+    propertyType: 'retail',
+    city: 'Visakhapatnam',
+    microLocation: 'MVP Colony Main Sector',
+    areaSqFt: 2800,
+    ratePerSqFt: 75,
+    approxTotalPerMonth: 210000,
+    featured: true,
+    lockInPeriod: '3 Yrs (Lease) / 11 Mo (Rent)',
+    depositMonths: 6,
+    furnishing: 'Warm Shell',
+    badge: 'Prime Sector',
+    imageUrl: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1200&q=85',
+    tags: ['Double Glass Elevation', 'Corner Footfall', 'Rooftop Terrace Option', 'Outdoor Display'],
+    description: 'Sophisticated commercial property in Vizag\'s premier residential and lifestyle cluster. Outstanding visibility for specialty healthcare clinics, high-end cafes, bridal studios, and boutique banks.',
+    highlights: ['High density HNWI demographic catchment', 'Wide front parking apron for client cars', 'Separate water & heavy electricity connections', 'Flexible terms for reputed retail brands']
+  },
+  {
+    id: 'p-6',
+    slug: 'benz-circle-office-space-vijayawada',
+    title: 'Iconic Corporate Tower Full-Floor Plate',
+    dealType: 'both',
+    propertyType: 'office',
+    city: 'Vijayawada',
+    microLocation: 'Benz Circle Commercial Hub',
+    areaSqFt: 4800,
+    ratePerSqFt: 55,
+    approxTotalPerMonth: 264000,
+    featured: true,
+    lockInPeriod: '3 Yrs (Lease) / 11 Mo (Rent)',
+    depositMonths: 6,
+    furnishing: 'Warm Shell',
+    badge: 'Capital District',
+    imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85',
+    tags: ['Double-Glazed Curtain Wall', '3 Otis High-Speed Lifts', 'Basement Parking', 'Fire NOC Compliant'],
+    description: 'Prestigious corporate landmark tower in Vijayawada\'s primary financial and corporate center. Built for corporate banks, insurance firms, NBFC regional offices, and multinational consulting firms.',
+    highlights: ['Direct connection to MG Road & NH-16 junction', 'Grand double-height marble entrance lobby', '100% DG power backup with dedicated transformers', 'Column-free flexible floor layout for custom fit-outs']
+  },
+  {
+    id: 'p-7',
     slug: 'prime-commercial-land-nh16-anandapuram',
     title: 'Commercial Land Parcel on NH-16 Highway Artery',
     dealType: 'lease',
@@ -115,30 +162,11 @@ export const PROPERTIES: Property[] = [
     lockInPeriod: '9 to 15 Years',
     depositMonths: 12,
     furnishing: 'Bare Shell',
-    imageUrl: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
-    tags: ['Highway Facing', '1 Acre Corner Plot', 'Heavy Commercial Zoning', 'Build-to-Suit'],
-    description: 'Prime one-acre commercial plot on the expanding northern growth corridor of Visakhapatnam. Suited for auto showrooms, hospital campuses, logistics yards, or educational institutions.',
-    highlights: ['200+ ft highway frontage', 'Clean title with single-owner deed', 'All commercial clearances in place', 'Long-term ground lease available']
-  },
-  {
-    id: 'p-6',
-    slug: 'benz-circle-office-space-vijayawada',
-    title: 'Corporate Tower Commercial Floor Plate',
-    dealType: 'both',
-    propertyType: 'office',
-    city: 'Vijayawada',
-    microLocation: 'Benz Circle Commercial Hub',
-    areaSqFt: 4800,
-    ratePerSqFt: 55,
-    approxTotalPerMonth: 264000,
-    featured: true,
-    lockInPeriod: '3 Yrs (Lease) / 11 Mo (Rent)',
-    depositMonths: 6,
-    furnishing: 'Warm Shell',
-    imageUrl: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80',
-    tags: ['Glass Curtain Wall', '3 High-Speed Lifts', 'Covered Parking', 'Fire NOC Compliant'],
-    description: 'Prestigious corporate office space in Vijayawada core financial epicenter. Perfect for regional headquarters, national banks, insurance providers, or fintech enterprises.',
-    highlights: ['Unmatched Benz Circle connectivity', '100% power backup with dedicated transformers', 'Grand double-height entrance lobby', 'Flexible floor plate customization']
+    badge: 'Highway Frontage',
+    imageUrl: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=85',
+    tags: ['200ft Highway Frontage', '1 Acre Corner Plot', 'Heavy Commercial Zoning', 'Build-to-Suit'],
+    description: 'Prime one-acre commercial plot on the booming northern growth vector of Greater Visakhapatnam. Perfectly suited for automotive 3S dealerships, hospital campuses, logistics yards, or institutional campuses.',
+    highlights: ['Unmatched frontage on golden quadrilateral highway', 'Clear freehold title with single ownership', 'Easy container truck ingress and egress', 'Long-term ground lease options available']
   }
 ];
 
@@ -152,11 +180,38 @@ export const CITIES = [
 ];
 
 export const VIZAG_LOCALITIES = [
-  { name: 'Dwarakanagar', type: 'Financial & Corporate Core', count: 35 },
-  { name: 'Siripuram', type: 'Premium Retail & VIP Boulevard', count: 22 },
-  { name: 'MVP Colony', type: 'Showrooms, Cafes & Healthcare', count: 18 },
-  { name: 'Madhurawada', type: 'IT Parks & Tech Hubs', count: 28 },
-  { name: 'Gajuwaka / Autonagar', type: 'Heavy Logistics & Industrial Godowns', count: 42 },
-  { name: 'Seethammadara', type: 'Boutique Offices & Street Retail', count: 15 },
-  { name: 'Jagadamba Centre', type: 'High Footfall Traditional Commercial', count: 20 }
+  { name: 'Dwarakanagar', type: 'Financial & Corporate Core', count: 38, image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Siripuram', type: 'Premium Retail & VIP Boulevard', count: 24, image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80' },
+  { name: 'MVP Colony', type: 'Showrooms, Cafes & Lifestyle', count: 21, image: 'https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Madhurawada', type: 'IT Parks & Tech SEZ Corridors', count: 32, image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Gajuwaka / Autonagar', type: 'Heavy Logistics & PEB Godowns', count: 46, image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Seethammadara', type: 'Boutique Offices & Healthcare', count: 17, image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80' },
+  { name: 'Jagadamba Centre', type: 'High Density Traditional Commercial', count: 22, image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=600&q=80' }
+];
+
+export const TESTIMONIALS = [
+  {
+    client: 'Sravan Reddy',
+    company: 'Apex Logistics & Freight',
+    role: 'Managing Director',
+    quote: 'NMB Leasing helped us locate and negotiate an 18,000 sq.ft PEB warehouse in Autonagar within 6 days. Their understanding of NH-16 truck turning radiuses and clear title documentation saved us months.',
+    deal: '18,000 sq.ft Warehouse Lease',
+    location: 'Autonagar, Vizag'
+  },
+  {
+    client: 'Priyanka Challa',
+    company: 'Veloce Infotech Labs',
+    role: 'Founder & CEO',
+    quote: 'As an offshore dev shop, we needed an immediate plug-and-play office without being tied to a 5-year lock-in. NMB arranged a flexible 11-month rental in Dwarakanagar with zero upfront hassle.',
+    deal: '35 Workstation Office Rent',
+    location: 'Dwarakanagar, Vizag'
+  },
+  {
+    client: 'K. Venkateswara Rao',
+    company: 'Sri Venkateswara Commercial Complexes',
+    role: 'Commercial Property Owner',
+    quote: 'I listed my 3-floor building with NMB. Within 3 weeks they brought verified corporate tenants for all floors with transparent agreement terms. Best commercial real estate advisors in Andhra Pradesh.',
+    deal: '12,000 sq.ft Building Fully Tenanted',
+    location: 'Siripuram, Vizag'
+  }
 ];
