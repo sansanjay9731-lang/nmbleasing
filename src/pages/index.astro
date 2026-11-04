@@ -173,13 +173,13 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
         </div>
       </div>
 
-      <!-- Horizontal Scrollable Snap Carousel -->
+      <!-- Horizontal Scrollable Snap Carousel (Optimized for iPhone / Android Swiping) -->
       <div 
         id="property-carousel" 
-        class="flex gap-6 overflow-x-auto hide-scrollbar snap-carousel pb-4 -mx-2 px-2"
+        class="flex gap-4 sm:gap-6 overflow-x-auto hide-scrollbar snap-carousel pb-4 -mx-2 px-2"
       >
         {featuredProperties.map((prop) => (
-          <div class="min-w-[290px] sm:min-w-[360px] max-w-[380px] snap-card flex-shrink-0">
+          <div class="w-[84vw] sm:w-[360px] max-w-[380px] snap-card flex-shrink-0">
             <PropertyCard property={prop} />
           </div>
         ))}
