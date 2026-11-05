@@ -2,7 +2,8 @@
 import Layout from '../layouts/Layout.astro';
 import PropertyCard from '../components/PropertyCard.astro';
 import DealComparisonCard from '../components/DealComparisonCard.astro';
-import { PROPERTIES, CITIES, VIZAG_LOCALITIES, TESTIMONIALS } from '../data/properties';
+import TrustpilotReviews from '../components/TrustpilotReviews.astro';
+import { PROPERTIES, CITIES, VIZAG_LOCALITIES } from '../data/properties';
 
 const featuredProperties = PROPERTIES.filter(p => p.featured);
 const officeProperties = PROPERTIES.filter(p => p.propertyType === 'office');
@@ -49,7 +50,8 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
         <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4 pb-3 border-b border-slate-700/60">
           <div>
             <span class="text-xs font-black uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
-              <span>⚡ 1-Click WhatsApp Property Matcher</span>
+              <svg class="w-3.5 h-3.5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              <span>1-Click WhatsApp Property Matcher</span>
             </span>
             <span class="text-[11px] text-slate-400">Get 3 handpicked verified options sent to your WhatsApp in 10 minutes</span>
           </div>
@@ -110,6 +112,43 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
 
         </form>
 
+      </div>
+
+      <!-- Trustpilot & Google Business Verified Rating Strip -->
+      <div class="max-w-4xl mx-auto mt-6 bg-slate-900/90 rounded-2xl p-4 border border-slate-800 shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 rounded-xl overflow-hidden shrink-0 border border-amber-400/30 bg-slate-950 p-0.5 shadow-md">
+            <img src="/images/trustpilot-seal.jpg" alt="Trustpilot 4.9 Verified Partner" class="w-full h-full object-cover rounded-lg" />
+          </div>
+          <div class="text-left">
+            <div class="flex items-center gap-2">
+              <div class="flex items-center gap-1 bg-[#00b67a] text-white px-2 py-0.5 rounded text-[10px] font-extrabold">
+                <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <span>Trustpilot</span>
+              </div>
+              <div class="flex items-center gap-0.5">
+                {[1, 2, 3, 4, 5].map(() => (
+                  <div class="bg-[#00b67a] text-white p-0.5 rounded-xs">
+                    <svg class="w-2 h-2 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  </div>
+                ))}
+              </div>
+              <span class="text-xs font-black text-amber-400">4.9 / 5</span>
+              <span class="text-[11px] text-emerald-400 font-bold hidden sm:inline">· Excellent</span>
+            </div>
+            <div class="text-[11px] text-slate-300 mt-0.5">
+              Rated Excellent by 128+ verified corporate occupiers & commercial property owners in AP
+            </div>
+          </div>
+        </div>
+
+        <a 
+          href="#trustpilot-reviews" 
+          class="text-xs font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1 shrink-0 bg-slate-800/80 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition-colors"
+        >
+          <span>Read Verified Reviews</span>
+          <span>↓</span>
+        </a>
       </div>
 
       <!-- Trust Counters Row -->
@@ -313,42 +352,10 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
     </div>
   </section>
 
-  <!-- SOCIAL PROOF & CLOSED DEALS (Artistic Client Proof) -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-    <div class="text-center max-w-2xl mx-auto mb-14">
-      <span class="text-amber-600 font-bold text-xs uppercase tracking-widest block mb-1">Track Record</span>
-      <h2 class="text-2xl sm:text-4xl font-black text-slate-900">Recent Mandates & Client Trust</h2>
-      <p class="text-xs sm:text-sm text-slate-500 mt-2">How we help occupiers move fast and landlords maximize yield.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      {TESTIMONIALS.map((item) => (
-        <div class="p-6 sm:p-7 rounded-3xl bg-white border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-1 text-amber-500 text-xs mb-4">
-              <span>★★★★★</span>
-              <span class="text-slate-400 text-[10px] ml-1 font-semibold">Verified Mandate</span>
-            </div>
-            <p class="text-xs text-slate-700 leading-relaxed italic mb-6">
-              "{item.quote}"
-            </p>
-          </div>
-
-          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <div>
-              <div class="text-xs font-bold text-slate-900">{item.client}</div>
-              <div class="text-[11px] text-slate-500">{item.company}</div>
-            </div>
-            <div class="text-right">
-              <span class="text-[10px] font-bold bg-amber-50 text-amber-900 border border-amber-200 px-2 py-0.5 rounded">
-                {item.deal}
-              </span>
-            </div>
-          </div>
-        </div>
-      ))}
-    </div>
-  </section>
+  <!-- VERIFIED TRUSTPILOT & GOOGLE REVIEWS SECTION -->
+  <div id="trustpilot-reviews">
+    <TrustpilotReviews />
+  </div>
 
   <!-- COMMERCIAL LEASING FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION & AEO RICH DATA) -->
   <section id="faq" class="py-20 px-4 bg-slate-50 border-t border-slate-200 scroll-mt-24">
@@ -532,9 +539,10 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
             href="https://wa.me/917989697898?text=Hello%20NMB%2C%20I%20am%20a%20property%20owner%20and%20want%20to%20list%20my%20commercial%20space."
             target="_blank"
             rel="noopener noreferrer"
-            class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3.5 px-5 rounded-xl transition-all flex items-center gap-1.5"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3.5 px-5 rounded-xl transition-all flex items-center gap-2"
           >
-            <span>💬 List Via WhatsApp</span>
+            <svg class="w-4 h-4 fill-current text-white" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            <span>List Via WhatsApp</span>
           </a>
         </div>
       </div>

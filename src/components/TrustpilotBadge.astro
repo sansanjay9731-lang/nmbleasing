@@ -1,0 +1,42 @@
+---
+interface Props {
+  size?: 'sm' | 'md' | 'lg';
+  theme?: 'dark' | 'light';
+  showCount?: boolean;
+}
+
+const { size = 'md', theme = 'dark', showCount = true } = Astro.props;
+---
+
+<div class={`inline-flex items-center gap-2.5 ${theme === 'dark' ? 'text-white' : 'text-slate-900'}`}>
+  <!-- Trustpilot Star Box -->
+  <div class="flex items-center gap-1">
+    <div class="bg-[#00b67a] text-white p-1 rounded flex items-center justify-center shadow-xs">
+      <!-- Trustpilot Star Icon -->
+      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+        <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+      </svg>
+    </div>
+    <span class="font-extrabold text-xs tracking-tight">Trustpilot</span>
+  </div>
+
+  <!-- 5 Green Stars -->
+  <div class="flex items-center gap-0.5">
+    {[1, 2, 3, 4, 5].map(() => (
+      <div class="bg-[#00b67a] text-white p-0.5 rounded-xs">
+        <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24">
+          <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+        </svg>
+      </div>
+    ))}
+  </div>
+
+  <!-- Rating & Label -->
+  <div class="flex items-center gap-1.5 text-xs">
+    <span class="font-black text-amber-400">4.9 / 5</span>
+    <span class="text-slate-400 font-medium">· Excellent</span>
+    {showCount && (
+      <span class="text-slate-400 hidden sm:inline">(128+ verified corporate reviews)</span>
+    )}
+  </div>
+</div>
