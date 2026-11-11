@@ -1,0 +1,135 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS } from '../../data/locations';
+
+const cities = ['All', 'Visakhapatnam', 'Vijayawada', 'Kakinada', 'Rajahmundry', 'Guntur', 'Tirupati'];
+---
+
+<Layout 
+  title="Commercial Property Locations & Micro-Market Corridors in AP | NMB Leasing"
+  description="Explore 65 commercial micro-market corridors across Visakhapatnam, Vijayawada, and Andhra Pradesh with verified rental rates per sq.ft, zoning, and available inventory."
+>
+  <!-- Hero Banner -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-14 pb-20 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b0a_1px,transparent_1px),linear-gradient(to_bottom,#1e293b0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+
+    <div class="max-w-7xl mx-auto text-center relative z-10">
+      <nav class="flex items-center justify-center gap-2 text-xs text-slate-400 mb-6 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Micro-Market Directory</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-4 uppercase tracking-widest bg-amber-950/70 border border-amber-500/30 px-3.5 py-1.5 rounded-full shadow-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>65 Verified Commercial Corridors</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black mb-5 tracking-tight text-white leading-tight">
+        Commercial Micro-Market Corridors
+      </h1>
+
+      <p class="text-xs sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
+        Benchmark rental rates, zoning regulations, and verified corporate spaces across prime growth corridors in Visakhapatnam, Vijayawada, and Coastal Andhra Pradesh.
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    
+    <!-- City Filter Tabs -->
+    <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-3 mb-10 border-b border-slate-200 text-xs font-bold">
+      {cities.map((city, idx) => (
+        <button 
+          class={`city-pill ${idx === 0 ? 'bg-[#0b172a] text-white shadow-sm' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'} px-4 py-2 rounded-xl whitespace-nowrap transition-colors active-press cursor-pointer`}
+          data-city={city}
+        >
+          {city === 'All' ? 'All 65 Corridors' : city}
+        </button>
+      ))}
+    </div>
+
+    <!-- 65 Locations Grid -->
+    <div id="locations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      {LOCATIONS.map((loc) => (
+        <article 
+          class="loc-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
+          data-city={loc.city}
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200/60 px-2.5 py-0.5 rounded-full">
+                {loc.city} · {loc.zone}
+              </span>
+              <span class="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
+                Verified
+              </span>
+            </div>
+
+            <h2 class="text-lg font-black text-slate-900 hover:text-blue-800 transition-colors leading-snug mb-2">
+              <a href={`/locations/${loc.slug}`}>
+                {loc.name}
+              </a>
+            </h2>
+
+            <p class="text-xs text-slate-500 line-clamp-2 leading-relaxed mb-4">
+              {loc.tagline}
+            </p>
+
+            <div class="grid grid-cols-2 gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-100 text-xs mb-5">
+              <div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Office Rent</div>
+                <div class="font-black text-slate-900">₹{loc.officeRent}</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Retail Rent</div>
+                <div class="font-black text-amber-600">₹{loc.retailRent}</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] text-slate-400 font-medium truncate max-w-[150px]">
+              {loc.landmarks.split(',')[0]}
+            </span>
+            <a 
+              href={`/locations/${loc.slug}`}
+              class="text-xs font-bold text-[#0b172a] hover:text-amber-600 flex items-center gap-1 group transition-colors whitespace-nowrap"
+            >
+              <span>Explore Corridor</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+  </main>
+
+  <!-- Interactive Filter Script -->
+  <script>
+    const pills = document.querySelectorAll<HTMLButtonElement>('.city-pill');
+    const cards = document.querySelectorAll<HTMLElement>('.loc-card');
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        pills.forEach((p) => {
+          p.classList.remove('bg-[#0b172a]', 'text-white', 'shadow-sm');
+          p.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        pill.classList.remove('bg-slate-100', 'text-slate-700');
+        pill.classList.add('bg-[#0b172a]', 'text-white', 'shadow-sm');
+
+        const selected = pill.getAttribute('data-city');
+        cards.forEach((card) => {
+          const cardCity = card.getAttribute('data-city');
+          if (selected === 'All' || cardCity === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</Layout>

@@ -1,0 +1,452 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS, type LocationHub } from '../../data/locations';
+
+export function getStaticPaths() {
+  return LOCATIONS.map((loc) => ({
+    params: { slug: loc.slug },
+    props: { loc },
+  }));
+}
+
+interface Props {
+  loc: LocationHub;
+}
+
+const { loc } = Astro.props;
+
+// Contextual WhatsApp pre-filled enquiry message
+const whatsappMsg = encodeURIComponent(
+  `Hello NMB Leasing Solutions, I am inquiring about commercial property options in ${loc.name}, ${loc.city}.\nPlease share available verified inventory and rate sheets.`
+);
+const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMsg}`;
+
+// Related nearby locations
+const nearbyLocations = LOCATIONS
+  .filter((l) => l.slug !== loc.slug && (l.city === loc.city || l.zone === loc.zone))
+  .slice(0, 4);
+---
+
+<Layout 
+  title={`Commercial Property for Rent & Lease in ${loc.name}, ${loc.city} | NMB Leasing`}
+  description={`Explore verified commercial office spaces, retail showrooms & warehouses for rent/lease in ${loc.name}, ${loc.city}. Office rent ₹${loc.officeRent}/sq.ft, Retail ₹${loc.retailRent}/sq.ft. Clear titles.`}
+>
+  <!-- Hero Banner -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b0a_1px,transparent_1px),linear-gradient(to_bottom,#1e293b0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+      
+      <!-- Breadcrumb Navigation -->
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-6 font-medium overflow-x-auto whitespace-nowrap hide-scrollbar">
+        <a href="/" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          <span>Home</span>
+        </a>
+        <span class="text-slate-600">/</span>
+        <a href="/locations" class="hover:text-amber-400 transition-colors">Micro-Market Hubs</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-slate-400">{loc.city}</span>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">{loc.name}</span>
+      </nav>
+
+      <!-- Category Badges -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3 mb-4">
+        <span class="bg-amber-400 text-slate-950 font-black text-[11px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+          {loc.city} Commercial Node
+        </span>
+        <span class="bg-slate-800/90 border border-slate-700/80 text-slate-200 font-semibold text-[11px] uppercase tracking-wider px-3 py-1 rounded-full">
+          {loc.zone}
+        </span>
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 bg-emerald-950/60 border border-emerald-500/40 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Verified Commercial Inventory</span>
+        </span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight mb-4 max-w-4xl">
+        Commercial Property for Rent & Lease in {loc.name}, {loc.city}
+      </h1>
+
+      <p class="text-xs sm:text-base text-slate-300 max-w-3xl leading-relaxed mb-6 font-normal">
+        {loc.tagline} Verified corporate offices, high-street retail showrooms, PEB godowns, and commercial spaces with direct landlord coordination.
+      </p>
+
+      <!-- Quick Benchmark Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-slate-800/80 max-w-4xl text-xs">
+        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Office Rent</div>
+          <div class="text-amber-400 font-black text-sm">₹{loc.officeRent}</div>
+          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+        </div>
+        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Retail Showroom</div>
+          <div class="text-amber-400 font-black text-sm">₹{loc.retailRent}</div>
+          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+        </div>
+        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Warehouse / Shed</div>
+          <div class="text-white font-black text-sm">₹{loc.warehouseRent}</div>
+          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+        </div>
+        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Desk Verification</div>
+          <div class="text-emerald-400 font-black text-sm">Clear Title</div>
+          <div class="text-[10px] text-slate-500">Zero Dispute</div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- 2-Column Main Section -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10 items-start">
+      
+      <!-- Left Column -->
+      <div class="lg:col-span-8 space-y-10 min-w-0">
+        
+        <!-- Locality Overview Card -->
+        <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+              Commercial Micro-Market Analysis: {loc.name}
+            </h2>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+            {loc.overview} As one of the critical commercial centers in {loc.city}, this corridor commands steady demand from multinational enterprises, retail chains, and logistics operators looking for long-term operational leases.
+          </p>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-3">
+            <h3 class="text-xs font-black text-slate-900 uppercase tracking-wider">
+              Key Commercial Landmarks & Hubs
+            </h3>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              {loc.landmarks}
+            </p>
+          </div>
+        </section>
+
+        <!-- Rental Rate Benchmarks Table -->
+        <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+                2026 Ground Reality Rates
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+                Commercial Rent & Lease Rates in {loc.name}
+              </h2>
+            </div>
+            <span class="text-[11px] font-semibold text-slate-400 hidden sm:inline">
+              Updated Monthly
+            </span>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-slate-200">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+                  <th class="p-3.5 sm:p-4">Commercial Asset Class</th>
+                  <th class="p-3.5 sm:p-4">Average Monthly Rent</th>
+                  <th class="p-3.5 sm:p-4">Typical Size Range</th>
+                  <th class="p-3.5 sm:p-4">Standard Lock-In</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr class="hover:bg-slate-50">
+                  <td class="p-3.5 sm:p-4 font-bold text-slate-900">Grade-A Corporate Office</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.officeRent} / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">2,500 to 25,000 sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">36 Months</td>
+                </tr>
+                <tr class="hover:bg-slate-50 bg-slate-50/50">
+                  <td class="p-3.5 sm:p-4 font-bold text-slate-900">Furnished Plug & Play Office</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹45 to ₹75 / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">1,200 to 12,000 sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">24 to 36 Months</td>
+                </tr>
+                <tr class="hover:bg-slate-50">
+                  <td class="p-3.5 sm:p-4 font-bold text-slate-900">High-Street Retail Showroom</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.retailRent} / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">1,000 to 15,000 sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">36 to 60 Months</td>
+                </tr>
+                <tr class="hover:bg-slate-50 bg-slate-50/50">
+                  <td class="p-3.5 sm:p-4 font-bold text-slate-900">PEB Warehouse / Logistics Godown</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.warehouseRent} / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">10,000 to 75,000 sq.ft</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">36 to 84 Months</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs text-slate-500 pt-2">
+            <svg class="w-4 h-4 text-emerald-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            <span>Rates vary based on main road frontage, sanctioned power load, dedicated parking ratio, and fit-out handover condition.</span>
+          </div>
+        </section>
+
+        <!-- Direct WhatsApp CTA Box -->
+        <section class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-amber-500/25 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="space-y-2 text-center md:text-left">
+            <div class="inline-flex items-center gap-1.5 text-amber-400 font-bold text-xs uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Direct Commercial Match</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-black text-white leading-snug">
+              Looking for Space in {loc.name}?
+            </h3>
+            <p class="text-xs text-slate-300 max-w-md leading-relaxed">
+              Connect with NMB Leasing Solutions for verified listings, sanctioned blueprints, and property walkthroughs in {loc.name}. Zero upfront fees for tenants.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+            <a 
+              href={whatsappUrl}
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-6 rounded-2xl shadow-xl transition-all flex items-center justify-center gap-2 whitespace-nowrap active-press cursor-pointer"
+            >
+              <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+              </svg>
+              <span>WhatsApp Instant Options</span>
+            </a>
+            <a 
+              href="/requirement-wizard" 
+              class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3.5 px-5 rounded-2xl border border-slate-700 text-center whitespace-nowrap active-press"
+            >
+              Custom Requirement
+            </a>
+          </div>
+        </section>
+
+        <!-- Location FAQs -->
+        <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
+          <div>
+            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+              Locality Questions
+            </span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+              Commercial Real Estate FAQ: {loc.name}, {loc.city}
+            </h2>
+          </div>
+
+          <div class="space-y-4">
+            {loc.faqs.map((faq, index) => (
+              <div class="bg-slate-50/70 rounded-2xl p-5 border border-slate-200/80">
+                <h3 class="text-xs sm:text-sm font-bold text-slate-900 mb-2 flex items-start gap-2.5">
+                  <span class="bg-amber-400 text-slate-950 font-black text-[10px] px-2 py-0.5 rounded-md shrink-0">
+                    Q{index + 1}
+                  </span>
+                  <span class="leading-snug">{faq.question}</span>
+                </h3>
+                <p class="text-xs text-slate-600 leading-relaxed pl-8">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <!-- Nearby Commercial Hubs -->
+        {nearbyLocations.length > 0 && (
+          <section class="space-y-6">
+            <div class="flex justify-between items-end">
+              <div>
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+                  Explore Neighboring Corridors
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+                  Nearby Commercial Nodes
+                </h2>
+              </div>
+              <a href="/locations" class="text-xs font-bold text-blue-700 hover:text-blue-900 flex items-center gap-1">
+                <span>All 65 Corridors</span>
+                <span>→</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {nearbyLocations.map((near) => (
+                <a 
+                  href={`/locations/${near.slug}`}
+                  class="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
+                >
+                  <div>
+                    <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mb-2">
+                      {near.city} · {near.zone}
+                    </span>
+                    <h3 class="text-sm font-bold text-slate-900 group-hover:text-blue-800 transition-colors mb-1.5">
+                      {near.name}
+                    </h3>
+                    <p class="text-xs text-slate-500 line-clamp-2">
+                      {near.tagline}
+                    </p>
+                  </div>
+                  <div class="text-[11px] font-bold text-amber-600 mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                    <span>View Rates & Specs</span>
+                    <span>→</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
+      </div>
+
+      <!-- Right Column Sticky Desktop Sidebar -->
+      <aside class="lg:col-span-4 hidden lg:block space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Specialist Card -->
+          <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+            <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-[#040914] text-amber-400 font-black flex items-center justify-center text-sm shadow">
+                NMB
+              </div>
+              <div>
+                <div class="text-xs font-black text-slate-900">Commercial Advisory Desk</div>
+                <div class="text-[11px] text-emerald-600 font-semibold flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span>{loc.name} Specialist</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Looking for verified commercial space in {loc.name}? Speak directly with our leasing team in Dwarakanagar for direct landlord inventory.
+            </p>
+
+            <div class="space-y-2.5 pt-1">
+              <a 
+                href={whatsappUrl} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-4 rounded-xl shadow transition-all flex items-center justify-center gap-2 active-press"
+              >
+                <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span>WhatsApp Space Match</span>
+              </a>
+
+              <a 
+                href="tel:+917989697898"
+                class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2 active-press"
+              >
+                <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Call +91 79896 97898</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Trustpilot & Ratings Card -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-sm flex items-center gap-3">
+            <img 
+              src="/images/trustpilot-seal.jpg" 
+              alt="Trustpilot Verified Commercial Partner" 
+              class="w-14 h-14 rounded-2xl object-cover shadow-sm shrink-0" 
+              loading="lazy" 
+            />
+            <div>
+              <div class="flex items-center gap-1 mb-1">
+                <div class="bg-[#00b67a] text-white p-0.5 rounded-xs">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <span class="text-xs font-black text-slate-900">Trustpilot 4.9/5</span>
+              </div>
+              <div class="text-[11px] text-slate-500 leading-tight">
+                Verified Commercial Partner · 128+ Corporate Reviews
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Mobile Bottom Sticky CTA Strip -->
+  <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#040914]/95 backdrop-blur-md border-t border-slate-800 p-3 px-4 flex items-center justify-between gap-3 safe-area-pb">
+    <div class="min-w-0">
+      <div class="text-[11px] text-slate-400 truncate">Space in {loc.name}?</div>
+      <div class="text-xs font-black text-white truncate">Rates from ₹{loc.officeRent}/sq.ft</div>
+    </div>
+    <a 
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="bg-[#25d366] text-slate-950 font-black text-xs py-2.5 px-4 rounded-xl shadow-lg shrink-0 flex items-center gap-1.5 active-press"
+    >
+      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Place",
+        "name": `${loc.name}, ${loc.city}`,
+        "description": loc.overview,
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": loc.name,
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "RealEstateAgent",
+        "name": "NMB Leasing Solutions",
+        "url": "https://nmbleasingsolutions.com",
+        "telephone": "+91 79896 97898",
+        "areaServed": `${loc.name}, ${loc.city}`
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": loc.faqs.map((f) => ({
+          "@type": "Question",
+          "name": f.question,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": f.answer
+          }
+        }))
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://nmbleasingsolutions.com"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Locations",
+            "item": "https://nmbleasingsolutions.com/locations"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": loc.name,
+            "item": `https://nmbleasingsolutions.com/locations/${loc.slug}`
+          }
+        ]
+      }
+    ]
+  })} />
+</Layout>

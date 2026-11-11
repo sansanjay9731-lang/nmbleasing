@@ -16,12 +16,15 @@ interface Props {
 
 const { post } = Astro.props;
 
-// Parse Markdown into semantic, pristine HTML with zero raw syntax artifacts
-const renderedContent = marked.parse(post.content);
+// Parse Markdown into semantic HTML and wrap tables in responsive scroll containers
+const rawHtml = await Promise.resolve(marked.parse(post.content));
+const renderedContent = rawHtml
+  .replace(/<table>/g, '<div class="table-container"><table>')
+  .replace(/<\/table>/g, '</table></div>');
 
 // Contextual WhatsApp pre-filled enquiry message
 const whatsappMsg = encodeURIComponent(
-  `Hello NMB Leasing Solutions, I read your article on "${post.title}".\nI am looking for commercial space in this area. Please share available options and rates.`
+  `Hello NMB Leasing Solutions, I read your commercial research on "${post.title}".\nI am looking for commercial property options in this area. Please share available inventory and per sq.ft rates.`
 );
 const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMsg}`;
 
@@ -35,181 +38,413 @@ const relatedPosts = BLOG_POSTS
   title={`${post.metaTitle}`}
   description={post.metaDescription}
 >
-  <!-- Article Breadcrumb & Header -->
-  <div class="bg-gradient-to-b from-[#030814] via-[#071326] to-[#0d2242] text-white pt-16 pb-20 px-4 border-b border-slate-800">
-    <div class="max-w-4xl mx-auto">
+  <!-- Reading Progress Bar (Fixed Top) -->
+  <div 
+    id="reading-progress" 
+    class="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-400 via-amber-500 to-emerald-400 z-50 pointer-events-none transform scale-x-0"
+  ></div>
+
+  <!-- Institutional Hero Banner -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
+    <!-- Subtle Architectural Background Grid -->
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b0a_1px,transparent_1px),linear-gradient(to_bottom,#1e293b0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
       
-      <!-- Breadcrumb -->
-      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-6 font-medium">
-        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
-        <span>/</span>
+      <!-- Breadcrumb Navigation -->
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-6 font-medium overflow-x-auto whitespace-nowrap hide-scrollbar">
+        <a href="/" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          <span>Home</span>
+        </a>
+        <span class="text-slate-600">/</span>
         <a href="/blog" class="hover:text-amber-400 transition-colors">Commercial Research</a>
-        <span>/</span>
-        <span class="text-amber-300 line-clamp-1">{post.title}</span>
+        <span class="text-slate-600">/</span>
+        <span class="text-slate-400">{post.category}</span>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold truncate max-w-xs sm:max-w-md">{post.title}</span>
       </nav>
 
-      <!-- Category & Intent Badges -->
-      <div class="flex flex-wrap items-center gap-2 mb-4">
-        <span class="bg-amber-400 text-slate-950 font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+      <!-- Category & Verification Meta Strip -->
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3 mb-5">
+        <span class="bg-amber-400 text-slate-950 font-black text-[11px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
           {post.category}
         </span>
-        <span class="bg-slate-800/90 border border-slate-700 text-slate-300 font-semibold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full">
-          Focus: {post.intent} Intent
+        <span class="bg-slate-800/90 border border-slate-700/80 text-slate-200 font-semibold text-[11px] uppercase tracking-wider px-3 py-1 rounded-full">
+          Intent: {post.intent} Focus
         </span>
-        <span class="text-slate-400 text-xs">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 bg-emerald-950/60 border border-emerald-500/40 text-[11px] font-semibold px-2.5 py-1 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>Verified Market Intelligence</span>
+        </span>
+        <span class="text-slate-400 text-xs hidden sm:inline">
           · {post.readTime}
         </span>
       </div>
 
       <!-- Main Headline -->
-      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black leading-tight sm:leading-tight mb-6">
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white leading-tight sm:leading-tight tracking-tight max-w-5xl mb-6">
         {post.title}
       </h1>
 
-      <!-- Author & Date Strip -->
-      <div class="flex items-center gap-3 text-xs text-slate-300 pt-2 border-t border-slate-800/80">
-        <div class="w-8 h-8 rounded-full bg-amber-400 text-slate-950 font-black flex items-center justify-center text-xs">
-          NMB
+      <!-- Author & Advisory Desk Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-800/80">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-amber-400 to-amber-600 text-slate-950 font-black flex items-center justify-center text-xs shadow-md">
+            NMB
+          </div>
+          <div>
+            <div class="font-bold text-white text-xs sm:text-sm flex items-center gap-1.5">
+              <span>{post.author}</span>
+              <span class="bg-slate-800 text-slate-300 text-[10px] px-1.5 py-0.5 rounded-md border border-slate-700">Commercial Desk</span>
+            </div>
+            <div class="text-[11px] text-slate-400 flex items-center gap-2">
+              <span>Published on {post.date}</span>
+              <span>·</span>
+              <span>Dwarakanagar HQ, Visakhapatnam</span>
+            </div>
+          </div>
         </div>
-        <div>
-          <div class="font-bold text-white">{post.author}</div>
-          <div class="text-[11px] text-slate-400">Published on {post.date} · Visakhapatnam Advisory Desk</div>
+
+        <!-- Quick Top Contact CTA -->
+        <div class="flex items-center gap-2">
+          <a 
+            href={whatsappUrl}
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2 px-3.5 rounded-xl transition-colors flex items-center gap-1.5 active-press"
+          >
+            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            <span>Ask Specialist</span>
+          </a>
+          <a 
+            href="tel:+917989697898" 
+            class="bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs py-2 px-3 rounded-xl transition-colors hidden sm:flex items-center gap-1.5 active-press"
+          >
+            <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>+91 79896 97898</span>
+          </a>
         </div>
       </div>
+
+    </div>
+  </header>
+
+  <!-- Institutional 2-Column Article & Sidebar Grid -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
+    <div class="lg:grid lg:grid-cols-12 lg:gap-10 items-start">
+      
+      <!-- Main Content Column -->
+      <article class="lg:col-span-8 min-w-0 space-y-10">
+        
+        <!-- Executive Summary Takeaway Box -->
+        <div class="bg-gradient-to-br from-slate-900 to-[#081426] text-white rounded-3xl p-6 sm:p-8 border border-amber-500/30 shadow-xl relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+          
+          <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-400 mb-3 relative z-10">
+            <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>Executive Summary & Key Takeaways</span>
+          </div>
+          
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-medium relative z-10">
+            {post.aeoSummary}
+          </p>
+
+          <!-- Key Quick Metrics Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-5 pt-5 border-t border-slate-800 text-xs relative z-10">
+            <div>
+              <div class="text-slate-400 text-[10px] uppercase font-bold">Advisory Scope</div>
+              <div class="font-black text-amber-300">{post.category}</div>
+            </div>
+            <div>
+              <div class="text-slate-400 text-[10px] uppercase font-bold">Target Horizon</div>
+              <div class="font-black text-white">2026 to 2030</div>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <div class="text-slate-400 text-[10px] uppercase font-bold">Verification</div>
+              <div class="font-black text-emerald-400 flex items-center gap-1">
+                <span>RERA & Title Checked</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Semantic Formatted Article Content Card -->
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm">
+          <div class="article-content">
+            <Fragment set:html={renderedContent} />
+          </div>
+        </div>
+
+        <!-- Contextual High-Converting WhatsApp & Booking CTA Box -->
+        <div class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-amber-500/25 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="space-y-2 text-center md:text-left">
+            <div class="inline-flex items-center gap-1.5 text-amber-400 font-bold text-xs uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Direct Commercial Brokerage</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-black text-white leading-snug">
+              Looking to Rent or Lease in this Micro-Market?
+            </h3>
+            <p class="text-xs text-slate-300 max-w-md leading-relaxed">
+              Our Dwarakanagar leasing desk maintains direct landlord listings with clear commercial titles, verified fire NOCs, and zero hidden charges for direct corporate occupiers.
+            </p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 w-full md:w-auto">
+            <a 
+              href={whatsappUrl}
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-6 rounded-2xl shadow-xl transition-all flex items-center justify-center gap-2 whitespace-nowrap active-press cursor-pointer"
+            >
+              <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+              </svg>
+              <span>Enquire on WhatsApp</span>
+            </a>
+            <a 
+              href="/requirement-wizard" 
+              class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3.5 px-5 rounded-2xl border border-slate-700 text-center whitespace-nowrap active-press"
+            >
+              Submit Requirement
+            </a>
+          </div>
+        </div>
+
+        <!-- Structured FAQ Section -->
+        {post.faqs && post.faqs.length > 0 && (
+          <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
+            <div>
+              <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+                Frequently Asked Questions
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+                Commercial Intelligence FAQ: {post.title}
+              </h2>
+            </div>
+
+            <div class="space-y-4">
+              {post.faqs.map((faq, index) => (
+                <div class="bg-slate-50/70 rounded-2xl p-5 border border-slate-200/80">
+                  <h3 class="text-xs sm:text-sm font-bold text-slate-900 mb-2 flex items-start gap-2.5">
+                    <span class="bg-amber-400 text-slate-950 font-black text-[10px] px-2 py-0.5 rounded-md shrink-0">
+                      Q{index + 1}
+                    </span>
+                    <span class="leading-snug">{faq.question}</span>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed pl-8">
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <!-- FAQ Helper WhatsApp Callout -->
+            <div class="p-4 rounded-xl bg-amber-50/80 border border-amber-200 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
+              <div class="text-slate-700 font-medium">
+                Have a specific commercial question not covered in this guide?
+              </div>
+              <a 
+                href={whatsappUrl} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="font-bold text-emerald-700 hover:text-emerald-800 flex items-center gap-1 whitespace-nowrap"
+              >
+                <span>Ask our consultants directly</span>
+                <span>→</span>
+              </a>
+            </div>
+          </section>
+        )}
+
+        <!-- Related Research Articles -->
+        {relatedPosts.length > 0 && (
+          <section class="space-y-6">
+            <div class="flex justify-between items-end">
+              <div>
+                <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+                  Further Reading
+                </span>
+                <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+                  Related Commercial Market Reports
+                </h2>
+              </div>
+              <a href="/blog" class="text-xs font-bold text-blue-700 hover:text-blue-900 flex items-center gap-1">
+                <span>View All 30 Insights</span>
+                <span>→</span>
+              </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+              {relatedPosts.map((rel) => (
+                <a 
+                  href={`/blog/${rel.slug}`} 
+                  class="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
+                >
+                  <div>
+                    <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mb-2.5">
+                      {rel.category}
+                    </span>
+                    <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-blue-800 transition-colors line-clamp-2 leading-snug mb-2">
+                      {rel.title}
+                    </h3>
+                    <p class="text-[11px] text-slate-500 line-clamp-3 leading-relaxed">
+                      {rel.excerpt}
+                    </p>
+                  </div>
+                  <div class="text-[11px] font-bold text-amber-600 mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                    <span>Read Report</span>
+                    <span>→</span>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
+      </article>
+
+      <!-- Institutional Sticky Desktop Sidebar -->
+      <aside class="lg:col-span-4 hidden lg:block space-y-6">
+        <div class="sticky top-24 space-y-6">
+          
+          <!-- Micro-Market Specialist Advisory Card -->
+          <div class="bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm space-y-4">
+            <div class="flex items-center gap-3 pb-4 border-b border-slate-100">
+              <div class="w-12 h-12 rounded-2xl bg-[#040914] text-amber-400 font-black flex items-center justify-center text-sm shadow">
+                NMB
+              </div>
+              <div>
+                <div class="text-xs font-black text-slate-900">Commercial Advisory Desk</div>
+                <div class="text-[11px] text-emerald-600 font-semibold flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                  <span>Active On WhatsApp</span>
+                </div>
+              </div>
+            </div>
+
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Seeking Grade-A commercial office space, PEB warehouse, or highway retail showroom in this micro-market? Contact our senior consultants for verified offline inventory.
+            </p>
+
+            <div class="space-y-2.5 pt-1">
+              <a 
+                href={whatsappUrl} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-4 rounded-xl shadow transition-all flex items-center justify-center gap-2 active-press"
+              >
+                <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span>WhatsApp Instant Match</span>
+              </a>
+
+              <a 
+                href="tel:+917989697898"
+                class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2 active-press"
+              >
+                <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                <span>Call +91 79896 97898</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Commercial Leasing Norms Box -->
+          <div class="bg-gradient-to-br from-[#050e1d] to-[#0c1f3d] text-white rounded-3xl p-6 border border-slate-800 space-y-4">
+            <div class="text-xs font-black uppercase tracking-wider text-amber-400">
+              Commercial Leasing Norms (AP)
+            </div>
+            
+            <div class="space-y-3 text-xs">
+              <div class="flex justify-between items-center pb-2 border-b border-slate-800">
+                <span class="text-slate-400">Lock-in Period</span>
+                <span class="font-bold text-white">24 to 36 Months</span>
+              </div>
+              <div class="flex justify-between items-center pb-2 border-b border-slate-800">
+                <span class="text-slate-400">Security Deposit</span>
+                <span class="font-bold text-white">3 to 6 Months Rent</span>
+              </div>
+              <div class="flex justify-between items-center pb-2 border-b border-slate-800">
+                <span class="text-slate-400">Escalation Clause</span>
+                <span class="font-bold text-amber-300">5% p.a. / 15% triennial</span>
+              </div>
+              <div class="flex justify-between items-center pb-2 border-b border-slate-800">
+                <span class="text-slate-400">Fit-out Grace Period</span>
+                <span class="font-bold text-emerald-400">30 to 90 Days Rent-Free</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-slate-400">Stamp Duty on Deed</span>
+                <span class="font-bold text-white">0.5% to 3% as per AP Act</span>
+              </div>
+            </div>
+
+            <a 
+              href="/compare-rent-vs-lease" 
+              class="block text-center text-xs font-bold text-amber-400 hover:text-amber-300 pt-2 border-t border-slate-800 transition-colors"
+            >
+              Compare Rent vs Lease Deeds →
+            </a>
+          </div>
+
+          <!-- Trustpilot & Verified Ratings Badge -->
+          <div class="bg-white rounded-3xl p-5 border border-slate-200/90 shadow-sm flex items-center gap-3">
+            <img 
+              src="/images/trustpilot-seal.jpg" 
+              alt="Trustpilot Verified Commercial Partner" 
+              class="w-14 h-14 rounded-2xl object-cover shadow-sm shrink-0" 
+              loading="lazy" 
+            />
+            <div>
+              <div class="flex items-center gap-1 mb-1">
+                <div class="bg-[#00b67a] text-white p-0.5 rounded-xs">
+                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                </div>
+                <span class="text-xs font-black text-slate-900">Trustpilot 4.9/5</span>
+              </div>
+              <div class="text-[11px] text-slate-500 leading-tight">
+                Verified Commercial Brokerage Partner · 128+ Corporate Reviews
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
 
     </div>
   </div>
 
-  <!-- Main Article Body -->
-  <article class="max-w-4xl mx-auto px-4 py-12">
-    
-    <!-- EXECUTIVE SUMMARY QUICK TAKEAWAY BOX -->
-    <div class="bg-gradient-to-br from-amber-50 to-orange-50/40 border-2 border-amber-300/80 rounded-3xl p-6 sm:p-8 mb-12 shadow-sm">
-      <div class="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-amber-900 mb-2">
-        <svg class="w-4 h-4 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        <span>Executive Summary & Key Takeaways</span>
-      </div>
-      <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">
-        {post.aeoSummary}
-      </p>
+  <!-- Mobile Bottom Sticky CTA Strip -->
+  <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#040914]/95 backdrop-blur-md border-t border-slate-800 p-3 px-4 flex items-center justify-between gap-3 safe-area-pb">
+    <div class="min-w-0">
+      <div class="text-[11px] text-slate-400 truncate">Commercial Requirement?</div>
+      <div class="text-xs font-black text-white truncate">{post.title}</div>
     </div>
+    <a 
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="bg-[#25d366] text-slate-950 font-black text-xs py-2.5 px-4 rounded-xl shadow-lg shrink-0 flex items-center gap-1.5 active-press"
+    >
+      <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
 
-    <!-- Core Clean Semantic HTML Content (No Raw Markdown Artifacts) -->
-    <div class="prose prose-slate max-w-none prose-headings:font-black prose-headings:text-slate-900 prose-h2:text-2xl prose-h2:sm:text-3xl prose-h2:mt-10 prose-h2:mb-4 prose-h3:text-lg prose-h3:sm:text-xl prose-h3:mt-8 prose-h3:mb-3 prose-p:text-slate-700 prose-p:leading-relaxed prose-p:mb-4 prose-ul:my-4 prose-ul:list-disc prose-ul:pl-6 prose-ol:my-4 prose-ol:list-decimal prose-ol:pl-6 prose-li:text-slate-700 prose-li:mb-2 prose-strong:font-bold prose-strong:text-slate-900 prose-table:my-8 prose-table:w-full prose-table:text-xs sm:prose-table:text-sm prose-table:border-collapse prose-th:bg-slate-100 prose-th:p-3.5 prose-th:text-slate-900 prose-th:font-bold prose-th:border prose-th:border-slate-200 prose-td:p-3.5 prose-td:border prose-td:border-slate-200 prose-blockquote:border-l-4 prose-blockquote:border-amber-500 prose-blockquote:bg-amber-50/50 prose-blockquote:p-4 prose-blockquote:rounded-r-xl prose-blockquote:italic">
-      <Fragment set:html={renderedContent} />
-    </div>
+  <!-- Scroll Progress Script -->
+  <script>
+    const progressBar = document.getElementById('reading-progress');
+    if (progressBar) {
+      window.addEventListener('scroll', () => {
+        const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+        if (totalHeight > 0) {
+          const progress = window.scrollY / totalHeight;
+          progressBar.style.transform = `scaleX(${progress})`;
+        }
+      }, { passive: true });
+    }
+  </script>
 
-    <!-- CONTEXTUAL HIGH-CONVERTING WHATSAPP CTA BOX -->
-    <div class="my-14 bg-gradient-to-r from-[#030814] via-[#071326] to-[#0f2240] text-white rounded-3xl p-6 sm:p-10 shadow-2xl border border-amber-500/25 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <div class="space-y-2">
-        <div class="inline-flex items-center gap-1.5 text-amber-400 font-bold text-xs uppercase tracking-wider">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>Verified Commercial Inventory</span>
-        </div>
-        <h3 class="text-xl sm:text-2xl font-black text-white leading-snug">
-          Looking to Rent or Lease in this Corridor?
-        </h3>
-        <p class="text-xs text-slate-300 max-w-md leading-relaxed">
-          Our Dwarakanagar leasing desk maintains verified offline inventory with zero hidden brokerage for direct enterprise tenants.
-        </p>
-      </div>
-
-      <div class="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-        <a 
-          href={whatsappUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-6 rounded-2xl shadow-xl transition-all flex items-center justify-center gap-2 whitespace-nowrap active-press cursor-pointer"
-        >
-          <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24">
-            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
-          </svg>
-          <span>Chat on WhatsApp →</span>
-        </a>
-        <a 
-          href="/requirement-wizard" 
-          class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3.5 px-5 rounded-2xl border border-slate-700 text-center whitespace-nowrap active-press"
-        >
-          Submit Requirement
-        </a>
-      </div>
-    </div>
-
-    <!-- STRUCTURED FAQ SECTION (AEO & RICH SNIPPETS) -->
-    {post.faqs && post.faqs.length > 0 && (
-      <section class="my-14 pt-10 border-t border-slate-200">
-        <div class="mb-8">
-          <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
-            Frequently Asked Questions
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
-            Common Questions on {post.title}
-          </h2>
-        </div>
-
-        <div class="space-y-4">
-          {post.faqs.map((faq, index) => (
-            <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200/90 shadow-sm">
-              <h3 class="text-sm sm:text-base font-bold text-slate-900 mb-2 flex items-start gap-2">
-                <span class="text-amber-600 font-extrabold">Q{index + 1}:</span>
-                <span>{faq.question}</span>
-              </h3>
-              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed pl-6">
-                {faq.answer}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
-    )}
-
-    <!-- RELATED RESEARCH ARTICLES -->
-    {relatedPosts.length > 0 && (
-      <section class="my-14 pt-10 border-t border-slate-200">
-        <div class="flex justify-between items-end mb-6">
-          <div>
-            <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
-              Related Research
-            </span>
-            <h2 class="text-xl sm:text-2xl font-black text-slate-900">
-              Continue Reading Commercial Insights
-            </h2>
-          </div>
-          <a href="/blog" class="text-xs font-bold text-blue-700 hover:text-blue-900">
-            View All 30 Insights →
-          </a>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-          {relatedPosts.map((rel) => (
-            <a 
-              href={`/blog/${rel.slug}`} 
-              class="group bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between"
-            >
-              <div>
-                <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full inline-block mb-2">
-                  {rel.category}
-                </span>
-                <h3 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-blue-800 transition-colors line-clamp-2 mb-2">
-                  {rel.title}
-                </h3>
-                <p class="text-[11px] text-slate-500 line-clamp-2">
-                  {rel.excerpt}
-                </p>
-              </div>
-              <div class="text-[11px] font-bold text-amber-600 mt-4 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                <span>Read Full Analysis</span>
-                <span>→</span>
-              </div>
-            </a>
-          ))}
-        </div>
-      </section>
-    )}
-
-  </article>
-
-  <!-- SCHEMA.ORG JSON-LD FOR ARTICLE & FAQPAGE (AEO & RICH RESULTS) -->
+  <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json" set:html={JSON.stringify({
     "@context": "https://schema.org",
     "@graph": [
@@ -260,7 +495,7 @@ const relatedPosts = BLOG_POSTS
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Blog",
+            "name": "Commercial Research",
             "item": "https://nmbleasingsolutions.com/blog"
           },
           {

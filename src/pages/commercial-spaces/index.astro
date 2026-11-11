@@ -1,0 +1,135 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { COMMERCIAL_SPACES } from '../../data/commercialSpaces';
+
+const assetTypes = ['All', 'Office', 'Retail', 'Warehouse', 'Industrial', 'Building', 'Land'];
+---
+
+<Layout 
+  title="Commercial Spaces for Rent & Lease Directory | NMB Leasing"
+  description="Explore 115 verified commercial spaces for rent and lease across Visakhapatnam, Vijayawada, and AP. Grade-A offices, retail showrooms, warehouses, and industrial sheds."
+>
+  <!-- Hero Banner -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-14 pb-20 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b0a_1px,transparent_1px),linear-gradient(to_bottom,#1e293b0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+
+    <div class="max-w-7xl mx-auto text-center relative z-10">
+      <nav class="flex items-center justify-center gap-2 text-xs text-slate-400 mb-6 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Commercial Spaces Directory</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-4 uppercase tracking-widest bg-amber-950/70 border border-amber-500/30 px-3.5 py-1.5 rounded-full shadow-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>115 Verified Commercial Spaces</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black mb-5 tracking-tight text-white leading-tight">
+        Commercial Spaces Directory
+      </h1>
+
+      <p class="text-xs sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
+        Browse curated commercial spaces by category and micro-market across Visakhapatnam, Vijayawada, and Andhra Pradesh. Clear titles, 100% DG backup, and direct landlord coordination.
+      </p>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    
+    <!-- Asset Type Filter Tabs -->
+    <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-3 mb-10 border-b border-slate-200 text-xs font-bold">
+      {assetTypes.map((type, idx) => (
+        <button 
+          class={`asset-pill ${idx === 0 ? 'bg-[#0b172a] text-white shadow-sm' : 'bg-slate-100 hover:bg-slate-200 text-slate-700'} px-4 py-2 rounded-xl whitespace-nowrap transition-colors active-press cursor-pointer`}
+          data-type={type}
+        >
+          {type === 'All' ? 'All 115 Spaces' : `${type} Spaces`}
+        </button>
+      ))}
+    </div>
+
+    <!-- 115 Spaces Grid -->
+    <div id="spaces-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
+      {COMMERCIAL_SPACES.map((space) => (
+        <article 
+          class="space-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
+          data-type={space.assetType}
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200/60 px-2.5 py-0.5 rounded-full">
+                {space.assetType} · {space.cityName}
+              </span>
+              <span class="text-[11px] font-black text-amber-600 bg-amber-50 px-2.5 py-0.5 rounded-full border border-amber-200/60">
+                {space.rentalRate}
+              </span>
+            </div>
+
+            <h2 class="text-base font-bold text-slate-900 hover:text-blue-800 transition-colors leading-snug mb-2">
+              <a href={`/commercial-spaces/${space.slug}`}>
+                {space.title}
+              </a>
+            </h2>
+
+            <p class="text-xs text-slate-500 line-clamp-3 leading-relaxed mb-4">
+              {space.description}
+            </p>
+
+            <div class="p-3 rounded-2xl bg-slate-50 border border-slate-100 text-xs space-y-1 mb-5">
+              <div class="flex justify-between text-[11px]">
+                <span class="text-slate-400">Typical Size:</span>
+                <span class="font-bold text-slate-800">{space.specs.typicalSizes}</span>
+              </div>
+              <div class="flex justify-between text-[11px]">
+                <span class="text-slate-400">Lock-in Period:</span>
+                <span class="font-bold text-slate-800">{space.specs.lockInPeriod}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-[11px] text-slate-400 font-medium">
+              {space.locationName}
+            </span>
+            <a 
+              href={`/commercial-spaces/${space.slug}`}
+              class="text-xs font-bold text-[#0b172a] hover:text-amber-600 flex items-center gap-1 group transition-colors whitespace-nowrap"
+            >
+              <span>View Details</span>
+              <span class="group-hover:translate-x-1 transition-transform">→</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+
+  </main>
+
+  <!-- Interactive Filter Script -->
+  <script>
+    const pills = document.querySelectorAll<HTMLButtonElement>('.asset-pill');
+    const cards = document.querySelectorAll<HTMLElement>('.space-card');
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        pills.forEach((p) => {
+          p.classList.remove('bg-[#0b172a]', 'text-white', 'shadow-sm');
+          p.classList.add('bg-slate-100', 'text-slate-700');
+        });
+        pill.classList.remove('bg-slate-100', 'text-slate-700');
+        pill.classList.add('bg-[#0b172a]', 'text-white', 'shadow-sm');
+
+        const selected = pill.getAttribute('data-type');
+        cards.forEach((card) => {
+          const cardType = card.getAttribute('data-type');
+          if (selected === 'All' || cardType === selected) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</Layout>

@@ -19,30 +19,64 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
   title="Commercial Real Estate Research, Trends & Legal Guides | NMB Leasing"
   description="Explore 30 authoritative commercial leasing guides, commercial market forecasts, rent vs lease legal structures, and infrastructure updates across Andhra Pradesh."
 >
-  <!-- Header Banner -->
-  <div class="bg-gradient-to-b from-[#030814] via-[#071326] to-[#0d2242] text-white pt-16 pb-20 px-4 border-b border-slate-800">
-    <div class="max-w-7xl mx-auto text-center">
-      <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-3 uppercase tracking-widest bg-amber-950/70 border border-amber-500/30 px-3 py-1 rounded-full">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span>Commercial Research & Market Intelligence</span>
-      </div>
-      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black mb-4 tracking-tight">
-        Commercial Real Estate Intelligence
-      </h1>
-      <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
-        Authoritative research on Google & Adani megaprojects, Bhogapuram Aerocity, office rent vs lease legal frameworks, and commercial rates across Andhra Pradesh.
-      </p>
-    </div>
-  </div>
+  <!-- Institutional Hero Banner -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-14 pb-20 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#1e293b0a_1px,transparent_1px),linear-gradient(to_bottom,#1e293b0a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
 
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="max-w-7xl mx-auto text-center relative z-10">
+      <!-- Breadcrumb -->
+      <nav class="flex items-center justify-center gap-2 text-xs text-slate-400 mb-6 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Commercial Research & Intelligence</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-4 uppercase tracking-widest bg-amber-950/70 border border-amber-500/30 px-3.5 py-1.5 rounded-full shadow-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Commercial Intelligence Desk · Visakhapatnam & AP</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black mb-5 tracking-tight text-white leading-tight">
+        Commercial Market Research & Intelligence
+      </h1>
+
+      <p class="text-xs sm:text-base text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
+        Authoritative analysis on the Google and Adani 1GW AI Data Center, Bhogapuram Aerocity, corporate office rates, PEB warehouse yields, and commercial lease structuring across Andhra Pradesh.
+      </p>
+
+      <!-- Quick Trust Indicators -->
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 mt-8 pt-6 border-t border-slate-800/80 text-xs text-slate-300">
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <span class="font-semibold">30 Verified Market Reports</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/></svg>
+          <span class="font-semibold">Vizag, Vijayawada & AP Corridors</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <div class="bg-[#00b67a] text-white p-0.5 rounded-xs flex items-center justify-center">
+            <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <span class="font-semibold">Trustpilot 4.9 Rated Partner</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
     
     <!-- FEATURED SPOTLIGHT POSTS (TOP 3 MEGA-PROJECTS) -->
-    <div class="mb-16">
-      <div class="flex items-center gap-2 mb-6">
-        <span class="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
-          <svg class="w-3.5 h-3.5 fill-current text-amber-500" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-          <span>Featured Investigations</span>
+    <section class="mb-16">
+      <div class="flex items-center justify-between mb-6">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+          <span class="text-xs font-black uppercase tracking-wider text-slate-900">
+            Featured Investigations & Megaprojects
+          </span>
+        </div>
+        <span class="text-xs font-semibold text-slate-500 hidden sm:inline">
+          High-Impact Economic Catalysts (2026-2030)
         </span>
       </div>
 
@@ -54,8 +88,8 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
           >
             <div>
               <div class="flex justify-between items-center text-[10px] font-bold text-amber-300 mb-3 uppercase tracking-wider">
-                <span>{post.category}</span>
-                <span>{post.readTime}</span>
+                <span class="bg-amber-950/80 border border-amber-500/30 px-2.5 py-0.5 rounded-full">{post.category}</span>
+                <span class="text-slate-400">{post.readTime}</span>
               </div>
               <h2 class="text-base sm:text-lg font-black leading-snug mb-3 group-hover:text-amber-300 transition-colors">
                 {post.title}
@@ -66,78 +100,113 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
             </div>
 
             <div class="pt-4 border-t border-slate-700/60 flex items-center justify-between text-xs font-bold text-amber-400">
-              <span>Read Full Analysis</span>
+              <span>Read Full Report</span>
               <span class="group-hover:translate-x-1 transition-transform">→</span>
             </div>
           </a>
         ))}
       </div>
-    </div>
+    </section>
 
-    <!-- CATEGORY FILTER TABS -->
-    <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-3 mb-10 border-b border-slate-200 text-xs font-bold">
-      <button 
-        class="filter-pill bg-[#0b172a] text-white px-4 py-2 rounded-xl whitespace-nowrap shadow-sm active-press cursor-pointer"
-        data-category="All"
-      >
-        All 30 Guides
-      </button>
-      {categories.slice(1).map((cat) => (
-        <button 
-          class="filter-pill bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl whitespace-nowrap transition-colors active-press cursor-pointer"
-          data-category={cat}
-        >
-          {cat}
-        </button>
-      ))}
-    </div>
+    <!-- SEARCH & CATEGORY FILTER TABS -->
+    <section class="mb-10 space-y-4">
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+        
+        <!-- Category Filter Pills -->
+        <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1 text-xs font-bold">
+          <button 
+            class="filter-pill bg-[#0b172a] text-white px-4 py-2 rounded-xl whitespace-nowrap shadow-sm active-press cursor-pointer"
+            data-category="All"
+          >
+            All 30 Guides
+          </button>
+          {categories.slice(1).map((cat) => (
+            <button 
+              class="filter-pill bg-slate-100 hover:bg-slate-200 text-slate-700 px-4 py-2 rounded-xl whitespace-nowrap transition-colors active-press cursor-pointer"
+              data-category={cat}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+
+        <!-- Search Filter Input -->
+        <div class="relative w-full sm:w-72 shrink-0">
+          <input 
+            type="text" 
+            id="blog-search" 
+            placeholder="Search topics (e.g. airport, rates, stamp duty)..." 
+            class="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2 pl-9 text-xs text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500/50 shadow-sm"
+          />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </div>
+
+      </div>
+    </section>
 
     <!-- COMPLETE 30 BLOGS GRID -->
-    <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+    <section id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
       {BLOG_POSTS.map((post) => (
         <article 
-          class="blog-card bg-white rounded-3xl p-6 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
+          class="blog-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
           data-category={post.category}
+          data-title={post.title.toLowerCase()}
+          data-excerpt={post.excerpt.toLowerCase()}
         >
           <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center justify-between gap-2 mb-3.5">
               <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200/60 px-2.5 py-0.5 rounded-full">
                 {post.category}
               </span>
-              <span class="text-[10px] font-semibold text-slate-400">
+              <span class="text-[11px] font-semibold text-slate-400">
                 {post.readTime}
               </span>
             </div>
 
-            <h2 class="text-base font-bold text-slate-900 hover:text-blue-800 transition-colors leading-snug mb-2.5">
-              <a href={`/blog/${post.slug}`}>
+            <h2 class="text-base font-bold text-slate-900 hover:text-blue-800 transition-colors leading-snug mb-3">
+              <a href={`/blog/${post.slug}`} class="line-clamp-2">
                 {post.title}
               </a>
             </h2>
 
-            <p class="text-xs text-slate-500 line-clamp-3 leading-relaxed mb-5">
+            <p class="text-xs text-slate-500 line-clamp-3 leading-relaxed mb-6 font-normal">
               {post.excerpt}
             </p>
           </div>
 
           <div class="pt-4 border-t border-slate-100 flex items-center justify-between">
-            <span class="text-[10px] font-semibold text-slate-400">
-              {post.intent} Focus
+            <span class="text-[10px] font-semibold text-slate-400 flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-slate-300"></span>
+              <span>{post.intent} Intent</span>
             </span>
             <a 
               href={`/blog/${post.slug}`} 
-              class="text-xs font-bold text-[#0b172a] hover:text-amber-600 flex items-center gap-1 group"
+              class="text-xs font-bold text-[#0b172a] hover:text-amber-600 flex items-center gap-1 group transition-colors"
             >
-              <span>Read Insight</span>
+              <span>Read Report</span>
               <span class="group-hover:translate-x-1 transition-transform">→</span>
             </a>
           </div>
         </article>
       ))}
+    </section>
+
+    <!-- No Search Results Fallback (Hidden by default) -->
+    <div id="no-results" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 my-8">
+      <div class="text-slate-400 text-sm font-semibold mb-2">No matching reports found</div>
+      <p class="text-xs text-slate-500 max-w-sm mx-auto mb-4">
+        Try searching for terms like "office", "warehouse", "airport", "data center", or "stamp duty".
+      </p>
+      <button 
+        id="reset-search"
+        class="bg-slate-900 text-white text-xs font-bold py-2 px-4 rounded-xl cursor-pointer"
+      >
+        Reset Filters
+      </button>
     </div>
 
     <!-- DIRECT WHATSAPP ADVISORY CALLOUT -->
-    <div class="mt-20 bg-gradient-to-r from-emerald-950 via-[#060e1c] to-[#0a172c] text-white rounded-3xl p-8 sm:p-12 border border-emerald-500/30 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
+    <section class="mt-20 bg-gradient-to-r from-emerald-950 via-[#060e1c] to-[#0a172c] text-white rounded-3xl p-8 sm:p-12 border border-emerald-500/30 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-2xl">
       <div class="space-y-2 text-center sm:text-left">
         <span class="text-emerald-400 text-xs font-bold uppercase tracking-wider block">
           Local Commercial Advisory Desk
@@ -145,8 +214,8 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
         <h3 class="text-2xl sm:text-3xl font-black">
           Have Questions on Rates, Legal Deeds or Zoning?
         </h3>
-        <p class="text-xs sm:text-sm text-slate-300 max-w-lg">
-          Speak with our commercial property consultants in Dwarakanagar. We provide verified property valuations and off-market inventory.
+        <p class="text-xs sm:text-sm text-slate-300 max-w-lg leading-relaxed">
+          Speak with our commercial property consultants in Dwarakanagar. We provide verified property valuations, RERA due diligence, and off-market inventory.
         </p>
       </div>
 
@@ -154,25 +223,53 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
         href="https://wa.me/917989697898?text=Hello%20NMB%2C%20I%20read%20your%20commercial%20research%20blogs%20and%20want%20to%20consult%20an%20expert."
         target="_blank"
         rel="noopener noreferrer"
-        class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs sm:text-sm py-4 px-6 rounded-2xl whitespace-nowrap shadow-xl transition-all flex items-center gap-2 active-press"
+        class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs sm:text-sm py-4 px-6 rounded-2xl whitespace-nowrap shadow-xl transition-all flex items-center gap-2 active-press cursor-pointer"
       >
         <svg class="w-5 h-5 fill-current text-slate-950" viewBox="0 0 24 24">
           <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
         </svg>
         <span>Chat on WhatsApp Desk →</span>
       </a>
-    </div>
+    </section>
 
-  </div>
+  </main>
 
-  <!-- Interactive Category Filter Script -->
+  <!-- Interactive Category & Search Filter Script -->
   <script>
-    const pills = document.querySelectorAll('.filter-pill');
-    const cards = document.querySelectorAll('.blog-card');
+    const pills = document.querySelectorAll<HTMLButtonElement>('.filter-pill');
+    const cards = document.querySelectorAll<HTMLElement>('.blog-card');
+    const searchInput = document.getElementById('blog-search') as HTMLInputElement;
+    const noResults = document.getElementById('no-results');
+    const resetBtn = document.getElementById('reset-search');
+
+    let currentCategory = 'All';
+    let searchQuery = '';
+
+    function filterPosts() {
+      let visibleCount = 0;
+      cards.forEach((card) => {
+        const cardCat = card.getAttribute('data-category') || '';
+        const title = card.getAttribute('data-title') || '';
+        const excerpt = card.getAttribute('data-excerpt') || '';
+
+        const matchesCat = currentCategory === 'All' || cardCat === currentCategory;
+        const matchesSearch = !searchQuery || title.includes(searchQuery) || excerpt.includes(searchQuery);
+
+        if (matchesCat && matchesSearch) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (noResults) {
+        noResults.style.display = visibleCount === 0 ? 'block' : 'none';
+      }
+    }
 
     pills.forEach((pill) => {
       pill.addEventListener('click', () => {
-        // Reset classes
         pills.forEach((p) => {
           p.classList.remove('bg-[#0b172a]', 'text-white', 'shadow-sm');
           p.classList.add('bg-slate-100', 'text-slate-700');
@@ -180,16 +277,25 @@ const featuredPosts = BLOG_POSTS.filter((p) => p.featured).slice(0, 3);
         pill.classList.remove('bg-slate-100', 'text-slate-700');
         pill.classList.add('bg-[#0b172a]', 'text-white', 'shadow-sm');
 
-        const selected = pill.getAttribute('data-category');
-        cards.forEach((card) => {
-          const cardCat = card.getAttribute('data-category');
-          if (selected === 'All' || cardCat === selected) {
-            (card as HTMLElement).style.display = 'flex';
-          } else {
-            (card as HTMLElement).style.display = 'none';
-          }
-        });
+        currentCategory = pill.getAttribute('data-category') || 'All';
+        filterPosts();
       });
     });
+
+    if (searchInput) {
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = (e.target as HTMLInputElement).value.toLowerCase().trim();
+        filterPosts();
+      });
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        if (searchInput) searchInput.value = '';
+        searchQuery = '';
+        const allPill = document.querySelector('.filter-pill[data-category="All"]') as HTMLButtonElement;
+        if (allPill) allPill.click();
+      });
+    }
   </script>
 </Layout>
