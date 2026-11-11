@@ -5,5 +5,6 @@ Allow: /
 # Specification: https://llmstxt.org/
 # Path: /llms.txt
 
+Sitemap: https://nmbleasingsolutions.com/sitemap.xml
 Sitemap: https://nmbleasingsolutions.com/sitemap-index.xml
 Sitemap: https://nmbleasingsolutions.com/sitemap-0.xml
