@@ -37,6 +37,102 @@ const cities = ['All', 'Visakhapatnam', 'Vijayawada', 'Kakinada', 'Rajahmundry',
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
     
+    <!-- Official Ground Reality Benchmark Rate Card Section (Direct from Advisory Desk) -->
+    <section class="mb-14 bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-sm">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6 pb-6 border-b border-slate-100">
+        <div>
+          <div class="inline-flex items-center gap-2 text-xs font-bold text-amber-600 uppercase tracking-widest bg-amber-50 border border-amber-200/60 px-3 py-1 rounded-full mb-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span>2026 Ground Reality Rate Card</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            Visakhapatnam Commercial Micro-Market Corridors
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl font-normal">
+            Ground-verified monthly lease benchmarks per sq.ft across the 20 prime commercial corridors of Visakhapatnam, directly curated by our Dwarakanagar commercial advisory desk.
+          </p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-3 py-1.5 rounded-xl">
+            100% Verified By NMB Desk
+          </span>
+        </div>
+      </div>
+
+      <!-- Master Rate Card Table -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-xs">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[700px]">
+          <thead>
+            <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+              <th class="p-3.5 sm:p-4">#</th>
+              <th class="p-3.5 sm:p-4">Micro-Market Corridor</th>
+              <th class="p-3.5 sm:p-4">Grade-A Corporate Office</th>
+              <th class="p-3.5 sm:p-4">Furnished Plug & Play</th>
+              <th class="p-3.5 sm:p-4">High-Street Retail Showroom</th>
+              <th class="p-3.5 sm:p-4">PEB Warehouse / Godown</th>
+              <th class="p-3.5 sm:p-4 text-right">Explore</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 font-medium">
+            {LOCATIONS.slice(0, 20).map((loc, idx) => (
+              <tr class={`hover:bg-amber-50/40 transition-colors ${idx % 2 === 1 ? 'bg-slate-50/40' : 'bg-white'}`}>
+                <td class="p-3.5 sm:p-4 text-slate-400 font-bold text-xs">{idx + 1}</td>
+                <td class="p-3.5 sm:p-4 font-black text-slate-900">
+                  <a href={`/locations/${loc.slug}`} class="hover:text-amber-600 transition-colors">
+                    {loc.name}
+                  </a>
+                </td>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-800">
+                  ₹{loc.officeRent} <span class="text-[10px] text-slate-400 font-normal">/ sq.ft</span>
+                </td>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-800">
+                  {loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? (
+                    <span class="text-amber-700">₹{loc.plugAndPlayRent} <span class="text-[10px] text-slate-400 font-normal">/ sq.ft</span></span>
+                  ) : (
+                    <span class="text-slate-400 font-semibold text-xs">NA</span>
+                  )}
+                </td>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-800">
+                  <span class="text-emerald-700">₹{loc.retailRent} <span class="text-[10px] text-slate-400 font-normal">/ sq.ft</span></span>
+                </td>
+                <td class="p-3.5 sm:p-4 text-xs font-semibold">
+                  {loc.warehouseRent.toLowerCase().includes('no warehouse') ? (
+                    <span class="text-slate-400 italic">No Warehouse in Area</span>
+                  ) : loc.warehouseRent === 'NA' ? (
+                    <span class="text-slate-400">NA</span>
+                  ) : (
+                    <span class="font-bold text-slate-900">₹{loc.warehouseRent} <span class="text-[10px] text-slate-400 font-normal">/ sq.ft</span></span>
+                  )}
+                </td>
+                <td class="p-3.5 sm:p-4 text-right">
+                  <a 
+                    href={`/locations/${loc.slug}`}
+                    class="text-xs font-bold text-amber-700 hover:text-amber-800 inline-flex items-center gap-1 bg-amber-50/80 hover:bg-amber-100/80 px-2.5 py-1 rounded-lg transition-colors"
+                  >
+                    <span>View Hub</span>
+                    <span>→</span>
+                  </a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-500 pt-3 border-t border-slate-100">
+        <p>All rates represent actual contracted base rent per square foot per month in Visakhapatnam. CAM, GST, and utility deposits apply separately.</p>
+        <a 
+          href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20please%20share%20the%20verified%20commercial%20rate%20card%20dossier."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="font-bold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1.5 whitespace-nowrap"
+        >
+          <span>Download PDF Rate Card on WhatsApp</span>
+          <span>→</span>
+        </a>
+      </div>
+    </section>
+
     <!-- City Filter Tabs -->
     <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-3 mb-10 border-b border-slate-200 text-xs font-bold">
       {cities.map((city, idx) => (
@@ -78,12 +174,20 @@ const cities = ['All', 'Visakhapatnam', 'Vijayawada', 'Kakinada', 'Rajahmundry',
 
             <div class="grid grid-cols-2 gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-100 text-xs mb-5">
               <div>
-                <div class="text-[10px] text-slate-400 uppercase font-semibold">Office Rent</div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Grade-A Office</div>
                 <div class="font-black text-slate-900">₹{loc.officeRent}</div>
               </div>
               <div>
-                <div class="text-[10px] text-slate-400 uppercase font-semibold">Retail Rent</div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Retail Showroom</div>
                 <div class="font-black text-amber-600">₹{loc.retailRent}</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Plug & Play</div>
+                <div class="font-bold text-slate-700">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent}` : 'NA'}</div>
+              </div>
+              <div>
+                <div class="text-[10px] text-slate-400 uppercase font-semibold">Warehouse</div>
+                <div class="font-bold text-slate-700">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'NA' : `₹${loc.warehouseRent}`}</div>
               </div>
             </div>
           </div>

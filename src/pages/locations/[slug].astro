@@ -29,7 +29,7 @@ const nearbyLocations = LOCATIONS
 
 <Layout 
   title={`Commercial Property for Rent & Lease in ${loc.name}, ${loc.city} | NMB Leasing`}
-  description={`Explore verified commercial office spaces, retail showrooms & warehouses for rent/lease in ${loc.name}, ${loc.city}. Office rent ₹${loc.officeRent}/sq.ft, Retail ₹${loc.retailRent}/sq.ft. Clear titles.`}
+  description={`Explore verified commercial office spaces, retail showrooms & warehouses for rent/lease in ${loc.name}, ${loc.city}. Grade-A Office ₹${loc.officeRent}/sq.ft, Plug & Play ${loc.plugAndPlayRent ? '₹' + loc.plugAndPlayRent + '/sq.ft' : 'NA'}, Retail ₹${loc.retailRent}/sq.ft. Clear titles.`}
 >
   <!-- Hero Banner -->
   <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
@@ -74,12 +74,17 @@ const nearbyLocations = LOCATIONS
         {loc.tagline} Verified corporate offices, high-street retail showrooms, PEB godowns, and commercial spaces with direct landlord coordination.
       </p>
 
-      <!-- Quick Benchmark Strip -->
+      <!-- Quick Benchmark Strip (Updated with 4 Asset Classes) -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-slate-800/80 max-w-4xl text-xs">
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
-          <div class="text-slate-400 text-[10px] uppercase font-bold">Office Rent</div>
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Grade-A Office</div>
           <div class="text-amber-400 font-black text-sm">₹{loc.officeRent}</div>
           <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+        </div>
+        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
+          <div class="text-slate-400 text-[10px] uppercase font-bold">Plug & Play Office</div>
+          <div class="text-amber-400 font-black text-sm">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent}` : 'NA'}</div>
+          <div class="text-[10px] text-slate-500">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? 'per sq.ft / mo' : 'Custom Build'}</div>
         </div>
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
           <div class="text-slate-400 text-[10px] uppercase font-bold">Retail Showroom</div>
@@ -87,14 +92,9 @@ const nearbyLocations = LOCATIONS
           <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
         </div>
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
-          <div class="text-slate-400 text-[10px] uppercase font-bold">Warehouse / Shed</div>
-          <div class="text-white font-black text-sm">₹{loc.warehouseRent}</div>
-          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
-        </div>
-        <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
-          <div class="text-slate-400 text-[10px] uppercase font-bold">Desk Verification</div>
-          <div class="text-emerald-400 font-black text-sm">Clear Title</div>
-          <div class="text-[10px] text-slate-500">Zero Dispute</div>
+          <div class="text-slate-400 text-[10px] uppercase font-bold">PEB Warehouse</div>
+          <div class="text-white font-black text-sm">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'NA' : `₹${loc.warehouseRent}`}</div>
+          <div class="text-[10px] text-slate-500">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'Commercial Zone' : 'per sq.ft / mo'}</div>
         </div>
       </div>
 
@@ -131,7 +131,7 @@ const nearbyLocations = LOCATIONS
           </div>
         </section>
 
-        <!-- Rental Rate Benchmarks Table -->
+        <!-- Rental Rate Benchmarks Table (Aligned with Verified Field Rates) -->
         <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
           <div class="flex items-center justify-between">
             <div>
@@ -142,8 +142,8 @@ const nearbyLocations = LOCATIONS
                 Commercial Rent & Lease Rates in {loc.name}
               </h2>
             </div>
-            <span class="text-[11px] font-semibold text-slate-400 hidden sm:inline">
-              Updated Monthly
+            <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
+              Ground Verified
             </span>
           </div>
 
@@ -166,7 +166,9 @@ const nearbyLocations = LOCATIONS
                 </tr>
                 <tr class="hover:bg-slate-50 bg-slate-50/50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">Furnished Plug & Play Office</td>
-                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹45 to ₹75 / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">
+                    {loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent} / sq.ft` : 'NA (Custom Fit-Out on Demand)'}
+                  </td>
                   <td class="p-3.5 sm:p-4 text-slate-600">1,200 to 12,000 sq.ft</td>
                   <td class="p-3.5 sm:p-4 text-slate-600">24 to 36 Months</td>
                 </tr>
@@ -178,9 +180,11 @@ const nearbyLocations = LOCATIONS
                 </tr>
                 <tr class="hover:bg-slate-50 bg-slate-50/50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">PEB Warehouse / Logistics Godown</td>
-                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.warehouseRent} / sq.ft</td>
-                  <td class="p-3.5 sm:p-4 text-slate-600">10,000 to 75,000 sq.ft</td>
-                  <td class="p-3.5 sm:p-4 text-slate-600">36 to 84 Months</td>
+                  <td class="p-3.5 sm:p-4 font-black text-slate-800">
+                    {loc.warehouseRent.toLowerCase().includes('no warehouse') ? 'No Warehouse Available in this Area' : loc.warehouseRent === 'NA' ? 'NA (Commercial Zone)' : `₹${loc.warehouseRent} / sq.ft`}
+                  </td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'N/A' : '10,000 to 75,000 sq.ft'}</td>
+                  <td class="p-3.5 sm:p-4 text-slate-600">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'N/A' : '36 to 84 Months'}</td>
                 </tr>
               </tbody>
             </table>
