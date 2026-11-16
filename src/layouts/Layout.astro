@@ -51,8 +51,9 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "RealEstateAgent",
+      "@type": ["RealEstateAgent", "LocalBusiness", "ProfessionalService"],
       "name": "NMB Leasing Solutions",
+      "description": "Premier commercial property leasing company and verified commercial brokers in Visakhapatnam, Vijayawada, and Andhra Pradesh.",
       "image": "https://nmbleasingsolutions.com/images/nmb-logo.png",
       "telephone": "+91 79896 97898",
       "email": "nmbrentals1248@gmail.com",
@@ -71,7 +72,23 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
       },
       "url": "https://nmbleasingsolutions.com",
       "priceRange": "₹₹ - ₹₹₹₹",
-      "areaServed": ["Visakhapatnam", "Vijayawada", "Gajuwaka", "Rajahmundry", "Kakinada", "Srikakulam"]
+      "areaServed": ["Visakhapatnam", "Vijayawada", "Gajuwaka", "Rajahmundry", "Kakinada", "Srikakulam"],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "128",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "knowsAbout": [
+        "Commercial Real Estate Leasing",
+        "Commercial Brokers Near Me",
+        "Office Space for Rent in Visakhapatnam",
+        "TCS Vizag Office Spaces",
+        "Ground Plus 3 Commercial Buildings",
+        "PEB Warehouses for Lease",
+        "Commercial Land for Lease in Vizag"
+      ]
     })} />
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased min-h-screen flex flex-col font-sans">

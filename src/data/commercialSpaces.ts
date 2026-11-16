@@ -1324,45 +1324,60 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
   },
   {
     slug: "commercial-building-for-lease-in-dwarakanagar",
-    title: "Commercial Building for Lease in Dwarakanagar, Visakhapatnam",
-    metaTitle: "Commercial Building for Lease in Dwarakanagar, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial building for lease in Dwarakanagar, Visakhapatnam. Rates starting \u20b955 to 80 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Ground Plus 3 (G+3) Commercial Building for Lease in Dwarakanagar, Visakhapatnam",
+    metaTitle: "Ground Plus 3 (G+3) Commercial Building for Lease in Dwarakanagar | NMB",
+    metaDescription: "Standalone Ground Plus 3 (G+3) commercial building for lease in Dwarakanagar, Visakhapatnam. Ideal for hospitals, banks, corporate HQs. 100% DG backup, lift, parking.",
     categoryTitle: "Commercial Building for Lease",
     locationName: "Dwarakanagar",
     cityName: "Visakhapatnam",
     assetType: "Building",
     rentalRate: "\u20b975 to 120 per sq.ft",
-    description: "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Dwarakanagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial building for lease in Dwarakanagar?", "answer": "Rental rates for commercial building for lease in Dwarakanagar, Visakhapatnam average \u20b975 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Dwarakanagar?", "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Dwarakanagar?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."}]
+    description: "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for corporate headquarters, banks, hospitals, diagnostic centers, and educational institutes available in Dwarakanagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    specs: {"typicalSizes": "6,000 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
+    faqs: [
+      {"question": "Are Ground Plus 3 (G+3) commercial buildings available for lease in Dwarakanagar?", "answer": "Yes. NMB Leasing offers standalone Ground Plus 3 (G+3) commercial buildings in Dwarakanagar ranging from 6,000 to 35,000 sq.ft, complete with passenger elevators, 100% DG power backup, basement parking, and GVMC commercial occupancy certificates."},
+      {"question": "What is the rental rate for commercial building for lease in Dwarakanagar?", "answer": "Rental rates for commercial building for lease in Dwarakanagar, Visakhapatnam average \u20b975 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."},
+      {"question": "What are the typical lease terms in Dwarakanagar?", "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."},
+      {"question": "How fast can NMB arrange a property site visit in Dwarakanagar?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."}
+    ]
   },
   {
     slug: "commercial-building-for-lease-in-siripuram",
-    title: "Commercial Building for Lease in Siripuram, Visakhapatnam",
-    metaTitle: "Commercial Building for Lease in Siripuram, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial building for lease in Siripuram, Visakhapatnam. Rates starting \u20b960 to 88 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Ground Plus 3 (G+3) Commercial Building for Lease in Siripuram, Visakhapatnam",
+    metaTitle: "Ground Plus 3 (G+3) Commercial Building for Lease in Siripuram | NMB",
+    metaDescription: "Standalone Ground Plus 3 (G+3) commercial building for lease in Siripuram, Visakhapatnam. Prime corporate frontage, 100% DG backup, dedicated parking.",
     categoryTitle: "Commercial Building for Lease",
     locationName: "Siripuram",
     cityName: "Visakhapatnam",
     assetType: "Building",
     rentalRate: "\u20b980 to 140 per sq.ft",
-    description: "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Siripuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial building for lease in Siripuram?", "answer": "Rental rates for commercial building for lease in Siripuram, Visakhapatnam average \u20b980 to 140 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Siripuram?", "answer": "Standard commercial lease deeds in Siripuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Siripuram?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Siripuram within 2 to 4 hours of your WhatsApp request."}]
+    description: "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and luxury retail flagships available in Siripuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    specs: {"typicalSizes": "6,000 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
+    faqs: [
+      {"question": "Are Ground Plus 3 (G+3) commercial buildings available for lease in Siripuram?", "answer": "Yes. Standalone Ground Plus 3 (G+3) commercial buildings with high-street road frontage are available for long-term lease in Siripuram, suitable for flagship retail brands, diagnostic centers, and corporate regional offices."},
+      {"question": "What is the rental rate for commercial building for lease in Siripuram?", "answer": "Rental rates for commercial building for lease in Siripuram, Visakhapatnam average \u20b980 to 140 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."},
+      {"question": "What are the typical lease terms in Siripuram?", "answer": "Standard commercial lease deeds in Siripuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."},
+      {"question": "How fast can NMB arrange a property site visit in Siripuram?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Siripuram within 2 to 4 hours of your WhatsApp request."}
+    ]
   },
   {
     slug: "commercial-building-for-lease-in-madhurawada",
-    title: "Commercial Building for Lease in Madhurawada, Visakhapatnam",
-    metaTitle: "Commercial Building for Lease in Madhurawada, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial building for lease in Madhurawada, Visakhapatnam. Rates starting \u20b932 to 46 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Ground Plus 3 (G+3) Commercial Building for Lease in Madhurawada, Visakhapatnam",
+    metaTitle: "Ground Plus 3 (G+3) Commercial Building for Lease in Madhurawada | NMB",
+    metaDescription: "Standalone Ground Plus 3 (G+3) commercial building for lease in Madhurawada, Visakhapatnam near TCS and IT Park. Verified titles, 100% DG backup, parking.",
     categoryTitle: "Commercial Building for Lease",
     locationName: "Madhurawada",
     cityName: "Visakhapatnam",
     assetType: "Building",
     rentalRate: "\u20b945 to 70 per sq.ft",
-    description: "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Madhurawada, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial building for lease in Madhurawada?", "answer": "Rental rates for commercial building for lease in Madhurawada, Visakhapatnam average \u20b945 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Madhurawada?", "answer": "Standard commercial lease deeds in Madhurawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Madhurawada?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Madhurawada within 2 to 4 hours of your WhatsApp request."}]
+    description: "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for IT/ITeS companies, engineering centers, hospitals, and educational academies available in Madhurawada, Visakhapatnam near the IT corridor and TCS campus. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    specs: {"typicalSizes": "6,000 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
+    faqs: [
+      {"question": "Are Ground Plus 3 (G+3) commercial buildings available near TCS in Madhurawada?", "answer": "Yes. NMB Leasing manages independent Ground Plus 3 (G+3) commercial buildings in Madhurawada within 5 to 10 minutes of TCS and Rushikonda IT SEZ, featuring large floorplates and dedicated power substations."},
+      {"question": "What is the rental rate for commercial building for lease in Madhurawada?", "answer": "Rental rates for commercial building for lease in Madhurawada, Visakhapatnam average \u20b945 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."},
+      {"question": "What are the typical lease terms in Madhurawada?", "answer": "Standard commercial lease deeds in Madhurawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."},
+      {"question": "How fast can NMB arrange a property site visit in Madhurawada?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Madhurawada within 2 to 4 hours of your WhatsApp request."}
+    ]
   },
   {
     slug: "commercial-building-for-lease-in-gajuwaka",
@@ -1492,45 +1507,60 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
   },
   {
     slug: "commercial-land-for-lease-in-anandapuram",
-    title: "Commercial Land for Lease in Anandapuram, Visakhapatnam",
-    metaTitle: "Commercial Land for Lease in Anandapuram, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial land for lease in Anandapuram, Visakhapatnam. Rates starting \u20b920 to 32 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Land for Lease in Vizag: Commercial Land in Anandapuram, Visakhapatnam",
+    metaTitle: "Land for Lease in Vizag: Commercial Land in Anandapuram | NMB",
+    metaDescription: "Verified commercial land for lease in Vizag (Anandapuram NH-16). Open plots, highway bits for automobile 3S showrooms, logistics yards & container staging.",
     categoryTitle: "Commercial Land for Lease",
     locationName: "Anandapuram",
     cityName: "Visakhapatnam",
     assetType: "Land",
-    rentalRate: "\u20b914 to 22 per sq.ft",
-    description: "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Anandapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial land for lease in Anandapuram?", "answer": "Rental rates for commercial land for lease in Anandapuram, Visakhapatnam average \u20b914 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Anandapuram?", "answer": "Standard commercial lease deeds in Anandapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Anandapuram?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Anandapuram within 2 to 4 hours of your WhatsApp request."}]
+    rentalRate: "\u20b920 to 40 per sq.ft",
+    description: "Highway commercial land and open plot with arterial NH-16 frontage suitable for automobile 3S dealerships, logistics yards, equipment staging, and fuel stations available in Anandapuram, Visakhapatnam. Clear legal titles with wide heavy-vehicle ingress and egress.",
+    specs: {"typicalSizes": "0.5 Acres to 15 Acres (20,000 to 6,00,000 sq.ft)", "powerBackup": "High-Tension (HT) Line Access", "parking": "Heavy Vehicle & Container Parking Yard", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "36 to 60 Months"},
+    faqs: [
+      {"question": "How can I find commercial land for lease in Vizag?", "answer": "NMB Leasing manages verified commercial open plots and highway land bits for lease in Visakhapatnam along the NH-16 growth corridor (Anandapuram, Tagarapuvalasa, and Bhogapuram), suitable for logistics staging, container yards, and dealerships."},
+      {"question": "What is the rental rate for commercial land for lease in Anandapuram?", "answer": "Rental rates for commercial land for lease in Anandapuram, Visakhapatnam average \u20b920 to 40 per sq.ft per month, depending on highway frontage width and hardstanding gravel/asphalt paving."},
+      {"question": "What are the typical lease terms for commercial land in Vizag?", "answer": "Commercial land lease deeds along NH-16 are typically signed for 5 to 15 years with a 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."},
+      {"question": "How fast can NMB arrange a land site visit in Anandapuram?", "answer": "Our Dwarakanagar commercial advisory desk coordinates in-person site inspections in Anandapuram within 2 to 4 hours of your request."}
+    ]
   },
   {
     slug: "commercial-land-for-lease-in-tagarapuvalasa",
-    title: "Commercial Land for Lease in Tagarapuvalasa, Visakhapatnam",
-    metaTitle: "Commercial Land for Lease in Tagarapuvalasa, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial land for lease in Tagarapuvalasa, Visakhapatnam. Rates starting \u20b918 to 30 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Land for Lease in Vizag: Commercial Highway Plot in Tagarapuvalasa",
+    metaTitle: "Land for Lease in Vizag: Commercial Plot in Tagarapuvalasa | NMB",
+    metaDescription: "Verified commercial land for lease in Vizag (Tagarapuvalasa NH-16). Highway commercial plots for automobile yards, warehousing staging & freight terminals.",
     categoryTitle: "Commercial Land for Lease",
     locationName: "Tagarapuvalasa",
     cityName: "Visakhapatnam",
     assetType: "Land",
-    rentalRate: "\u20b912 to 20 per sq.ft",
-    description: "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Tagarapuvalasa, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial land for lease in Tagarapuvalasa?", "answer": "Rental rates for commercial land for lease in Tagarapuvalasa, Visakhapatnam average \u20b912 to 20 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Tagarapuvalasa?", "answer": "Standard commercial lease deeds in Tagarapuvalasa are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Tagarapuvalasa?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Tagarapuvalasa within 2 to 4 hours of your WhatsApp request."}]
+    rentalRate: "\u20b920 to 40 per sq.ft",
+    description: "Highway commercial plot with arterial NH-16 frontage suitable for automobile 3S dealerships, logistics staging, container yards, and transit depots available in Tagarapuvalasa, Visakhapatnam near the Bhogapuram airport approach.",
+    specs: {"typicalSizes": "0.5 Acres to 10 Acres (20,000 to 4,00,000 sq.ft)", "powerBackup": "HT Commercial Power Sanction", "parking": "Heavy Container Truck Yard", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "36 to 60 Months"},
+    faqs: [
+      {"question": "Is highway land for lease available near Bhogapuram in Tagarapuvalasa?", "answer": "Yes. Prime highway commercial land bits with direct NH-16 arterial access are available for lease in Tagarapuvalasa, providing strategic staging between Visakhapatnam and Bhogapuram Airport."},
+      {"question": "What is the rental rate for commercial land for lease in Tagarapuvalasa?", "answer": "Rental rates for commercial land in Tagarapuvalasa average \u20b920 to 40 per sq.ft per month."},
+      {"question": "What are the typical lease terms in Tagarapuvalasa?", "answer": "Standard commercial land lease deeds in Tagarapuvalasa are signed for 5 to 10 years with a 36-month lock-in period."},
+      {"question": "How fast can NMB arrange a property site visit in Tagarapuvalasa?", "answer": "Our consultants coordinate on-site walkthroughs within 2 to 4 hours of your inquiry."}
+    ]
   },
   {
     slug: "commercial-land-for-lease-in-bhogapuram",
-    title: "Commercial Land for Lease in Bhogapuram, Visakhapatnam",
-    metaTitle: "Commercial Land for Lease in Bhogapuram, Visakhapatnam | NMB Leasing",
-    metaDescription: "Verified commercial land for lease in Bhogapuram, Visakhapatnam. Rates starting \u20b925 to 45 per sq.ft. Clear titles, 100% DG backup, dedicated parking. Direct leasing desk.",
+    title: "Land for Lease in Vizag: Aerocity Commercial Land in Bhogapuram",
+    metaTitle: "Land for Lease in Vizag: Commercial Land in Bhogapuram Aerocity | NMB",
+    metaDescription: "Prime commercial land for lease near Bhogapuram International Airport & GMR Aerocity. Heavy vehicle parking, highway bits & logistics staging yards.",
     categoryTitle: "Commercial Land for Lease",
     locationName: "Bhogapuram",
     cityName: "Visakhapatnam",
     assetType: "Land",
-    rentalRate: "\u20b916 to 28 per sq.ft",
-    description: "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Bhogapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
-    specs: {"typicalSizes": "1,200 sq.ft to 35,000 sq.ft", "powerBackup": "100% DG Generator Redundancy", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
-    faqs: [{"question": "What is the rental rate for commercial land for lease in Bhogapuram?", "answer": "Rental rates for commercial land for lease in Bhogapuram, Visakhapatnam average \u20b916 to 28 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."}, {"question": "What are the typical lease terms in Bhogapuram?", "answer": "Standard commercial lease deeds in Bhogapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."}, {"question": "How fast can NMB arrange a property site visit in Bhogapuram?", "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Bhogapuram within 2 to 4 hours of your WhatsApp request."}]
+    rentalRate: "\u20b920 to 40 per sq.ft",
+    description: "Prime commercial land and open plot with arterial frontage along the Bhogapuram International Airport approach road, suitable for aero-cargo staging, 3PL logistics depots, hotel development, and fleet yards.",
+    specs: {"typicalSizes": "1 Acre to 25 Acres", "powerBackup": "HT Industrial Power Available", "parking": "Aero-Logistics Container Fleet Yard", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "36 to 60 Months"},
+    faqs: [
+      {"question": "What commercial land is available for lease near Bhogapuram Airport?", "answer": "NMB Leasing manages over 30 acres of verified highway commercial land and logistics staging plots adjacent to the upcoming Bhogapuram International Airport (VTZ) and GMR Aerocity."},
+      {"question": "What is the rental rate for commercial land for lease in Bhogapuram?", "answer": "Commercial land lease rates in Bhogapuram average \u20b920 to 40 per sq.ft per month for long-term registered institutional leases."},
+      {"question": "What are the typical lease terms in Bhogapuram?", "answer": "Standard long-term land leases are signed for 5 to 15 years with 36-month lock-in periods."},
+      {"question": "How fast can NMB arrange a property site visit in Bhogapuram?", "answer": "Walkthroughs are coordinated within 2 to 4 hours directly by our commercial leasing desk."}
+    ]
   },
   {
     slug: "commercial-land-for-lease-in-atchutapuram",
