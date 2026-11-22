@@ -175,11 +175,11 @@ const cities = ['All', 'Visakhapatnam', 'Vijayawada', 'Kakinada', 'Rajahmundry',
             <div class="grid grid-cols-2 gap-2 p-3 rounded-2xl bg-slate-50 border border-slate-100 text-xs mb-5">
               <div>
                 <div class="text-[10px] text-slate-400 uppercase font-semibold">Grade-A Office</div>
-                <div class="font-black text-slate-900">₹{loc.officeRent}</div>
+                <div class="font-black text-slate-900">{loc.officeRent && loc.officeRent !== 'NA' ? `₹${loc.officeRent}` : 'NA'}</div>
               </div>
               <div>
                 <div class="text-[10px] text-slate-400 uppercase font-semibold">Retail Showroom</div>
-                <div class="font-black text-amber-600">₹{loc.retailRent}</div>
+                <div class="font-black text-amber-600">{loc.retailRent && loc.retailRent !== 'NA' ? `₹${loc.retailRent}` : 'NA'}</div>
               </div>
               <div>
                 <div class="text-[10px] text-slate-400 uppercase font-semibold">Plug & Play</div>

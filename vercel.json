@@ -1,0 +1,92 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.nmbleasingsolutions.com"
+        }
+      ],
+      "destination": "https://nmbleasingsolutions.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about-us/",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us/",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/warehouses",
+      "destination": "/properties?type=warehouse",
+      "permanent": true
+    },
+    {
+      "source": "/warehouses/",
+      "destination": "/properties?type=warehouse",
+      "permanent": true
+    },
+    {
+      "source": "/office-spaces",
+      "destination": "/properties?type=office",
+      "permanent": true
+    },
+    {
+      "source": "/office-spaces/",
+      "destination": "/properties?type=office",
+      "permanent": true
+    },
+    {
+      "source": "/retail-spaces",
+      "destination": "/properties?type=retail",
+      "permanent": true
+    },
+    {
+      "source": "/retail-spaces/",
+      "destination": "/properties?type=retail",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-land",
+      "destination": "/properties?type=land",
+      "permanent": true
+    },
+    {
+      "source": "/commercial-land/",
+      "destination": "/properties?type=land",
+      "permanent": true
+    },
+    {
+      "source": "/property/bare-shell-office-space-in-dwarakanagar",
+      "destination": "/commercial-spaces/office-space-for-rent-in-dwarakanagar",
+      "permanent": true
+    },
+    {
+      "source": "/property/bare-shell-office-space-in-dwarakanagar/",
+      "destination": "/commercial-spaces/office-space-for-rent-in-dwarakanagar",
+      "permanent": true
+    },
+    {
+      "source": "/property/:slug*",
+      "destination": "/properties",
+      "permanent": true
+    }
+  ]
+}

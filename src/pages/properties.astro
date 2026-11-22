@@ -1,102 +1,105 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PropertyCard from '../components/PropertyCard.astro';
-import { PROPERTIES, CITIES } from '../data/properties';
+import { PROPERTIES } from '../data/properties';
 
-const url = new URL(Astro.request.url);
-const dealFilter = url.searchParams.get('deal') || 'all';
-const typeFilter = url.searchParams.get('type') || 'all';
-const cityFilter = url.searchParams.get('city') || 'all';
-const locFilter = url.searchParams.get('loc') || '';
-
-let filtered = PROPERTIES.filter((p) => {
-  if (dealFilter !== 'all' && p.dealType !== dealFilter && p.dealType !== 'both') return false;
-  if (typeFilter !== 'all' && p.propertyType !== typeFilter) return false;
-  if (cityFilter !== 'all' && p.city !== cityFilter) return false;
-  if (locFilter && !p.microLocation.toLowerCase().includes(locFilter.toLowerCase())) return false;
-  return true;
-});
-
-const pageTitle = dealFilter === 'rent' 
-  ? "Commercial Spaces for Rent in Andhra Pradesh | NMB Leasing Solutions"
-  : dealFilter === 'lease'
-  ? "Commercial Properties for Long-Term Lease in AP | NMB Leasing Solutions"
-  : "Verified Commercial Real Estate for Rent & Lease | NMB Leasing Solutions";
+const pageTitle = "Verified Commercial Properties for Rent & Lease | NMB Leasing Solutions";
 ---
 
-<Layout title={pageTitle}>
+<Layout 
+  title={pageTitle}
+  description="Explore active verified commercial properties for rent and lease in Visakhapatnam, Vijayawada and AP. Grade-A corporate offices, retail showrooms, logistics warehouses & land."
+>
   
   <!-- Header Banner -->
-  <div class="bg-gradient-to-b from-[#030814] to-[#09172d] text-white py-14 px-4 border-b border-slate-800">
+  <div class="bg-gradient-to-b from-[#030712] to-[#09172d] text-white py-14 px-4 border-b border-slate-800">
     <div class="max-w-7xl mx-auto">
       <div class="inline-flex items-center gap-2 text-xs text-amber-400 font-bold mb-3 uppercase tracking-widest bg-amber-950/60 border border-amber-500/30 px-3 py-1 rounded-full">
         <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-        {dealFilter === 'rent' ? 'Short-Term Commercial Rent' : dealFilter === 'lease' ? 'Long-Term Commercial Lease' : 'Direct Verified Inventory'}
+        <span>Active Verified Mandates & Sample Listings</span>
       </div>
       <h1 class="text-3xl sm:text-5xl font-black mb-4">
         Commercial Properties in Andhra Pradesh
       </h1>
       <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
-        Curated commercial spaces with verified titles, clear lease agreements, and transparent pricing. Need custom square footage? Contact our advisory desk on WhatsApp for 500+ private listings.
+        Curated commercial spaces with verified titles, clear lease agreements, and transparent pricing. Need custom square footage or an unlisted property? Contact our advisory desk on WhatsApp for 500+ private offline mandates.
       </p>
     </div>
   </div>
 
   <div class="max-w-7xl mx-auto px-4 py-8">
     
-    <!-- Filter Bar (Optimized for Mobile & Desktop) -->
+    <!-- Filter Bar (Optimized for Mobile & Desktop with Interactive Client-Side State) -->
     <div class="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/90 shadow-sm mb-8 flex flex-col md:flex-row gap-4 items-start md:items-center justify-between text-xs">
       
       <!-- Deal Intent Chips -->
-      <div class="flex items-center gap-1.5 overflow-x-auto hide-scrollbar w-full md:w-auto pb-1 md:pb-0">
+      <div class="flex items-center gap-1.5 overflow-x-auto hide-scrollbar w-full md:w-auto pb-1 md:pb-0" id="deal-filters">
         <span class="font-bold text-slate-700 mr-1 whitespace-nowrap">Deal:</span>
-        <a 
-          href="/properties" 
-          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'all' ? 'bg-[#0b172a] text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        <button 
+          data-deal="all"
+          class="deal-pill px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors bg-[#0b172a] text-white shadow-sm cursor-pointer"
         >
           All Deals
-        </a>
-        <a 
-          href="/properties?deal=rent" 
-          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'rent' ? 'bg-emerald-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        </button>
+        <button 
+          data-deal="rent"
+          class="deal-pill px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer"
         >
           For Rent (11-Mo)
-        </a>
-        <a 
-          href="/properties?deal=lease" 
-          class={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors ${dealFilter === 'lease' ? 'bg-blue-600 text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}`}
+        </button>
+        <button 
+          data-deal="lease"
+          class="deal-pill px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer"
         >
           For Lease (3-9 Yrs)
-        </a>
+        </button>
       </div>
 
       <!-- Type Filters -->
-      <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar w-full md:w-auto text-xs font-semibold">
+      <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar w-full md:w-auto text-xs font-semibold" id="category-filters">
         <span class="font-bold text-slate-700 mr-1 whitespace-nowrap">Category:</span>
-        <a href="/properties?type=office" class="text-slate-700 hover:text-amber-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white">
+        <button 
+          data-type="all"
+          class="cat-pill px-2.5 py-1.5 rounded-lg whitespace-nowrap flex items-center gap-1.5 border border-slate-900 bg-[#0b172a] text-white cursor-pointer"
+        >
+          <span>All</span>
+        </button>
+        <button 
+          data-type="office"
+          class="cat-pill text-slate-700 hover:text-amber-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white cursor-pointer"
+        >
           <svg class="w-3.5 h-3.5 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
           <span>Office Spaces</span>
-        </a>
-        <a href="/properties?type=retail" class="text-slate-700 hover:text-blue-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white">
+        </button>
+        <button 
+          data-type="retail"
+          class="cat-pill text-slate-700 hover:text-blue-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white cursor-pointer"
+        >
           <svg class="w-3.5 h-3.5 text-blue-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
           <span>Retail Showrooms</span>
-        </a>
-        <a href="/properties?type=warehouse" class="text-slate-700 hover:text-emerald-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white">
+        </button>
+        <button 
+          data-type="warehouse"
+          class="cat-pill text-slate-700 hover:text-emerald-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white cursor-pointer"
+        >
           <svg class="w-3.5 h-3.5 text-emerald-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10v11M20 10v11M8 14v7M12 14v7M16 14v7"/></svg>
           <span>Warehouses</span>
-        </a>
-        <a href="/properties?type=land" class="text-slate-700 hover:text-purple-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white">
+        </button>
+        <button 
+          data-type="land"
+          class="cat-pill text-slate-700 hover:text-purple-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white cursor-pointer"
+        >
           <svg class="w-3.5 h-3.5 text-purple-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
           <span>Commercial Land</span>
-        </a>
+        </button>
       </div>
 
     </div>
 
     <!-- Results Banner with WhatsApp Help Pill -->
     <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-6 text-xs">
-      <span class="text-slate-500 font-semibold">
-        Showing <strong class="text-slate-900">{filtered.length}</strong> verified commercial properties
+      <span class="text-slate-500 font-semibold" id="results-count-banner">
+        Showing <strong id="visible-count" class="text-slate-900">{PROPERTIES.length}</strong> verified commercial properties
       </span>
 
       <a 
@@ -112,38 +115,149 @@ const pageTitle = dealFilter === 'rent'
     </div>
 
     <!-- Properties Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      {filtered.map((prop) => (
-        <PropertyCard property={prop} />
+    <div id="properties-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      {PROPERTIES.map((prop) => (
+        <div 
+          class="property-card-item"
+          data-type={prop.propertyType}
+          data-deal={prop.dealType}
+          data-city={prop.city}
+        >
+          <PropertyCard property={prop} />
+        </div>
       ))}
     </div>
 
     <!-- Empty State Funnel -->
-    {filtered.length === 0 && (
-      <div class="text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 shadow-sm">
-        <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-600">
-          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-        </div>
-        <h3 class="text-lg font-bold text-slate-800 mb-2">No matching public listings for this filter.</h3>
-        <p class="text-xs text-slate-500 max-w-md mx-auto mb-6">
-          We maintain over 500+ private offline commercial listings across Dwarakanagar, MVP Colony, Gajuwaka & Vijayawada not listed publicly to protect tenant confidentiality.
-        </p>
-        <div class="flex flex-wrap items-center justify-center gap-3">
-          <a 
-            href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20did%20not%20find%20my%20exact%20size%20online.%20Can%20you%20share%20offline%20properties%3F"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
-          >
-            <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-            <span>Ask Consultant on WhatsApp</span>
-          </a>
-          <a href="/requirement-wizard" class="bg-[#0b172a] text-white font-bold text-xs px-5 py-3 rounded-xl hover:bg-[#162d54] transition-all">
-            Submit Spatial Requirement Form →
-          </a>
-        </div>
+    <div id="empty-state" class="hidden text-center py-16 bg-white rounded-3xl border border-slate-200 p-8 shadow-sm">
+      <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-600">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
       </div>
-    )}
+      <h3 class="text-lg font-bold text-slate-800 mb-2">No matching public listings for this filter.</h3>
+      <p class="text-xs text-slate-500 max-w-md mx-auto mb-6">
+        We maintain over 500+ private offline commercial listings across Dwarakanagar, MVP Colony, Gajuwaka & Vijayawada not listed publicly to protect tenant confidentiality.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a 
+          href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20did%20not%20find%20my%20exact%20size%20online.%20Can%20you%20share%20offline%20properties%3F"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs px-5 py-3 rounded-xl shadow-md transition-all flex items-center gap-2"
+        >
+          <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          <span>Ask Consultant on WhatsApp</span>
+        </a>
+        <a href="/requirement-wizard" class="bg-[#0b172a] text-white font-bold text-xs px-5 py-3 rounded-xl hover:bg-[#162d54] transition-all">
+          Submit Spatial Requirement Form →
+        </a>
+      </div>
+    </div>
 
   </div>
+
+  <!-- Client-Side Filter Script that accurately parses URLSearchParams -->
+  <script is:inline>
+    function applyPropertiesFilter() {
+      const urlParams = new URLSearchParams(window.location.search);
+      const activeType = urlParams.get('type') || 'all';
+      const activeDeal = urlParams.get('deal') || 'all';
+
+      const cards = document.querySelectorAll('.property-card-item');
+      let visibleCount = 0;
+
+      cards.forEach(card => {
+        const cardType = card.getAttribute('data-type');
+        const cardDeal = card.getAttribute('data-deal');
+
+        const matchesType = (activeType === 'all' || cardType === activeType);
+        const matchesDeal = (activeDeal === 'all' || cardDeal === activeDeal || cardDeal === 'both');
+
+        if (matchesType && matchesDeal) {
+          card.style.display = '';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      // Update count banner
+      const countEl = document.getElementById('visible-count');
+      if (countEl) countEl.textContent = visibleCount;
+
+      // Toggle empty state
+      const emptyState = document.getElementById('empty-state');
+      const grid = document.getElementById('properties-grid');
+      if (emptyState && grid) {
+        if (visibleCount === 0) {
+          emptyState.classList.remove('hidden');
+          grid.classList.add('hidden');
+        } else {
+          emptyState.classList.add('hidden');
+          grid.classList.remove('hidden');
+        }
+      }
+
+      // Update Active Category Pill Styles
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        const btnType = btn.getAttribute('data-type');
+        if (btnType === activeType) {
+          btn.className = 'cat-pill px-2.5 py-1.5 rounded-lg whitespace-nowrap flex items-center gap-1.5 border border-slate-900 bg-[#0b172a] text-white cursor-pointer';
+        } else {
+          btn.className = 'cat-pill text-slate-700 hover:text-amber-700 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 whitespace-nowrap flex items-center gap-1.5 border border-slate-200 bg-white cursor-pointer';
+        }
+      });
+
+      // Update Active Deal Pill Styles
+      document.querySelectorAll('.deal-pill').forEach(btn => {
+        const btnDeal = btn.getAttribute('data-deal');
+        if (btnDeal === activeDeal) {
+          btn.className = 'deal-pill px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors bg-[#0b172a] text-white shadow-sm cursor-pointer';
+        } else {
+          btn.className = 'deal-pill px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-colors bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
+        }
+      });
+    }
+
+    // Attach click listeners to pills
+    document.addEventListener('DOMContentLoaded', () => {
+      applyPropertiesFilter();
+
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const newType = btn.getAttribute('data-type');
+          const urlParams = new URLSearchParams(window.location.search);
+          if (newType === 'all') {
+            urlParams.delete('type');
+          } else {
+            urlParams.set('type', newType);
+          }
+          const newSearch = urlParams.toString();
+          const newUrl = window.location.pathname + (newSearch ? '?' + newSearch : '');
+          window.history.pushState({}, '', newUrl);
+          applyPropertiesFilter();
+        });
+      });
+
+      document.querySelectorAll('.deal-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const newDeal = btn.getAttribute('data-deal');
+          const urlParams = new URLSearchParams(window.location.search);
+          if (newDeal === 'all') {
+            urlParams.delete('deal');
+          } else {
+            urlParams.set('deal', newDeal);
+          }
+          const newSearch = urlParams.toString();
+          const newUrl = window.location.pathname + (newSearch ? '?' + newSearch : '');
+          window.history.pushState({}, '', newUrl);
+          applyPropertiesFilter();
+        });
+      });
+
+      window.addEventListener('popstate', applyPropertiesFilter);
+    });
+
+    // Run immediately as well in case DOMContentLoaded already fired
+    applyPropertiesFilter();
+  </script>
 </Layout>

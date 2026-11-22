@@ -1,0 +1,266 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { PROPERTIES, type Property } from '../../data/properties';
+
+export function getStaticPaths() {
+  return PROPERTIES.map((property) => ({
+    params: { slug: property.slug },
+    props: { property },
+  }));
+}
+
+interface Props {
+  property: Property;
+}
+
+const { property } = Astro.props;
+
+const whatsappMessage = encodeURIComponent(
+  `Hello NMB Leasing Solutions, I would like to schedule an in-person walkthrough for Listing ID: ${property.listingCode || property.id} (${property.title} in ${property.microLocation}, ${property.city}).\nPlease share the detailed dossier and agreement draft.`
+);
+const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMessage}`;
+
+const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p.propertyType === property.propertyType).slice(0, 2);
+---
+
+<Layout 
+  title={`${property.title} in ${property.microLocation}, ${property.city} | NMB Leasing`}
+  description={`Verified ${property.furnishing} ${property.propertyType} space (${property.areaSqFt} sq.ft) for rent/lease in ${property.microLocation}, ${property.city}. Rate: ₹${property.ratePerSqFt}/sq.ft. Clear titles.`}
+>
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative">
+    <div class="max-w-6xl mx-auto">
+      
+      <!-- Breadcrumbs -->
+      <nav class="flex items-center gap-2 text-xs text-slate-400 mb-6 font-medium overflow-x-auto whitespace-nowrap hide-scrollbar">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <a href="/properties" class="hover:text-amber-400 transition-colors">Properties</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-slate-400">{property.city}</span>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">{property.listingCode || property.id}</span>
+      </nav>
+
+      <!-- Badge Strip -->
+      <div class="flex flex-wrap items-center gap-2 mb-4">
+        <span class="bg-amber-400 text-slate-950 font-black text-[11px] uppercase tracking-wider px-3 py-1 rounded-full">
+          ID: {property.listingCode || property.id}
+        </span>
+        <span class="bg-slate-800 text-slate-200 border border-slate-700 font-bold text-[11px] px-3 py-1 rounded-full">
+          {property.floor || 'Ground'} · {property.microLocation}
+        </span>
+        <span class="bg-emerald-950 text-emerald-300 border border-emerald-500/30 text-[11px] font-bold px-3 py-1 rounded-full flex items-center gap-1">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Verified Active: {property.verifiedDate || 'Nov 2026'}
+        </span>
+      </div>
+
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white mb-4 leading-tight">
+        {property.title}
+      </h1>
+
+      <p class="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
+        {property.description}
+      </p>
+
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-14 space-y-10">
+    
+    <!-- Top Spatial & Financial Metrics Panel -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-white p-6 rounded-3xl border border-slate-200 shadow-sm text-center">
+      <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+        <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Super Area</span>
+        <span class="text-xl sm:text-2xl font-black text-slate-900">{property.areaSqFt.toLocaleString()}</span>
+        <span class="text-xs text-slate-500 block">sq.ft basis</span>
+      </div>
+      <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+        <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Monthly Rate</span>
+        <span class="text-xl sm:text-2xl font-black text-amber-600">₹{property.ratePerSqFt}</span>
+        <span class="text-xs text-slate-500 block">per sq.ft / mo</span>
+      </div>
+      <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+        <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Estimated Outflow</span>
+        <span class="text-xl sm:text-2xl font-black text-slate-900">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k</span>
+        <span class="text-xs text-slate-500 block">monthly base rent</span>
+      </div>
+      <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
+        <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Deposit & Tenure</span>
+        <span class="text-base sm:text-lg font-black text-slate-900">{property.depositMonths} Mo Dep</span>
+        <span class="text-xs text-slate-500 block">{property.lockInPeriod || 'Flexible lock-in'}</span>
+      </div>
+    </div>
+
+    <!-- Media Showcase with Visual Disclaimer -->
+    <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
+      <div class="relative h-80 sm:h-96 w-full bg-slate-950">
+        <img 
+          src={property.imageUrl} 
+          alt={property.title} 
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute bottom-3 left-4 right-4 bg-slate-950/80 backdrop-blur border border-white/10 text-slate-300 text-xs p-3 rounded-2xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
+          <span>
+            <strong class="text-amber-400">Illustrative Architectural Visual:</strong> True spatial layout blueprints, structural drawings, and live video walkthroughs are shared upon verified mandate enquiry.
+          </span>
+          <span class="text-[11px] text-slate-400 shrink-0 font-medium">Verified by Dwarakanagar Advisory Desk</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Details Grid: Specs & Legal Checks -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      
+      <!-- Key Features & Highlights (2 Cols) -->
+      <div class="lg:col-span-2 space-y-6">
+        
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+          <h2 class="text-lg font-black text-slate-900">Key Property Highlights</h2>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700">
+            {property.highlights.map((h) => (
+              <li class="flex items-start gap-2 bg-slate-50 p-3 rounded-xl border border-slate-100">
+                <svg class="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                <span>{h}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+          <h2 class="text-lg font-black text-slate-900">Infrastructure & Fit-Out Specifications</h2>
+          <div class="flex flex-wrap gap-2">
+            {property.tags.map((t) => (
+              <span class="text-xs bg-slate-100 text-slate-800 font-semibold px-3 py-1.5 rounded-xl border border-slate-200">
+                {t}
+              </span>
+            ))}
+          </div>
+          <div class="text-xs text-slate-500 leading-relaxed pt-2">
+            Power supply is pre-sanctioned with APCPDCL commercial tariffs. 100% full DG generator redundancy covers lighting, computer terminals, and air-conditioning compressors.
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">
+          <h2 class="text-lg font-black text-slate-900">Legal Due Diligence Completed by NMB</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-slate-600">
+            <div class="p-3 bg-emerald-50/60 rounded-xl border border-emerald-200">
+              <strong class="text-emerald-900 block mb-1">Clear Commercial Title</strong>
+              <span>Registered ownership verified with zero mortgage encumbrance.</span>
+            </div>
+            <div class="p-3 bg-emerald-50/60 rounded-xl border border-emerald-200">
+              <strong class="text-emerald-900 block mb-1">Approved Sanction Plan</strong>
+              <span>GVMC / VMRDA commercial occupancy certificate verified.</span>
+            </div>
+            <div class="p-3 bg-emerald-50/60 rounded-xl border border-emerald-200">
+              <strong class="text-emerald-900 block mb-1">Fire Safety NOC</strong>
+              <span>Building equipped with operational hydrants & compliant fire exits.</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Lead Capture & Inspection Scheduling Sidebar (1 Col) -->
+      <div class="space-y-6">
+        
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200 shadow-sm space-y-5 sticky top-6">
+          <div>
+            <span class="text-[11px] font-bold text-amber-600 uppercase tracking-widest block mb-1">Direct Mandate</span>
+            <h3 class="text-lg font-black text-slate-900">Schedule Physical Inspection</h3>
+            <p class="text-xs text-slate-500 mt-1">Our commercial consultant coordinates in-person walkthroughs within 2 to 4 hours.</p>
+          </div>
+
+          <div class="space-y-2.5 pt-2">
+            <a 
+              href={whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3.5 px-4 rounded-xl text-center transition-all flex items-center justify-center gap-2 shadow active-press"
+            >
+              <svg class="w-4 h-4 fill-current text-slate-950" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              <span>Book Walkthrough on WhatsApp</span>
+            </a>
+
+            <a 
+              href={`/requirement-wizard?property=${encodeURIComponent(property.slug)}`}
+              class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs py-3 px-4 rounded-xl text-center transition-all block active-press"
+            >
+              Submit Detailed Requirement Form
+            </a>
+
+            <a 
+              href="tel:+917989697898"
+              class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs py-2.5 px-4 rounded-xl text-center transition-all flex items-center justify-center gap-1.5"
+            >
+              <svg class="w-3.5 h-3.5 text-amber-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <span>Call Advisory Desk (+91 79896 97898)</span>
+            </a>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 text-[11px] text-slate-500 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span>Listing ID:</span>
+              <strong class="text-slate-900">{property.listingCode || property.id}</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>Commission:</span>
+              <strong class="text-emerald-700">Zero for Direct Tenants</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span>Documentation:</span>
+              <span class="text-slate-700">100% Legal Support</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Related Spaces in Same Category -->
+    {relatedProperties.length > 0 && (
+      <div class="pt-6 border-t border-slate-200 space-y-6">
+        <h2 class="text-xl font-black text-slate-900">Similar Verified Commercial Spaces</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {relatedProperties.map((rel) => (
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm flex items-center justify-between">
+              <div>
+                <span class="text-[10px] text-amber-600 font-bold uppercase">{rel.listingCode || rel.id} · {rel.microLocation}</span>
+                <h4 class="text-sm font-bold text-slate-900">{rel.title}</h4>
+                <span class="text-xs text-slate-500">{rel.areaSqFt.toLocaleString()} sq.ft · ₹{rel.ratePerSqFt}/sq.ft</span>
+              </div>
+              <a href={`/properties/${rel.slug}`} class="bg-slate-100 hover:bg-slate-200 text-slate-900 text-xs font-bold px-3 py-2 rounded-xl transition-all">
+                View →
+              </a>
+            </div>
+          ))}
+        </div>
+      </div>
+    )}
+
+  </main>
+
+  <!-- Schema.org Product / RealEstateListing Structured Data -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": property.title,
+    "description": property.description,
+    "image": property.imageUrl,
+    "sku": property.listingCode || property.id,
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "INR",
+      "price": property.approxTotalPerMonth,
+      "priceValidUntil": "2027-12-31",
+      "availability": "https://schema.org/InStock",
+      "seller": {
+        "@type": "RealEstateAgent",
+        "name": "NMB Leasing Solutions",
+        "url": "https://nmbleasingsolutions.com",
+        "telephone": "+91 79896 97898"
+      }
+    }
+  })} />
+</Layout>

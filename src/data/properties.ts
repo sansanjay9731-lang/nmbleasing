@@ -18,12 +18,18 @@ export interface Property {
   description: string;
   highlights: string[];
   badge?: string;
+  listingCode?: string;
+  floor?: string;
+  verifiedDate?: string;
 }
 
 export const PROPERTIES: Property[] = [
   {
     id: 'p-1',
     slug: 'prime-office-dwarakanagar-vizag',
+    listingCode: 'NMB-DWK-OFF-01',
+    floor: '2nd Floor',
+    verifiedDate: 'November 2026',
     title: 'Grade-A Plug & Play Corporate Office Floor',
     dealType: 'both',
     propertyType: 'office',
@@ -45,6 +51,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-2',
     slug: 'high-visibility-retail-showroom-siripuram',
+    listingCode: 'NMB-SRP-RET-02',
+    floor: 'Ground Floor',
+    verifiedDate: 'November 2026',
     title: 'Flagship Ground Floor Boulevard Retail Showroom',
     dealType: 'lease',
     propertyType: 'retail',
@@ -66,6 +75,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-3',
     slug: 'nh16-logistics-warehouse-autonagar',
+    listingCode: 'NMB-ATN-WHS-03',
+    floor: 'Ground PEB Industrial Shed',
+    verifiedDate: 'November 2026',
     title: 'Grade-A Logistics Warehouse & Industrial Godown',
     dealType: 'lease',
     propertyType: 'warehouse',
@@ -87,6 +99,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-4',
     slug: 'startup-furnished-office-madhurawada',
+    listingCode: 'NMB-MDW-OFF-04',
+    floor: '3rd Floor',
+    verifiedDate: 'November 2026',
     title: 'Turnkey Furnished IT Suite in Tech Corridor',
     dealType: 'rent',
     propertyType: 'office',
@@ -108,6 +123,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-5',
     slug: 'boutique-retail-showroom-mvp-colony',
+    listingCode: 'NMB-MVP-RET-05',
+    floor: 'Ground + Mezzanine',
+    verifiedDate: 'November 2026',
     title: 'Modern High-Street Commercial Showroom / Cafe',
     dealType: 'both',
     propertyType: 'retail',
@@ -129,6 +147,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-6',
     slug: 'benz-circle-office-space-vijayawada',
+    listingCode: 'NMB-VJA-OFF-06',
+    floor: '4th Floor',
+    verifiedDate: 'November 2026',
     title: 'Iconic Corporate Tower Full-Floor Plate',
     dealType: 'both',
     propertyType: 'office',
@@ -150,6 +171,9 @@ export const PROPERTIES: Property[] = [
   {
     id: 'p-7',
     slug: 'prime-commercial-land-nh16-anandapuram',
+    listingCode: 'NMB-AND-LND-07',
+    floor: 'Ground Highway Plot',
+    verifiedDate: 'November 2026',
     title: 'Commercial Land Parcel on NH-16 Highway Artery',
     dealType: 'lease',
     propertyType: 'land',

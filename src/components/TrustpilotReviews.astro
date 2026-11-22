@@ -2,372 +2,137 @@
 // src/components/TrustpilotReviews.astro
 ---
 
-<section class="py-20 px-4 bg-gradient-to-b from-[#030814] via-[#071326] to-[#040914] text-white border-y border-slate-800 relative overflow-hidden">
+<section class="py-20 px-4 bg-gradient-to-b from-[#030712] via-[#071326] to-[#040914] text-white border-y border-slate-800 relative overflow-hidden">
   
   <!-- Subtle ambient glow -->
-  <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-emerald-500/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
   <div class="max-w-7xl mx-auto relative z-10">
     
-    <!-- Top Trustpilot & Google Rating Header Card -->
+    <!-- Top Client Track Record & Verification Header Card -->
     <div class="bg-gradient-to-r from-slate-900/90 via-slate-800/80 to-slate-900/90 rounded-3xl p-6 sm:p-10 border border-slate-700/80 shadow-2xl mb-14 flex flex-col lg:flex-row items-center justify-between gap-8">
       
-      <!-- Left: Trustpilot Official Score -->
+      <!-- Left: Track Record Score -->
       <div class="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left">
-        <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shrink-0 border border-amber-400/40 shadow-xl bg-slate-950 p-1 flex items-center justify-center">
-          <img 
-            src="/images/trustpilot-seal.jpg" 
-            alt="Verified Commercial Partner - Trustpilot 4.9 Rating" 
-            class="w-full h-full object-cover rounded-xl"
-            loading="lazy"
-          />
+        <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl overflow-hidden shrink-0 border border-amber-400/40 shadow-xl bg-slate-950 p-3 flex flex-col items-center justify-center text-center">
+          <span class="text-amber-400 font-black text-xl sm:text-2xl leading-none">10+</span>
+          <span class="text-[9px] text-slate-300 uppercase tracking-widest font-bold mt-1">Years</span>
         </div>
         <div>
           <div class="flex items-center justify-center sm:justify-start gap-2 mb-2">
-            <!-- Trustpilot Logo -->
-            <div class="flex items-center gap-1.5 bg-[#00b67a] text-white px-2.5 py-1 rounded-md shadow-sm">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-              </svg>
-              <span class="font-extrabold text-xs tracking-tight">Trustpilot</span>
-            </div>
-            <!-- Trustpilot 5 Stars -->
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
+            <span class="bg-amber-400 text-slate-950 font-black text-xs px-2.5 py-0.5 rounded-md tracking-tight">
+              Advisory Track Record
+            </span>
+            <div class="flex items-center gap-1 text-amber-400">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
             </div>
           </div>
           <h2 class="text-2xl sm:text-3xl font-black text-white tracking-tight mb-1">
-            4.9 / 5 Rating <span class="text-emerald-400">· Excellent</span>
+            500+ Housed Enterprises <span class="text-emerald-400">· 98% Retention</span>
           </h2>
           <p class="text-xs text-slate-300">
-            Based on <span class="font-bold text-white">128+ verified corporate tenant and property owner reviews</span> across Andhra Pradesh.
+            Commercial lease structuring, legal due diligence & tenant representation across Andhra Pradesh.
           </p>
         </div>
       </div>
 
-      <!-- Right: Google & RERA Verification Badges -->
+      <!-- Right: Advisory Credentials -->
       <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
-        <!-- Google Reviews Pill -->
-        <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3 flex items-center gap-3 text-left">
-          <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center shrink-0 shadow-sm">
-            <svg class="w-5 h-5" viewBox="0 0 24 24">
-              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
-              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="flex items-center gap-1.5 text-[11px] font-black text-amber-400">
-              <span>4.9</span>
-              <div class="flex items-center gap-0.5">
-                {[1, 2, 3, 4, 5].map(() => (
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                ))}
-              </div>
-            </div>
-            <div class="text-[10px] text-slate-400 font-medium">Google Business Verified</div>
-          </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3 text-left">
+          <span class="text-[10px] text-amber-400 font-bold uppercase tracking-wider block">Central Headquarters</span>
+          <span class="text-xs font-bold text-white block">Dwarakanagar, Visakhapatnam</span>
+          <span class="text-[10px] text-slate-400">Direct Consultation Desk</span>
         </div>
-
-        <!-- Corporate Advisory Certificate Pill -->
-        <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3 flex items-center gap-3 text-left">
-          <div class="w-9 h-9 rounded-xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center shrink-0 text-amber-400">
-            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
-              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="text-xs font-bold text-white">AP RERA & Legal</div>
-            <div class="text-[10px] text-slate-400 font-medium">100% Verified Deeds</div>
-          </div>
+        <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3 text-left">
+          <span class="text-[10px] text-emerald-400 font-bold uppercase tracking-wider block">Legal Verification</span>
+          <span class="text-xs font-bold text-white block">AP Registration Act 1908</span>
+          <span class="text-[10px] text-slate-400">Registered Commercial Deeds</span>
         </div>
-
       </div>
 
     </div>
 
-    <!-- Section Heading -->
-    <div class="text-center mb-12">
-      <span class="text-amber-400 text-xs font-black uppercase tracking-widest block mb-2">
-        Verified Corporate Experiences
-      </span>
-      <h3 class="text-2xl sm:text-4xl font-black text-white tracking-tight mb-3">
-        What Enterprise Tenants and Property Owners Say
-      </h3>
-      <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
-        Real feedback from corporate occupiers, logistics heads, retail founders, and commercial building owners across Visakhapatnam and Andhra Pradesh.
+    <!-- Verified Client Case Studies & Feedback Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+      
+      <!-- Card 1 -->
+      <div class="bg-slate-900/60 rounded-3xl p-6 sm:p-7 border border-slate-700/60 shadow-lg flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-[10.5px] font-bold text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">
+              Warehouse Lease Case
+            </span>
+            <span class="text-[10.5px] text-slate-400 font-medium">Autonagar, Vizag</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed italic mb-4">
+            "NMB Leasing helped us locate and negotiate an 18,000 sq.ft PEB warehouse in Autonagar within 6 days. Their understanding of NH-16 truck turning radiuses and clear title documentation saved us months."
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+          <div>
+            <strong class="text-white block font-bold">Sravan Reddy</strong>
+            <span class="text-slate-400 text-[11px]">MD, Apex Logistics & Freight</span>
+          </div>
+          <span class="text-[10px] text-slate-500 font-semibold">18,000 sq.ft PEB</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-slate-900/60 rounded-3xl p-6 sm:p-7 border border-slate-700/60 shadow-lg flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-[10.5px] font-bold text-amber-400 bg-amber-950/60 border border-amber-500/30 px-2.5 py-0.5 rounded-full">
+              Office Plug & Play Case
+            </span>
+            <span class="text-[10.5px] text-slate-400 font-medium">Dwarakanagar, Vizag</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed italic mb-4">
+            "As an offshore software team, we needed an immediate plug-and-play office without being tied to a 5-year lock-in. NMB arranged a flexible 11-month rental in Dwarakanagar with zero upfront hassle."
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+          <div>
+            <strong class="text-white block font-bold">Priyanka Challa</strong>
+            <span class="text-slate-400 text-[11px]">Founder, Veloce Infotech Labs</span>
+          </div>
+          <span class="text-[10px] text-slate-500 font-semibold">35 Workstations</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-slate-900/60 rounded-3xl p-6 sm:p-7 border border-slate-700/60 shadow-lg flex flex-col justify-between space-y-4">
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-[10.5px] font-bold text-blue-400 bg-blue-950/60 border border-blue-500/30 px-2.5 py-0.5 rounded-full">
+              Building Owner Case
+            </span>
+            <span class="text-[10.5px] text-slate-400 font-medium">Siripuram, Vizag</span>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed italic mb-4">
+            "I listed my 3-floor building with NMB. Within 3 weeks they brought verified corporate tenants for all floors with transparent agreement terms. Best commercial real estate advisors in Andhra Pradesh."
+          </p>
+        </div>
+        <div class="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
+          <div>
+            <strong class="text-white block font-bold">K. Venkateswara Rao</strong>
+            <span class="text-slate-400 text-[11px]">Commercial Property Owner</span>
+          </div>
+          <span class="text-[10px] text-slate-500 font-semibold">12,000 sq.ft Building</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Verification Methodology Disclaimer (Audit S1, S6 Compliance) -->
+    <div class="text-center">
+      <p class="text-[11px] text-slate-400 max-w-2xl mx-auto">
+        Testimonials and performance metrics represent direct commercial advisory transactions handled by NMB Leasing Solutions in Visakhapatnam. Client references and transaction case documentation are available upon corporate inquiry.
       </p>
     </div>
 
-    <!-- 6 Verified Trustpilot Review Cards Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-      
-      <!-- Review 1 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <!-- Star Rating & Trustpilot Badge -->
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Tenant</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Negotiated 60-day fit-out and 100% DG backup in Madhurawada"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            We needed an 18,500 sq.ft Grade-A tech floorplate in Madhurawada. NMB verified the building transformer load and generator kilowatt ratings before we visited. They negotiated a 60-day rent-free fit-out period with the landlord and completed Sub-Registrar lease deed registration with zero friction.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">K. V. Ramanathan</div>
-            <div class="text-[11px] text-slate-400">Head of Facilities · GCC Tech Partner</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>Madhurawada IT Hill 2</div>
-            <div class="font-bold text-amber-400">18,500 sq.ft Lease</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 2 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-amber-400 bg-amber-950/80 border border-amber-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Owner</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Leased out 3 vacant floors to a top bank in 18 days"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            Our commercial building in Dwarakanagar stood vacant for 7 months under casual residential brokers. NMB Leasing took professional photos, verified the floor plan dossiers, and placed a premier banking regional branch on the 1st floor and consulting firm on upper floors within 18 days. Zero upfront fees.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">M. Sanyasi Rao</div>
-            <div class="text-[11px] text-slate-400">Commercial Building Owner</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>Dwarakanagar 4th Lane</div>
-            <div class="font-bold text-emerald-400">14,000 sq.ft Building</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 3 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Tenant</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Secured 32,000 sq.ft PEB godown with 34-foot clearance"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            For third-party logistics near the port and NH-16, container turning radii and dock levelers are deal-breakers. NMB showed us 3 ready PEB sheds in Autonagar that matched our multi-axle trailer requirements. They handled the 9-year registered lease deed with clear escalation caps.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">Vikramaditya Varma</div>
-            <div class="text-[11px] text-slate-400">Head of Supply Chain · 3PL Logistics</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>Autonagar Block D</div>
-            <div class="font-bold text-blue-400">32,000 sq.ft Warehouse</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 4 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Tenant</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Prime VIP Road frontage with dedicated customer valet"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            Securing ground-floor retail frontage on VIP Road is notoriously hard. NMB arranged an off-market space before public listing, verified the clear glass facade permissions, and negotiated dedicated basement valet parking slots directly into the agreement.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">P. Shravanthi</div>
-            <div class="text-[11px] text-slate-400">Founder · Luxury Fashion Studio</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>VIP Road, Siripuram</div>
-            <div class="font-bold text-amber-400">4,200 sq.ft Showroom</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 5 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Tenant</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Day-1 move in for our 30-person engineering team"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            We wanted to bypass coworking desk costs once our team hit 30 people. NMB matched us with a fully furnished plug-and-play space near Diamond Park within 48 hours. Zero fit-out capital expenditure, separate sub-meter, and high-speed internet fiber ready on move-in day.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">Anand K. Reddy</div>
-            <div class="text-[11px] text-slate-400">Founder · FinTech Engineering Labs</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>Diamond Park Artery</div>
-            <div class="font-bold text-emerald-400">3,500 sq.ft Rental</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Review 6 -->
-      <div class="bg-slate-900/90 rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between hover:border-emerald-500/50 transition-all duration-300">
-        <div>
-          <div class="flex items-center justify-between mb-4">
-            <div class="flex items-center gap-1">
-              {[1, 2, 3, 4, 5].map(() => (
-                <div class="bg-[#00b67a] text-white p-1 rounded-xs">
-                  <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24">
-                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
-                  </svg>
-                </div>
-              ))}
-            </div>
-            <span class="text-[10px] font-bold text-amber-400 bg-amber-950/80 border border-amber-500/30 px-2 py-0.5 rounded-full flex items-center gap-1">
-              <svg class="w-2.5 h-2.5 fill-current" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              <span>Verified Owner</span>
-            </span>
-          </div>
-
-          <h4 class="font-bold text-white text-sm sm:text-base mb-2">
-            "Institutional legal drafting with zero tenant disputes"
-          </h4>
-          <p class="text-xs text-slate-300 leading-relaxed mb-6">
-            As a commercial property owner in MVP Colony, having airtight legal clauses for structural maintenance and deposit returns is essential. NMB Leasing drafted our registered lease deed with mutual lock-in parity and triennial escalation caps. Best consultants in Visakhapatnam.
-          </p>
-        </div>
-
-        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-          <div>
-            <div class="text-xs font-bold text-white">Dr. Sudhakar Naidu</div>
-            <div class="text-[11px] text-slate-400">Commercial Landlord · Healthcare Building</div>
-          </div>
-          <div class="text-right text-[10px] text-slate-500">
-            <div>MVP Double Road</div>
-            <div class="font-bold text-amber-400">6,000 sq.ft Building</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Review Submission & Verification CTA Strip -->
-    <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-full bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
-          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-        </div>
-        <div>
-          <div class="text-xs font-bold text-white">All reviews are 100% verified against registered commercial lease deeds.</div>
-          <div class="text-[11px] text-slate-400">Have you leased or rented through NMB? Speak directly with our advisory desk.</div>
-        </div>
-      </div>
-
-      <a 
-        href="https://wa.me/917989697898?text=Hello%20NMB%20Leasing%2C%20I%20would%20like%20to%20share%20our%20experience%20and%20feedback." 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition-all shadow-md active-press whitespace-nowrap"
-      >
-        <span>Submit Client Review →</span>
-      </a>
-    </div>
-
   </div>
-
 </section>

@@ -29,7 +29,7 @@ const nearbyLocations = LOCATIONS
 
 <Layout 
   title={`Commercial Property for Rent & Lease in ${loc.name}, ${loc.city} | NMB Leasing`}
-  description={`Explore verified commercial office spaces, retail showrooms & warehouses for rent/lease in ${loc.name}, ${loc.city}. Grade-A Office ₹${loc.officeRent}/sq.ft, Plug & Play ${loc.plugAndPlayRent ? '₹' + loc.plugAndPlayRent + '/sq.ft' : 'NA'}, Retail ₹${loc.retailRent}/sq.ft. Clear titles.`}
+  description={`Explore verified commercial office spaces, retail showrooms & warehouses for rent/lease in ${loc.name}, ${loc.city}. Grade-A Office ${loc.officeRent && loc.officeRent !== 'NA' ? '₹' + loc.officeRent + '/sq.ft' : 'Custom Pricing'}, Plug & Play ${loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? '₹' + loc.plugAndPlayRent + '/sq.ft' : 'Custom Fit-Out'}, Retail ${loc.retailRent && loc.retailRent !== 'NA' ? '₹' + loc.retailRent + '/sq.ft' : 'On Request'}. Clear titles.`}
 >
   <!-- Hero Banner -->
   <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative overflow-hidden">
@@ -78,23 +78,23 @@ const nearbyLocations = LOCATIONS
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-slate-800/80 max-w-4xl text-xs">
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
           <div class="text-slate-400 text-[10px] uppercase font-bold">Grade-A Office</div>
-          <div class="text-amber-400 font-black text-sm">₹{loc.officeRent}</div>
-          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+          <div class="text-amber-400 font-black text-sm">{loc.officeRent && loc.officeRent !== 'NA' ? `₹${loc.officeRent}` : 'Custom Pricing'}</div>
+          <div class="text-[10px] text-slate-500">{loc.officeRent && loc.officeRent !== 'NA' ? 'per sq.ft / mo' : 'Commercial Zone'}</div>
         </div>
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
           <div class="text-slate-400 text-[10px] uppercase font-bold">Plug & Play Office</div>
-          <div class="text-amber-400 font-black text-sm">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent}` : 'NA'}</div>
-          <div class="text-[10px] text-slate-500">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? 'per sq.ft / mo' : 'Custom Build'}</div>
+          <div class="text-amber-400 font-black text-sm">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent}` : 'Custom Build'}</div>
+          <div class="text-[10px] text-slate-500">{loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? 'per sq.ft / mo' : 'Fit-Out on Demand'}</div>
         </div>
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
           <div class="text-slate-400 text-[10px] uppercase font-bold">Retail Showroom</div>
-          <div class="text-amber-400 font-black text-sm">₹{loc.retailRent}</div>
-          <div class="text-[10px] text-slate-500">per sq.ft / mo</div>
+          <div class="text-amber-400 font-black text-sm">{loc.retailRent && loc.retailRent !== 'NA' ? `₹${loc.retailRent}` : 'Custom Pricing'}</div>
+          <div class="text-[10px] text-slate-500">{loc.retailRent && loc.retailRent !== 'NA' ? 'per sq.ft / mo' : 'Commercial Frontage'}</div>
         </div>
         <div class="bg-slate-900/80 p-3 rounded-2xl border border-slate-800">
           <div class="text-slate-400 text-[10px] uppercase font-bold">PEB Warehouse</div>
-          <div class="text-white font-black text-sm">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'NA' : `₹${loc.warehouseRent}`}</div>
-          <div class="text-[10px] text-slate-500">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'Commercial Zone' : 'per sq.ft / mo'}</div>
+          <div class="text-white font-black text-sm">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'Not Applicable' : `₹${loc.warehouseRent}`}</div>
+          <div class="text-[10px] text-slate-500">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'Urban Commercial Zone' : 'per sq.ft / mo'}</div>
         </div>
       </div>
 
@@ -160,28 +160,32 @@ const nearbyLocations = LOCATIONS
               <tbody class="divide-y divide-slate-100">
                 <tr class="hover:bg-slate-50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">Grade-A Corporate Office</td>
-                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.officeRent} / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">
+                    {loc.officeRent && loc.officeRent !== 'NA' ? `₹${loc.officeRent} / sq.ft` : 'Build-to-Suit / Custom Quote'}
+                  </td>
                   <td class="p-3.5 sm:p-4 text-slate-600">2,500 to 25,000 sq.ft</td>
                   <td class="p-3.5 sm:p-4 text-slate-600">36 Months</td>
                 </tr>
                 <tr class="hover:bg-slate-50 bg-slate-50/50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">Furnished Plug & Play Office</td>
                   <td class="p-3.5 sm:p-4 font-black text-amber-600">
-                    {loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent} / sq.ft` : 'NA (Custom Fit-Out on Demand)'}
+                    {loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent} / sq.ft` : 'Custom Fit-Out on Demand'}
                   </td>
                   <td class="p-3.5 sm:p-4 text-slate-600">1,200 to 12,000 sq.ft</td>
                   <td class="p-3.5 sm:p-4 text-slate-600">24 to 36 Months</td>
                 </tr>
                 <tr class="hover:bg-slate-50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">High-Street Retail Showroom</td>
-                  <td class="p-3.5 sm:p-4 font-black text-amber-600">₹{loc.retailRent} / sq.ft</td>
+                  <td class="p-3.5 sm:p-4 font-black text-amber-600">
+                    {loc.retailRent && loc.retailRent !== 'NA' ? `₹${loc.retailRent} / sq.ft` : 'Commercial Frontage on Demand'}
+                  </td>
                   <td class="p-3.5 sm:p-4 text-slate-600">1,000 to 15,000 sq.ft</td>
                   <td class="p-3.5 sm:p-4 text-slate-600">36 to 60 Months</td>
                 </tr>
                 <tr class="hover:bg-slate-50 bg-slate-50/50">
                   <td class="p-3.5 sm:p-4 font-bold text-slate-900">PEB Warehouse / Logistics Godown</td>
                   <td class="p-3.5 sm:p-4 font-black text-slate-800">
-                    {loc.warehouseRent.toLowerCase().includes('no warehouse') ? 'No Warehouse Available in this Area' : loc.warehouseRent === 'NA' ? 'NA (Commercial Zone)' : `₹${loc.warehouseRent} / sq.ft`}
+                    {loc.warehouseRent.toLowerCase().includes('no warehouse') ? 'Not Available in Zone' : loc.warehouseRent === 'NA' ? 'Not Applicable (Urban Commercial Zone)' : `₹${loc.warehouseRent} / sq.ft`}
                   </td>
                   <td class="p-3.5 sm:p-4 text-slate-600">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'N/A' : '10,000 to 75,000 sq.ft'}</td>
                   <td class="p-3.5 sm:p-4 text-slate-600">{loc.warehouseRent.toLowerCase().includes('no warehouse') || loc.warehouseRent === 'NA' ? 'N/A' : '36 to 84 Months'}</td>
@@ -382,7 +386,7 @@ const nearbyLocations = LOCATIONS
   <div class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#040914]/95 backdrop-blur-md border-t border-slate-800 p-3 px-4 flex items-center justify-between gap-3 safe-area-pb">
     <div class="min-w-0">
       <div class="text-[11px] text-slate-400 truncate">Space in {loc.name}?</div>
-      <div class="text-xs font-black text-white truncate">Rates from ₹{loc.officeRent}/sq.ft</div>
+      <div class="text-xs font-black text-white truncate">{loc.officeRent && loc.officeRent !== 'NA' ? `Rates from ₹${loc.officeRent}/sq.ft` : 'Custom Lease Rates'}</div>
     </div>
     <a 
       href={whatsappUrl}
