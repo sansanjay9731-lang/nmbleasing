@@ -2,7 +2,6 @@
 import Layout from '../layouts/Layout.astro';
 import PropertyCard from '../components/PropertyCard.astro';
 import DealComparisonCard from '../components/DealComparisonCard.astro';
-import TrustpilotReviews from '../components/TrustpilotReviews.astro';
 import { PROPERTIES, CITIES, VIZAG_LOCALITIES } from '../data/properties';
 
 const featuredProperties = PROPERTIES.filter(p => p.featured);
@@ -13,7 +12,7 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
 
 <Layout 
   title="Commercial Property Leasing Company & Commercial Brokers in Visakhapatnam | NMB Leasing"
-  description="Top commercial property leasing company & verified commercial brokers near you in Visakhapatnam & AP. Rent commercial offices, retail showrooms, warehouses & G+3 buildings."
+  description="Commercial property leasing company & commercial brokers in Visakhapatnam & AP. Rent commercial offices, retail showrooms, warehouses & G+3 buildings."
 >
 
   <!-- HERO SECTION: Institutional Prestige + WhatsApp Instant Matcher -->
@@ -28,7 +27,7 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
       <!-- Top Trust Pill with NMB Emblem Glow -->
       <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/80 border border-amber-500/30 text-xs font-semibold text-amber-300 mb-8 backdrop-blur shadow-lg shadow-amber-950/20">
         <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="tracking-wide">Dwarakanagar HQ · 10+ Years Trust · 500+ Housed Enterprises</span>
+        <span class="tracking-wide">Dwarakanagar HQ · Visakhapatnam Commercial Advisory · Direct Lease Desk</span>
       </div>
 
       <!-- Main Headline with Metallic Gold Accents -->
@@ -135,11 +134,11 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
         </div>
 
         <a 
-          href="#trustpilot-reviews" 
+          href="/properties" 
           class="text-xs font-bold text-amber-400 hover:text-amber-300 flex items-center gap-1 shrink-0 bg-slate-800/80 hover:bg-slate-700 px-3 py-1.5 rounded-xl border border-slate-700 transition-colors"
         >
-          <span>View Client Case Studies</span>
-          <span>↓</span>
+          <span>Browse Commercial Inventory</span>
+          <span>→</span>
         </a>
       </div>
 
@@ -147,7 +146,7 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-4xl mx-auto mt-12 pt-8 border-t border-slate-800/80 text-left">
         <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
           <div class="text-2xl sm:text-3xl font-black text-amber-400">10+ Yrs</div>
-          <div class="text-xs text-slate-300 font-bold mt-0.5">AP Market Leadership</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">AP Market Presence</div>
           <div class="text-[10px] text-slate-500">Founded in Visakhapatnam</div>
         </div>
         <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
@@ -156,8 +155,8 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
           <div class="text-[10px] text-slate-500">Strict legal verification</div>
         </div>
         <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
-          <div class="text-2xl sm:text-3xl font-black text-amber-400">500+</div>
-          <div class="text-xs text-slate-300 font-bold mt-0.5">Enterprises Housed</div>
+          <div class="text-2xl sm:text-3xl font-black text-amber-400">Direct Desk</div>
+          <div class="text-xs text-slate-300 font-bold mt-0.5">Zero Tenant Brokerage</div>
           <div class="text-[10px] text-slate-500">Startups to Corporate HQs</div>
         </div>
         <div class="p-3 sm:p-4 rounded-2xl bg-slate-900/50 border border-slate-800">
@@ -373,11 +372,6 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
 
     </div>
   </section>
-
-  <!-- VERIFIED TRUSTPILOT & GOOGLE REVIEWS SECTION -->
-  <div id="trustpilot-reviews">
-    <TrustpilotReviews />
-  </div>
 
   <!-- COMMERCIAL LEASING FREQUENTLY ASKED QUESTIONS (FAQ ACCORDION & AEO RICH DATA) -->
   <section id="faq" class="py-20 px-4 bg-slate-50 border-t border-slate-200 scroll-mt-24">
