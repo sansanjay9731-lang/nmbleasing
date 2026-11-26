@@ -33,7 +33,8 @@ try {
     }
     // Also write to dist/sitemap.xml so /sitemap.xml serves directly
     fs.writeFileSync(sitemapPath, sitemap0Xml);
-    console.log('✓ Created dist/sitemap.xml with 218 URLs and sitemap.xsl');
+    const urlCount = (sitemap0Xml.match(/<loc>/g) || []).length;
+    console.log(`✓ Created dist/sitemap.xml with ${urlCount} URLs and sitemap.xsl`);
   }
 } catch (err) {
   console.error('Error in postbuild:', err);
