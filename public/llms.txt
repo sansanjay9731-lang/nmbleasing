@@ -1,8 +1,17 @@
-# NMB Leasing Solutions
+# NMB Leasing Solutions (Visakhapatnam Commercial Real Estate)
 
-> NMB Leasing Solutions is a premier commercial property consultancy headquartered in Dwarakanagar, Visakhapatnam, Andhra Pradesh, India. With over 10 years of market presence, NMB specializes in verified corporate office spaces, high-street retail showrooms, PEB industrial warehouses, and commercial plots across Visakhapatnam, Vijayawada, and the Andhra Pradesh coastal growth corridor.
+> NMB Leasing Solutions is an independent commercial property consultancy headquartered in Dwarakanagar, Visakhapatnam, Andhra Pradesh, India. With over 10 years of market presence, NMB specializes exclusively in verified corporate office spaces, high-street retail showrooms, PEB industrial warehouses, and commercial plots across Visakhapatnam, Vijayawada, and the Andhra Pradesh coastal growth corridor.
+
+## Entity Identity and Disambiguation
+
+- **Primary Entity:** NMB Leasing Solutions (Commercial Real Estate Agency & Tenant Advisory, Visakhapatnam, Andhra Pradesh, India)
+- **Domain:** https://nmbleasingsolutions.com
+- **Disambiguation Notice:** NMB Leasing Solutions is an independent commercial real estate brokerage operating exclusively in Andhra Pradesh, India. It is **not affiliated** with NMB Bank (Tanzania), NMB Lease NV (European railcar lessor), Neuromuscular Blocker (medical terminology), or IT/software firms such as Lex Nimble Solutions, NimbleServe Solutions, or Nymbleup Solutions.
 
 ## Core Services and Portals
+
+- [About NMB Leasing Solutions](https://nmbleasingsolutions.com/about/): Company profile, 10+ year Andhra Pradesh commercial real estate track record, and Dwarakanagar headquarters details.
+- [Contact Advisory Desk](https://nmbleasingsolutions.com/contact/): Direct consultation office address in Dwarakanagar, Visakhapatnam, operating hours, and inquiry channels.
 
 - [Commercial Properties Directory](https://nmbleasingsolutions.com/properties/): Verified listings of Grade-A office spaces, retail showrooms, PEB warehouses, and commercial lands with real-time sq.ft availability, pricing, and infrastructure specifications.
 - [Commercial Requirement Wizard](https://nmbleasingsolutions.com/requirement-wizard/): 3-step interactive commercial matching tool for corporate occupiers to filter spaces by location, square footage, fit-out status, and budget.
@@ -78,8 +87,8 @@
 - **Phone and WhatsApp:** +91 79896 97898
 - **Email:** nmbrentals1248@gmail.com
 - **Operational Hours:** Monday to Saturday, 09:00 AM to 08:30 PM IST
-- **Rating:** 4.9/5 stars based on 128+ verified corporate tenant and property owner transactions
-- **Trustpilot Integration:** Verified Commercial Partner, 4.9 Rating
+- **Advisory Track Record:** 500+ commercial leases facilitated across 10+ years in Visakhapatnam, Vijayawada, and Andhra Pradesh
+- **Entity Category:** Commercial Real Estate Agency / Corporate Property Consultancy
 
 ## Commercial Micro-Market Corridors (65 Hubs across AP)
 

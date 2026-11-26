@@ -33,6 +33,7 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
     <link rel="icon" type="image/png" href="/images/nmb-logo.png" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalUrl} />
 
     <!-- Open Graph / Meta -->
@@ -40,7 +41,7 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
-    <meta property="og:image" content="/images/nmb-logo.png" />
+    <meta property="og:image" content="https://nmbleasingsolutions.com/images/nmb-logo.png" />
     <meta property="og:site_name" content="NMB Leasing Solutions" />
 
     <!-- Google Fonts -->
@@ -48,39 +49,65 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <!-- Schema.org JSON-LD -->
+    <!-- Schema.org JSON-LD Entity Graph -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": ["RealEstateAgent", "LocalBusiness", "ProfessionalService"],
-      "name": "NMB Leasing Solutions",
-      "description": "Premier commercial property leasing company and verified commercial brokers in Visakhapatnam, Vijayawada, and Andhra Pradesh.",
-      "image": "https://nmbleasingsolutions.com/images/nmb-logo.png",
-      "telephone": "+91 79896 97898",
-      "email": "nmbrentals1248@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "#47-7-44/3, 204, 1st Floor, Sridevi Nilayam, 4th Lane, Dwarakanagar",
-        "addressLocality": "Visakhapatnam",
-        "addressRegion": "Andhra Pradesh",
-        "postalCode": "530016",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 17.7288,
-        "longitude": 83.3088
-      },
-      "url": "https://nmbleasingsolutions.com",
-      "priceRange": "₹₹ - ₹₹₹₹",
-      "areaServed": ["Visakhapatnam", "Vijayawada", "Gajuwaka", "Rajahmundry", "Kakinada", "Srikakulam"],
-      "knowsAbout": [
-        "Commercial Real Estate Leasing",
-        "Commercial Brokers Near Me",
-        "Office Space for Rent in Visakhapatnam",
-        "TCS Vizag Office Spaces",
-        "Ground Plus 3 Commercial Buildings",
-        "PEB Warehouses for Lease",
-        "Commercial Land for Lease in Vizag"
+      "@graph": [
+        {
+          "@type": ["RealEstateAgent", "LocalBusiness", "ProfessionalService"],
+          "@id": "https://nmbleasingsolutions.com/#organization",
+          "name": "NMB Leasing Solutions",
+          "alternateName": ["NMB Leasing Solutions Visakhapatnam", "NMB Leasing"],
+          "description": "Independent commercial real estate agency and tenant advisory firm headquartered in Dwarakanagar, Visakhapatnam, Andhra Pradesh, India. Specializing exclusively in Grade-A offices, high-street retail showrooms, PEB warehouses, and commercial land across Visakhapatnam, Vijayawada, Kakinada, and Rajahmundry.",
+          "disambiguatingDescription": "Visakhapatnam-based commercial real estate brokerage and corporate leasing consultancy in Andhra Pradesh, India. Independent real estate entity; not affiliated with NMB Bank, NMB Lease NV, Neuromuscular Blocker, or software companies.",
+          "image": "https://nmbleasingsolutions.com/images/nmb-logo.png",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://nmbleasingsolutions.com/images/nmb-logo.png"
+          },
+          "telephone": "+91 79896 97898",
+          "email": "nmbrentals1248@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "#47-7-44/3, 204, 1st Floor, Sridevi Nilayam, 4th Lane, Dwarakanagar",
+            "addressLocality": "Visakhapatnam",
+            "addressRegion": "Andhra Pradesh",
+            "postalCode": "530016",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 17.7288,
+            "longitude": 83.3088
+          },
+          "url": "https://nmbleasingsolutions.com",
+          "priceRange": "₹₹ - ₹₹₹₹",
+          "areaServed": [
+            { "@type": "City", "name": "Visakhapatnam" },
+            { "@type": "City", "name": "Vijayawada" },
+            { "@type": "City", "name": "Kakinada" },
+            { "@type": "City", "name": "Rajahmundry" },
+            { "@type": "State", "name": "Andhra Pradesh" }
+          ],
+          "knowsAbout": [
+            "Commercial Real Estate Leasing in Visakhapatnam",
+            "Commercial Property Consultancy Andhra Pradesh",
+            "Office Space for Rent in Visakhapatnam",
+            "TCS Vizag Corridor Office Spaces",
+            "Ground Plus 3 Commercial Buildings",
+            "PEB Warehouses for Lease",
+            "Commercial Land for Lease in Vizag"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://nmbleasingsolutions.com/#website",
+          "url": "https://nmbleasingsolutions.com",
+          "name": "NMB Leasing Solutions | Commercial Real Estate Visakhapatnam & AP",
+          "publisher": {
+            "@id": "https://nmbleasingsolutions.com/#organization"
+          }
+        }
       ]
     })} />
   </head>
@@ -365,28 +392,21 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
       <!-- Mobile Navigation Drawer (Optimized for iOS & Android with Safe Touch Targets) -->
       <div id="mobile-menu" class="hidden lg:hidden bg-white/98 backdrop-blur-xl border-t border-slate-200 px-4 py-5 space-y-4 shadow-2xl transition-all">
         
-        <!-- Mobile Trustpilot Rating Banner -->
+        <!-- Mobile Advisory Track Record Banner -->
         <div class="bg-slate-900 rounded-xl p-3 flex items-center justify-between border border-slate-800">
           <div class="flex items-center gap-2">
-            <div class="bg-[#00b67a] text-white p-1 rounded flex items-center justify-center">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+            <div class="bg-amber-500/20 text-amber-400 p-1.5 rounded-lg flex items-center justify-center border border-amber-400/30">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             </div>
             <div>
               <div class="text-[11px] font-bold text-white flex items-center gap-1.5">
-                <span>Trustpilot 4.9/5</span>
-                <div class="flex items-center gap-0.5">
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                  <svg class="w-2.5 h-2.5 fill-current text-amber-400" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                </div>
+                <span>500+ Commercial Leases</span>
               </div>
-              <div class="text-[9px] text-slate-400">128+ Corporate Reviews</div>
+              <div class="text-[9px] text-slate-400">10+ Yrs AP Commercial Advisory</div>
             </div>
           </div>
           <span class="text-[10px] font-black text-emerald-400 bg-emerald-950/80 border border-emerald-500/30 px-2 py-0.5 rounded-full">
-            Excellent
+            Verified
           </span>
         </div>
 
@@ -539,8 +559,9 @@ const WHATSAPP_LINK = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20S
 
       </div>
 
-      <div class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500">
-        <p>© {new Date().getFullYear()} NMB Leasing Solutions. Commercial Property Consultants. Dwarakanagar, Visakhapatnam, Andhra Pradesh, India.</p>
+      <div class="border-t border-slate-800/80 py-6 text-center text-xs text-slate-500 space-y-1.5 px-4">
+        <p>© {new Date().getFullYear()} NMB Leasing Solutions. Commercial Real Estate Consultants. Dwarakanagar, Visakhapatnam, Andhra Pradesh, India.</p>
+        <p class="text-[11px] text-slate-600">Independent commercial property consultancy in Andhra Pradesh (not affiliated with NMB Bank, NMB Lease NV, or IT/software firms).</p>
       </div>
     </footer>
 
