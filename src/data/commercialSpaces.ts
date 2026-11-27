@@ -32,11 +32,11 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "rentalRate": "₹50 to ₹100 per sq.ft",
     "description": "Commercial office spaces for IT vendors, staffing partners, and GCC teams within 5 to 15 minutes of TCS Rushikonda Hill No. 2 and the Madhurawada-Gambheeram IT corridor in Visakhapatnam. Per NMB Leasing Solutions Advisory Desk records (November 2026), bare-shell floorplates (1,200 to 25,000 sq.ft) lease at ₹50 to ₹70/sq.ft and furnished plug-and-play suites at ₹70 to ₹100/sq.ft with 100% DG backup and dual-ISP fiber.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 25,000 sq.ft",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 25,000 sq.ft (IT Vendor Pods & Contiguous Floors)",
+      "powerBackup": "Dual-Source HT Transformer & 100% DG Redundancy",
+      "parking": "Dedicated IT Park Stilt & Basement Parking (1:1,000 sq.ft ratio)",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "11-Month Leave & License or 36-Month Registered Lease"
     },
     "faqs": [
       {
@@ -67,26 +67,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹50 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Dwarakanagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Dwarakanagar, Visakhapatnam (Central Business District) positioned near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Dwarakanagar is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Dwarakanagar?",
-        "answer": "Rental rates for office space for rent in Dwarakanagar, Visakhapatnam average ₹50 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Dwarakanagar, Visakhapatnam?",
+        "answer": "Commercial office space in Dwarakanagar averages ₹50 to 80 per sq.ft per month depending on floor level, road frontage near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Dwarakanagar?",
-        "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Dwarakanagar?",
+        "answer": "Verified commercial buildings in Dwarakanagar provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Dwarakanagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Dwarakanagar?",
+        "answer": "Corporate office leases in Dwarakanagar typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -100,26 +100,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹60 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Siripuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Siripuram, Visakhapatnam (Uptown Commercial District) positioned near Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Siripuram is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Siripuram?",
-        "answer": "Rental rates for office space for rent in Siripuram, Visakhapatnam average ₹60 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Siripuram, Visakhapatnam?",
+        "answer": "Commercial office space in Siripuram averages ₹60 to 80 per sq.ft per month depending on floor level, road frontage near Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Siripuram?",
-        "answer": "Standard commercial lease deeds in Siripuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Siripuram?",
+        "answer": "Verified commercial buildings in Siripuram provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Siripuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Siripuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Siripuram?",
+        "answer": "Corporate office leases in Siripuram typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Siripuram?",
@@ -137,26 +137,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹50 to 70 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Madhurawada, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Madhurawada, Visakhapatnam (IT & GCC Growth Corridor) positioned near Hill No. 3 IT SEZ, Cricket Stadium, Kommadi Junction, Mithilapuri Vuda Colony. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Madhurawada is ideal for IT/ITES delivery centers, SaaS engineering teams, and Global Capability Centers (GCCs).",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "2,500 sq.ft to 25,000 sq.ft (Contiguous IT Floorplates)",
+      "powerBackup": "Dual-Source HT Power & 100% DG Redundancy",
+      "parking": "High-Density Basement & Surface IT Park Parking",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Madhurawada?",
-        "answer": "Rental rates for office space for rent in Madhurawada, Visakhapatnam average ₹50 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Madhurawada, Visakhapatnam?",
+        "answer": "Commercial office space in Madhurawada averages ₹50 to 70 per sq.ft per month depending on floor level, road frontage near Hill No. 3 IT SEZ, Cricket Stadium, Kommadi Junction, Mithilapuri Vuda Colony, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Madhurawada?",
-        "answer": "Standard commercial lease deeds in Madhurawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Madhurawada?",
+        "answer": "Verified commercial buildings in Madhurawada provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Madhurawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Madhurawada within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Madhurawada?",
+        "answer": "Corporate office leases in Madhurawada typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Madhurawada?",
@@ -174,26 +174,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹60 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Rushikonda, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Rushikonda, Visakhapatnam (Coastal Technology & IT Hill) positioned near Hill No. 2, Rushikonda IT Park, Gitam University Artery, Beach Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Rushikonda is ideal for IT/ITES delivery centers, SaaS engineering teams, and Global Capability Centers (GCCs).",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "2,500 sq.ft to 25,000 sq.ft (Contiguous IT Floorplates)",
+      "powerBackup": "Dual-Source HT Power & 100% DG Redundancy",
+      "parking": "High-Density Basement & Surface IT Park Parking",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Rushikonda?",
-        "answer": "Rental rates for office space for rent in Rushikonda, Visakhapatnam average ₹60 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Rushikonda, Visakhapatnam?",
+        "answer": "Commercial office space in Rushikonda averages ₹60 to 80 per sq.ft per month depending on floor level, road frontage near Hill No. 2, Rushikonda IT Park, Gitam University Artery, Beach Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Rushikonda?",
-        "answer": "Standard commercial lease deeds in Rushikonda are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Rushikonda?",
+        "answer": "Verified commercial buildings in Rushikonda provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Rushikonda?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Rushikonda within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Rushikonda?",
+        "answer": "Corporate office leases in Rushikonda typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -207,26 +207,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹60 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in VIP Road, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in VIP Road, Visakhapatnam (Luxury Retail Artery) positioned near Pantaloons Junction, Tanishq Building, CBM Compound Link, Tycoon Hotel. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in VIP Road is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in VIP Road?",
-        "answer": "Rental rates for office space for rent in VIP Road, Visakhapatnam average ₹60 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in VIP Road, Visakhapatnam?",
+        "answer": "Commercial office space in VIP Road averages ₹60 to 80 per sq.ft per month depending on floor level, road frontage near Pantaloons Junction, Tanishq Building, CBM Compound Link, Tycoon Hotel, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in VIP Road?",
-        "answer": "Standard commercial lease deeds in VIP Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in VIP Road?",
+        "answer": "Verified commercial buildings in VIP Road provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in VIP Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in VIP Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in VIP Road?",
+        "answer": "Corporate office leases in VIP Road typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in VIP Road?",
@@ -244,26 +244,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹40 to 60 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Gajuwaka, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) positioned near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Gajuwaka is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Gajuwaka?",
-        "answer": "Rental rates for office space for rent in Gajuwaka, Visakhapatnam average ₹40 to 60 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Gajuwaka, Visakhapatnam?",
+        "answer": "Commercial office space in Gajuwaka averages ₹40 to 60 per sq.ft per month depending on floor level, road frontage near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Gajuwaka?",
+        "answer": "Verified commercial buildings in Gajuwaka provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Gajuwaka?",
+        "answer": "Corporate office leases in Gajuwaka typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Gajuwaka?",
@@ -281,26 +281,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹50 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in MVP Colony, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in MVP Colony, Visakhapatnam (Dense Neighborhood Retail) positioned near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in MVP Colony is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in MVP Colony?",
-        "answer": "Rental rates for office space for rent in MVP Colony, Visakhapatnam average ₹50 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in MVP Colony, Visakhapatnam?",
+        "answer": "Commercial office space in MVP Colony averages ₹50 to 80 per sq.ft per month depending on floor level, road frontage near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in MVP Colony?",
-        "answer": "Standard commercial lease deeds in MVP Colony are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in MVP Colony?",
+        "answer": "Verified commercial buildings in MVP Colony provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MVP Colony?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MVP Colony within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in MVP Colony?",
+        "answer": "Corporate office leases in MVP Colony typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in MVP Colony?",
@@ -318,26 +318,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹50 to 70 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Seethammadhara, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Seethammadhara, Visakhapatnam (Corporate Suites & Clinics) positioned near HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Seethammadhara is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Seethammadhara?",
-        "answer": "Rental rates for office space for rent in Seethammadhara, Visakhapatnam average ₹50 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Seethammadhara, Visakhapatnam?",
+        "answer": "Commercial office space in Seethammadhara averages ₹50 to 70 per sq.ft per month depending on floor level, road frontage near HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Seethammadhara?",
-        "answer": "Standard commercial lease deeds in Seethammadhara are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Seethammadhara?",
+        "answer": "Verified commercial buildings in Seethammadhara provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Seethammadhara?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Seethammadhara within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Seethammadhara?",
+        "answer": "Corporate office leases in Seethammadhara typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Seethammadhara?",
@@ -355,26 +355,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹70 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Asilmetta, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Asilmetta, Visakhapatnam (Central Transit & Coaching Hub) positioned near Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Asilmetta is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Asilmetta?",
-        "answer": "Rental rates for office space for rent in Asilmetta, Visakhapatnam average ₹70 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Asilmetta, Visakhapatnam?",
+        "answer": "Commercial office space in Asilmetta averages ₹70 to 80 per sq.ft per month depending on floor level, road frontage near Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Asilmetta?",
-        "answer": "Standard commercial lease deeds in Asilmetta are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Asilmetta?",
+        "answer": "Verified commercial buildings in Asilmetta provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Asilmetta?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Asilmetta within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Asilmetta?",
+        "answer": "Corporate office leases in Asilmetta typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Asilmetta?",
@@ -392,26 +392,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹40 to 70 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Akkayyapalem, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Akkayyapalem, Visakhapatnam (Mid-Town Commercial Strip) positioned near Highway 16 Entry, Santhipuram Junction, Port Hospital Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Akkayyapalem is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Akkayyapalem?",
-        "answer": "Rental rates for office space for rent in Akkayyapalem, Visakhapatnam average ₹40 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Akkayyapalem, Visakhapatnam?",
+        "answer": "Commercial office space in Akkayyapalem averages ₹40 to 70 per sq.ft per month depending on floor level, road frontage near Highway 16 Entry, Santhipuram Junction, Port Hospital Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Akkayyapalem?",
-        "answer": "Standard commercial lease deeds in Akkayyapalem are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Akkayyapalem?",
+        "answer": "Verified commercial buildings in Akkayyapalem provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Akkayyapalem?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Akkayyapalem within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Akkayyapalem?",
+        "answer": "Corporate office leases in Akkayyapalem typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -425,26 +425,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹50 to 75 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in CBM Compound, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in CBM Compound, Visakhapatnam (Financial & Legal Corridor) positioned near Tycoon Hotel Lane, Gurudwara Road, Circuit House Link. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in CBM Compound is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in CBM Compound?",
-        "answer": "Rental rates for office space for rent in CBM Compound, Visakhapatnam average ₹50 to 75 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in CBM Compound, Visakhapatnam?",
+        "answer": "Commercial office space in CBM Compound averages ₹50 to 75 per sq.ft per month depending on floor level, road frontage near Tycoon Hotel Lane, Gurudwara Road, Circuit House Link, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in CBM Compound?",
-        "answer": "Standard commercial lease deeds in CBM Compound are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in CBM Compound?",
+        "answer": "Verified commercial buildings in CBM Compound provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in CBM Compound?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in CBM Compound within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in CBM Compound?",
+        "answer": "Corporate office leases in CBM Compound typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in CBM Compound?",
@@ -462,26 +462,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹52 to 78 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Waltair Uplands, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Waltair Uplands, Visakhapatnam (High-End Corporate Suites) positioned near Siripuram Towers Road, Waltair Club Belt, Century Club Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Waltair Uplands is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Waltair Uplands?",
-        "answer": "Rental rates for office space for rent in Waltair Uplands, Visakhapatnam average ₹52 to 78 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Waltair Uplands, Visakhapatnam?",
+        "answer": "Commercial office space in Waltair Uplands averages ₹52 to 78 per sq.ft per month depending on floor level, road frontage near Siripuram Towers Road, Waltair Club Belt, Century Club Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Waltair Uplands?",
-        "answer": "Standard commercial lease deeds in Waltair Uplands are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Waltair Uplands?",
+        "answer": "Verified commercial buildings in Waltair Uplands provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Waltair Uplands?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Waltair Uplands within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Waltair Uplands?",
+        "answer": "Corporate office leases in Waltair Uplands typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Waltair Uplands?",
@@ -499,26 +499,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹42 to 68 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Ramnagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Ramnagar, Visakhapatnam (Healthcare & Legal District) positioned near Apollo Hospital Road, Lions Club, Collectorate Link Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Ramnagar is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Ramnagar?",
-        "answer": "Rental rates for office space for rent in Ramnagar, Visakhapatnam average ₹42 to 68 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Ramnagar, Visakhapatnam?",
+        "answer": "Commercial office space in Ramnagar averages ₹42 to 68 per sq.ft per month depending on floor level, road frontage near Apollo Hospital Road, Lions Club, Collectorate Link Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Ramnagar?",
-        "answer": "Standard commercial lease deeds in Ramnagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Ramnagar?",
+        "answer": "Verified commercial buildings in Ramnagar provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Ramnagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Ramnagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Ramnagar?",
+        "answer": "Corporate office leases in Ramnagar typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -532,26 +532,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹30 to 48 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Muralinagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Muralinagar, Visakhapatnam (Mid-Town Corporate Stretch) positioned near Birla Junction, NGGO Colony, NH-16 Service Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Muralinagar is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Muralinagar?",
-        "answer": "Rental rates for office space for rent in Muralinagar, Visakhapatnam average ₹30 to 48 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Muralinagar, Visakhapatnam?",
+        "answer": "Commercial office space in Muralinagar averages ₹30 to 48 per sq.ft per month depending on floor level, road frontage near Birla Junction, NGGO Colony, NH-16 Service Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Muralinagar?",
-        "answer": "Standard commercial lease deeds in Muralinagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Muralinagar?",
+        "answer": "Verified commercial buildings in Muralinagar provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Muralinagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Muralinagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Muralinagar?",
+        "answer": "Corporate office leases in Muralinagar typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -565,26 +565,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹35 to 55 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in NAD Junction, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in NAD Junction, Visakhapatnam (Western Commercial Gateway) positioned near NAD Flyover, Airport Road, Gopalapatnam Road, Butchirajupalem. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in NAD Junction is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in NAD Junction?",
-        "answer": "Rental rates for office space for rent in NAD Junction, Visakhapatnam average ₹35 to 55 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in NAD Junction, Visakhapatnam?",
+        "answer": "Commercial office space in NAD Junction averages ₹35 to 55 per sq.ft per month depending on floor level, road frontage near NAD Flyover, Airport Road, Gopalapatnam Road, Butchirajupalem, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in NAD Junction?",
-        "answer": "Standard commercial lease deeds in NAD Junction are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in NAD Junction?",
+        "answer": "Verified commercial buildings in NAD Junction provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in NAD Junction?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in NAD Junction within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in NAD Junction?",
+        "answer": "Corporate office leases in NAD Junction typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -598,26 +598,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹55 to 85 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Benz Circle, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Benz Circle, Vijayawada (Financial & Commercial Heart) positioned near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Benz Circle is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Benz Circle?",
-        "answer": "Rental rates for office space for rent in Benz Circle, Vijayawada average ₹55 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Benz Circle, Vijayawada?",
+        "answer": "Commercial office space in Benz Circle averages ₹55 to 85 per sq.ft per month depending on floor level, road frontage near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Benz Circle?",
-        "answer": "Standard commercial lease deeds in Benz Circle are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Benz Circle?",
+        "answer": "Verified commercial buildings in Benz Circle provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Benz Circle?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Benz Circle within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Benz Circle?",
+        "answer": "Corporate office leases in Benz Circle typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -631,26 +631,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹50 to 80 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in MG Road, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in MG Road, Vijayawada (High-Street Retail Boulevard) positioned near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in MG Road is ideal for BFSI branches, regional corporate headquarters, CA/legal advisories, and consulting firms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,500 sq.ft to 12,000 sq.ft (Corporate & BFSI Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Dedicated Stilt/Basement Bays & Visitor Parking Coordination",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in MG Road?",
-        "answer": "Rental rates for office space for rent in MG Road, Vijayawada average ₹50 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in MG Road, Vijayawada?",
+        "answer": "Commercial office space in MG Road averages ₹50 to 80 per sq.ft per month depending on floor level, road frontage near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in MG Road?",
-        "answer": "Standard commercial lease deeds in MG Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in MG Road?",
+        "answer": "Verified commercial buildings in MG Road provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MG Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MG Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in MG Road?",
+        "answer": "Corporate office leases in MG Road typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -664,26 +664,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹40 to 65 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Governorpet, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Governorpet, Vijayawada (Wholesale & Electronics Hub) positioned near Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Governorpet is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Governorpet?",
-        "answer": "Rental rates for office space for rent in Governorpet, Vijayawada average ₹40 to 65 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Governorpet, Vijayawada?",
+        "answer": "Commercial office space in Governorpet averages ₹40 to 65 per sq.ft per month depending on floor level, road frontage near Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Governorpet?",
-        "answer": "Standard commercial lease deeds in Governorpet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Governorpet?",
+        "answer": "Verified commercial buildings in Governorpet provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Governorpet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Governorpet within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Governorpet?",
+        "answer": "Corporate office leases in Governorpet typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       }
     ]
   },
@@ -697,26 +697,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹48 to 75 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Labbipet, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Labbipet, Vijayawada (Prime Urban Commercial) positioned near Modern Supermarket Lane, MG Road Link, All India Radio. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Labbipet is ideal for regional sales offices, healthcare administration, logistics desks, and service enterprises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "1,200 sq.ft to 8,000 sq.ft (Commercial Office Floors)",
+      "powerBackup": "100% DG Generator Backup & 3-Phase Commercial Load",
+      "parking": "Stilt & Main-Road Visitor Parking",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "24 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Labbipet?",
-        "answer": "Rental rates for office space for rent in Labbipet, Vijayawada average ₹48 to 75 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Labbipet, Vijayawada?",
+        "answer": "Commercial office space in Labbipet averages ₹48 to 75 per sq.ft per month depending on floor level, road frontage near Modern Supermarket Lane, MG Road Link, All India Radio, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Labbipet?",
-        "answer": "Standard commercial lease deeds in Labbipet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Labbipet?",
+        "answer": "Verified commercial buildings in Labbipet provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Labbipet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Labbipet within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Labbipet?",
+        "answer": "Corporate office leases in Labbipet typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Labbipet?",
@@ -734,26 +734,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹28 to 45 per sq.ft",
-    "description": "Grade-A corporate office space, executive cabins, and open workstations available in Gannavaram, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Grade-A corporate office space for rent and lease in Gannavaram, Vijayawada (Airport & IT Corridor) positioned near Vijayawada International Airport, Medha Tech Park, NH-16 Expressway. With approved municipal sanction plans, Fire NOC compliance, and reliable commercial power, this office format in Gannavaram is ideal for IT/ITES delivery centers, SaaS engineering teams, and Global Capability Centers (GCCs).",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "2,500 sq.ft to 25,000 sq.ft (Contiguous IT Floorplates)",
+      "powerBackup": "Dual-Source HT Power & 100% DG Redundancy",
+      "parking": "High-Density Basement & Surface IT Park Parking",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for office space for rent in Gannavaram?",
-        "answer": "Rental rates for office space for rent in Gannavaram, Vijayawada average ₹28 to 45 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the office rental rate per sq.ft in Gannavaram, Vijayawada?",
+        "answer": "Commercial office space in Gannavaram averages ₹28 to 45 per sq.ft per month depending on floor level, road frontage near Vijayawada International Airport, Medha Tech Park, NH-16 Expressway, and fit-out status."
       },
       {
-        "question": "What are the typical lease terms in Gannavaram?",
-        "answer": "Standard commercial lease deeds in Gannavaram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "How are DG backup and parking ratios structured for offices in Gannavaram?",
+        "answer": "Verified commercial buildings in Gannavaram provide 100% DG backup (or 3-phase power with DG provision) and allocate stilt/basement car and two-wheeler parking proportional to leased floor area."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gannavaram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gannavaram within 2 to 4 hours of your WhatsApp request."
+        "question": "What is the standard lease tenure and lock-in period in Gannavaram?",
+        "answer": "Corporate office leases in Gannavaram typically run 3 to 9 years under registered lease deeds with a 24 to 36-month lock-in and 5% annual or 15% triennial escalation."
       },
       {
         "question": "What is the difference between bare-shell and plug-and-play office space in Gannavaram?",
@@ -771,26 +771,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹80 to 120 per sq.ft",
-    "description": "Turnkey furnished plug-and-play office suites with pre-cabled workstations, private manager cabins, conference rooms, and day-1 move-in readiness in Dwarakanagar, Visakhapatnam. Ideal for 10 to 80-seat teams avoiding upfront interior fit-out capex.",
+    "description": "Turnkey furnished plug-and-play office suites in Dwarakanagar, Visakhapatnam (Central Business District) near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park. Pre-equipped with ergonomic workstations, private manager cabins, conference rooms, centralized AC, and high-speed fiber, this plug-and-play space in Dwarakanagar is ideal for IT teams, staffing partners, and regional branch offices seeking day-1 occupancy without fit-out capex.",
     "specs": {
-      "typicalSizes": "500 sq.ft to 6,000 sq.ft (10 to 80 Workstations)",
-      "powerBackup": "100% DG Backup & Dual-ISP Redundant Fiber",
-      "parking": "Dedicated Executive Car & Two-Wheeler Bays",
+      "typicalSizes": "500 sq.ft to 5,000 sq.ft (10 to 65 Workstations)",
+      "powerBackup": "100% DG Backup, UPS & Dual-ISP Fiber Connectivity",
+      "parking": "Allocated Basement Car Bays & Two-Wheeler Parking",
       "securityDeposit": "2 to 4 Months Rent",
       "lockInPeriod": "11-Month Leave & License or 24-Month Agreement"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for plug and play office for rent in Dwarakanagar?",
-        "answer": "Rental rates for plug and play office for rent in Dwarakanagar, Visakhapatnam average ₹80 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is included in plug-and-play office rent in Dwarakanagar?",
+        "answer": "Plug-and-play office suites in Dwarakanagar (₹80 to 120 per sq.ft) typically include modular workstations, cabins, conference rooms, centralized HVAC, power backup, and plug-in fiber infrastructure."
       },
       {
-        "question": "What are the typical lease terms in Dwarakanagar?",
-        "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What DG backup and parking ratio do furnished offices in Dwarakanagar provide?",
+        "answer": "Turnkey offices near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park in Dwarakanagar offer 100% DG backup for workstations and AC, paired with dedicated basement or stilt parking allocated by square footage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Dwarakanagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."
+        "question": "Can startups lease a plug-and-play office in Dwarakanagar for 11 months?",
+        "answer": "Yes. Teams of 10 to 65 seats in Dwarakanagar can execute an 11-month Leave & License agreement or a 24-month corporate agreement with 2 to 4 months refundable deposit."
       }
     ]
   },
@@ -804,26 +804,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Office",
     "rentalRate": "₹80 to 120 per sq.ft",
-    "description": "Turnkey furnished plug-and-play office suites with pre-cabled workstations, private manager cabins, conference rooms, and day-1 move-in readiness in Rushikonda, Visakhapatnam. Ideal for 10 to 80-seat teams avoiding upfront interior fit-out capex.",
+    "description": "Turnkey furnished plug-and-play office suites in Rushikonda, Visakhapatnam (Coastal Technology & IT Hill) near Hill No. 2, Rushikonda IT Park, Gitam University Artery, Beach Road. Pre-equipped with ergonomic workstations, private manager cabins, conference rooms, centralized AC, and high-speed fiber, this plug-and-play space in Rushikonda is ideal for IT teams, staffing partners, and regional branch offices seeking day-1 occupancy without fit-out capex.",
     "specs": {
-      "typicalSizes": "500 sq.ft to 6,000 sq.ft (10 to 80 Workstations)",
-      "powerBackup": "100% DG Backup & Dual-ISP Redundant Fiber",
-      "parking": "Dedicated Executive Car & Two-Wheeler Bays",
+      "typicalSizes": "800 sq.ft to 8,000 sq.ft (15 to 100 Workstations)",
+      "powerBackup": "100% DG Backup, UPS & Dual-ISP Fiber Connectivity",
+      "parking": "Dedicated Stilt & Surface Parking",
       "securityDeposit": "2 to 4 Months Rent",
       "lockInPeriod": "11-Month Leave & License or 24-Month Agreement"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for plug and play office for rent in Rushikonda?",
-        "answer": "Rental rates for plug and play office for rent in Rushikonda, Visakhapatnam average ₹80 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is included in plug-and-play office rent in Rushikonda?",
+        "answer": "Plug-and-play office suites in Rushikonda (₹80 to 120 per sq.ft) typically include modular workstations, cabins, conference rooms, centralized HVAC, power backup, and plug-in fiber infrastructure."
       },
       {
-        "question": "What are the typical lease terms in Rushikonda?",
-        "answer": "Standard commercial lease deeds in Rushikonda are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What DG backup and parking ratio do furnished offices in Rushikonda provide?",
+        "answer": "Turnkey offices near Hill No. 2, Rushikonda IT Park, Gitam University Artery, Beach Road in Rushikonda offer 100% DG backup for workstations and AC, paired with dedicated basement or stilt parking allocated by square footage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Rushikonda?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Rushikonda within 2 to 4 hours of your WhatsApp request."
+        "question": "Can startups lease a plug-and-play office in Rushikonda for 11 months?",
+        "answer": "Yes. Teams of 10 to 65 seats in Rushikonda can execute an 11-month Leave & License agreement or a 24-month corporate agreement with 2 to 4 months refundable deposit."
       }
     ]
   },
@@ -837,26 +837,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹55 to 85 per sq.ft",
-    "description": "Turnkey furnished plug-and-play office suites with pre-cabled workstations, private manager cabins, conference rooms, and day-1 move-in readiness in Benz Circle, Vijayawada. Ideal for 10 to 80-seat teams avoiding upfront interior fit-out capex.",
+    "description": "Turnkey furnished plug-and-play office suites in Benz Circle, Vijayawada (Financial & Commercial Heart) near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall. Pre-equipped with ergonomic workstations, private manager cabins, conference rooms, centralized AC, and high-speed fiber, this plug-and-play space in Benz Circle is ideal for IT teams, staffing partners, and regional branch offices seeking day-1 occupancy without fit-out capex.",
     "specs": {
-      "typicalSizes": "500 sq.ft to 6,000 sq.ft (10 to 80 Workstations)",
-      "powerBackup": "100% DG Backup & Dual-ISP Redundant Fiber",
-      "parking": "Dedicated Executive Car & Two-Wheeler Bays",
+      "typicalSizes": "500 sq.ft to 5,000 sq.ft (10 to 65 Workstations)",
+      "powerBackup": "100% DG Backup, UPS & Dual-ISP Fiber Connectivity",
+      "parking": "Allocated Basement Car Bays & Two-Wheeler Parking",
       "securityDeposit": "2 to 4 Months Rent",
       "lockInPeriod": "11-Month Leave & License or 24-Month Agreement"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for plug and play office for rent in Benz Circle?",
-        "answer": "Rental rates for plug and play office for rent in Benz Circle, Vijayawada average ₹55 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is included in plug-and-play office rent in Benz Circle?",
+        "answer": "Plug-and-play office suites in Benz Circle (₹55 to 85 per sq.ft) typically include modular workstations, cabins, conference rooms, centralized HVAC, power backup, and plug-in fiber infrastructure."
       },
       {
-        "question": "What are the typical lease terms in Benz Circle?",
-        "answer": "Standard commercial lease deeds in Benz Circle are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What DG backup and parking ratio do furnished offices in Benz Circle provide?",
+        "answer": "Turnkey offices near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall in Benz Circle offer 100% DG backup for workstations and AC, paired with dedicated basement or stilt parking allocated by square footage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Benz Circle?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Benz Circle within 2 to 4 hours of your WhatsApp request."
+        "question": "Can startups lease a plug-and-play office in Benz Circle for 11 months?",
+        "answer": "Yes. Teams of 10 to 65 seats in Benz Circle can execute an 11-month Leave & License agreement or a 24-month corporate agreement with 2 to 4 months refundable deposit."
       }
     ]
   },
@@ -870,26 +870,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Office",
     "rentalRate": "₹50 to 80 per sq.ft",
-    "description": "Turnkey furnished plug-and-play office suites with pre-cabled workstations, private manager cabins, conference rooms, and day-1 move-in readiness in MG Road, Vijayawada. Ideal for 10 to 80-seat teams avoiding upfront interior fit-out capex.",
+    "description": "Turnkey furnished plug-and-play office suites in MG Road, Vijayawada (High-Street Retail Boulevard) near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park. Pre-equipped with ergonomic workstations, private manager cabins, conference rooms, centralized AC, and high-speed fiber, this plug-and-play space in MG Road is ideal for IT teams, staffing partners, and regional branch offices seeking day-1 occupancy without fit-out capex.",
     "specs": {
-      "typicalSizes": "500 sq.ft to 6,000 sq.ft (10 to 80 Workstations)",
-      "powerBackup": "100% DG Backup & Dual-ISP Redundant Fiber",
-      "parking": "Dedicated Executive Car & Two-Wheeler Bays",
+      "typicalSizes": "500 sq.ft to 5,000 sq.ft (10 to 65 Workstations)",
+      "powerBackup": "100% DG Backup, UPS & Dual-ISP Fiber Connectivity",
+      "parking": "Allocated Basement Car Bays & Two-Wheeler Parking",
       "securityDeposit": "2 to 4 Months Rent",
       "lockInPeriod": "11-Month Leave & License or 24-Month Agreement"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for plug and play office for rent in MG Road?",
-        "answer": "Rental rates for plug and play office for rent in MG Road, Vijayawada average ₹50 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is included in plug-and-play office rent in MG Road?",
+        "answer": "Plug-and-play office suites in MG Road (₹50 to 80 per sq.ft) typically include modular workstations, cabins, conference rooms, centralized HVAC, power backup, and plug-in fiber infrastructure."
       },
       {
-        "question": "What are the typical lease terms in MG Road?",
-        "answer": "Standard commercial lease deeds in MG Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What DG backup and parking ratio do furnished offices in MG Road provide?",
+        "answer": "Turnkey offices near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park in MG Road offer 100% DG backup for workstations and AC, paired with dedicated basement or stilt parking allocated by square footage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MG Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MG Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Can startups lease a plug-and-play office in MG Road for 11 months?",
+        "answer": "Yes. Teams of 10 to 65 seats in MG Road can execute an 11-month Leave & License agreement or a 24-month corporate agreement with 2 to 4 months refundable deposit."
       }
     ]
   },
@@ -903,26 +903,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹150 to 200 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in VIP Road, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in VIP Road, Visakhapatnam (Luxury Retail Artery) along Pantaloons Junction, Tanishq Building, CBM Compound Link, Tycoon Hotel. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in VIP Road is ideal for luxury apparel flagships, jewelry brands, electronics experience centers, and fine-dining/cafe chains.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "1,000 sq.ft to 6,500 sq.ft (High-Street Glass Frontage)",
+      "powerBackup": "Dedicated HT/3-Phase Load & 100% DG Backup",
+      "parking": "Dedicated Customer Forecourt & Main Boulevard Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in VIP Road?",
-        "answer": "Rental rates for retail showroom for rent in VIP Road, Visakhapatnam average ₹150 to 200 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in VIP Road, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Pantaloons Junction, Tanishq Building, CBM Compound Link, Tycoon Hotel in VIP Road lease at ₹150 to 200 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in VIP Road?",
-        "answer": "Standard commercial lease deeds in VIP Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in VIP Road?",
+        "answer": "Positioned in VIP Road (Luxury Retail Artery), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in VIP Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in VIP Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in VIP Road compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -936,26 +936,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹150 to 200 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Siripuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Siripuram, Visakhapatnam (Uptown Commercial District) along Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Siripuram is ideal for luxury apparel flagships, jewelry brands, electronics experience centers, and fine-dining/cafe chains.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "1,000 sq.ft to 6,500 sq.ft (High-Street Glass Frontage)",
+      "powerBackup": "Dedicated HT/3-Phase Load & 100% DG Backup",
+      "parking": "Dedicated Customer Forecourt & Main Boulevard Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Siripuram?",
-        "answer": "Rental rates for retail showroom for rent in Siripuram, Visakhapatnam average ₹150 to 200 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Siripuram, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex in Siripuram lease at ₹150 to 200 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Siripuram?",
-        "answer": "Standard commercial lease deeds in Siripuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Siripuram?",
+        "answer": "Positioned in Siripuram (Uptown Commercial District), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Siripuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Siripuram within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Siripuram compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -969,26 +969,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹100 to 150 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Dwarakanagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Dwarakanagar, Visakhapatnam (Central Business District) along Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Dwarakanagar is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Dwarakanagar?",
-        "answer": "Rental rates for retail showroom for rent in Dwarakanagar, Visakhapatnam average ₹100 to 150 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Dwarakanagar, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park in Dwarakanagar lease at ₹100 to 150 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Dwarakanagar?",
-        "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Dwarakanagar?",
+        "answer": "Positioned in Dwarakanagar (Central Business District), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Dwarakanagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Dwarakanagar compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1002,26 +1002,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹80 to 100 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Jagadamba Junction, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Jagadamba Junction, Visakhapatnam (Electronics & High-Footfall Retail) along Jagadamba Theatre, South India Shopping Mall, Chitralaya Road, Suryabagh. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Jagadamba Junction is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Jagadamba Junction?",
-        "answer": "Rental rates for retail showroom for rent in Jagadamba Junction, Visakhapatnam average ₹80 to 100 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Jagadamba Junction, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Jagadamba Theatre, South India Shopping Mall, Chitralaya Road, Suryabagh in Jagadamba Junction lease at ₹80 to 100 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Jagadamba Junction?",
-        "answer": "Standard commercial lease deeds in Jagadamba Junction are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Jagadamba Junction?",
+        "answer": "Positioned in Jagadamba Junction (Electronics & High-Footfall Retail), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Jagadamba Junction?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Jagadamba Junction within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Jagadamba Junction compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1035,26 +1035,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹100 to 150 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in MVP Colony, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in MVP Colony, Visakhapatnam (Dense Neighborhood Retail) along AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in MVP Colony is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in MVP Colony?",
-        "answer": "Rental rates for retail showroom for rent in MVP Colony, Visakhapatnam average ₹100 to 150 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in MVP Colony, Visakhapatnam?",
+        "answer": "High-street retail showrooms near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road in MVP Colony lease at ₹100 to 150 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in MVP Colony?",
-        "answer": "Standard commercial lease deeds in MVP Colony are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in MVP Colony?",
+        "answer": "Positioned in MVP Colony (Dense Neighborhood Retail), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MVP Colony?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MVP Colony within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in MVP Colony compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1068,26 +1068,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹80 to 120 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Gajuwaka, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) along High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Gajuwaka is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Gajuwaka?",
-        "answer": "Rental rates for retail showroom for rent in Gajuwaka, Visakhapatnam average ₹80 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Gajuwaka, Visakhapatnam?",
+        "answer": "High-street retail showrooms near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road in Gajuwaka lease at ₹80 to 120 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Gajuwaka?",
+        "answer": "Positioned in Gajuwaka (Industrial Core & Retail Hub), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Gajuwaka compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1101,26 +1101,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹100 to 200 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Asilmetta, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Asilmetta, Visakhapatnam (Central Transit & Coaching Hub) along Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Asilmetta is ideal for luxury apparel flagships, jewelry brands, electronics experience centers, and fine-dining/cafe chains.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "1,000 sq.ft to 6,500 sq.ft (High-Street Glass Frontage)",
+      "powerBackup": "Dedicated HT/3-Phase Load & 100% DG Backup",
+      "parking": "Dedicated Customer Forecourt & Main Boulevard Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Asilmetta?",
-        "answer": "Rental rates for retail showroom for rent in Asilmetta, Visakhapatnam average ₹100 to 200 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Asilmetta, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road in Asilmetta lease at ₹100 to 200 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Asilmetta?",
-        "answer": "Standard commercial lease deeds in Asilmetta are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Asilmetta?",
+        "answer": "Positioned in Asilmetta (Central Transit & Coaching Hub), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Asilmetta?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Asilmetta within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Asilmetta compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1134,26 +1134,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹80 to 120 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Akkayyapalem, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Akkayyapalem, Visakhapatnam (Mid-Town Commercial Strip) along Highway 16 Entry, Santhipuram Junction, Port Hospital Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Akkayyapalem is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Akkayyapalem?",
-        "answer": "Rental rates for retail showroom for rent in Akkayyapalem, Visakhapatnam average ₹80 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Akkayyapalem, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Highway 16 Entry, Santhipuram Junction, Port Hospital Road in Akkayyapalem lease at ₹80 to 120 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Akkayyapalem?",
-        "answer": "Standard commercial lease deeds in Akkayyapalem are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Akkayyapalem?",
+        "answer": "Positioned in Akkayyapalem (Mid-Town Commercial Strip), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Akkayyapalem?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Akkayyapalem within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Akkayyapalem compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1167,26 +1167,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹70 to 100 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in NAD Junction, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in NAD Junction, Visakhapatnam (Western Commercial Gateway) along NAD Flyover, Airport Road, Gopalapatnam Road, Butchirajupalem. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in NAD Junction is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in NAD Junction?",
-        "answer": "Rental rates for retail showroom for rent in NAD Junction, Visakhapatnam average ₹70 to 100 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in NAD Junction, Visakhapatnam?",
+        "answer": "High-street retail showrooms near NAD Flyover, Airport Road, Gopalapatnam Road, Butchirajupalem in NAD Junction lease at ₹70 to 100 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in NAD Junction?",
-        "answer": "Standard commercial lease deeds in NAD Junction are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in NAD Junction?",
+        "answer": "Positioned in NAD Junction (Western Commercial Gateway), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in NAD Junction?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in NAD Junction within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in NAD Junction compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1200,26 +1200,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹100 to 120 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Seethammadhara, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Seethammadhara, Visakhapatnam (Corporate Suites & Clinics) along HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Seethammadhara is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Seethammadhara?",
-        "answer": "Rental rates for retail showroom for rent in Seethammadhara, Visakhapatnam average ₹100 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Seethammadhara, Visakhapatnam?",
+        "answer": "High-street retail showrooms near HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road in Seethammadhara lease at ₹100 to 120 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Seethammadhara?",
-        "answer": "Standard commercial lease deeds in Seethammadhara are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Seethammadhara?",
+        "answer": "Positioned in Seethammadhara (Corporate Suites & Clinics), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Seethammadhara?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Seethammadhara within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Seethammadhara compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1233,26 +1233,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹85 to 150 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Benz Circle, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Benz Circle, Vijayawada (Financial & Commercial Heart) along MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Benz Circle is ideal for luxury apparel flagships, jewelry brands, electronics experience centers, and fine-dining/cafe chains.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "1,000 sq.ft to 6,500 sq.ft (High-Street Glass Frontage)",
+      "powerBackup": "Dedicated HT/3-Phase Load & 100% DG Backup",
+      "parking": "Dedicated Customer Forecourt & Main Boulevard Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Benz Circle?",
-        "answer": "Rental rates for retail showroom for rent in Benz Circle, Vijayawada average ₹85 to 150 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Benz Circle, Vijayawada?",
+        "answer": "High-street retail showrooms near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall in Benz Circle lease at ₹85 to 150 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Benz Circle?",
-        "answer": "Standard commercial lease deeds in Benz Circle are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Benz Circle?",
+        "answer": "Positioned in Benz Circle (Financial & Commercial Heart), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Benz Circle?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Benz Circle within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Benz Circle compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1266,26 +1266,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹80 to 140 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in MG Road, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in MG Road, Vijayawada (High-Street Retail Boulevard) along PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in MG Road is ideal for luxury apparel flagships, jewelry brands, electronics experience centers, and fine-dining/cafe chains.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "1,000 sq.ft to 6,500 sq.ft (High-Street Glass Frontage)",
+      "powerBackup": "Dedicated HT/3-Phase Load & 100% DG Backup",
+      "parking": "Dedicated Customer Forecourt & Main Boulevard Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in MG Road?",
-        "answer": "Rental rates for retail showroom for rent in MG Road, Vijayawada average ₹80 to 140 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in MG Road, Vijayawada?",
+        "answer": "High-street retail showrooms near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park in MG Road lease at ₹80 to 140 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in MG Road?",
-        "answer": "Standard commercial lease deeds in MG Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in MG Road?",
+        "answer": "Positioned in MG Road (High-Street Retail Boulevard), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MG Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MG Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in MG Road compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1299,26 +1299,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹65 to 110 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Governorpet, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Governorpet, Vijayawada (Wholesale & Electronics Hub) along Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Governorpet is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Governorpet?",
-        "answer": "Rental rates for retail showroom for rent in Governorpet, Vijayawada average ₹65 to 110 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Governorpet, Vijayawada?",
+        "answer": "High-street retail showrooms near Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road in Governorpet lease at ₹65 to 110 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Governorpet?",
-        "answer": "Standard commercial lease deeds in Governorpet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Governorpet?",
+        "answer": "Positioned in Governorpet (Wholesale & Electronics Hub), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Governorpet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Governorpet within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Governorpet compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1332,26 +1332,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹52 to 85 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Patamata, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Patamata, Vijayawada (High-Density Residential-Commercial) along Pantakaluva Road, High School Road, Benz Circle Link. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Patamata is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Patamata?",
-        "answer": "Rental rates for retail showroom for rent in Patamata, Vijayawada average ₹52 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Patamata, Vijayawada?",
+        "answer": "High-street retail showrooms near Pantakaluva Road, High School Road, Benz Circle Link in Patamata lease at ₹52 to 85 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Patamata?",
-        "answer": "Standard commercial lease deeds in Patamata are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Patamata?",
+        "answer": "Positioned in Patamata (High-Density Residential-Commercial), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Patamata?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Patamata within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Patamata compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1365,26 +1365,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Kakinada",
     "assetType": "Retail",
     "rentalRate": "₹65 to 110 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Kakinada Main Road, Kakinada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Kakinada Main Road, Kakinada (High-Street Retail District) along Surya Rao Peta, Cinema Road Junction, Jagannaickpur Bridge. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Kakinada Main Road is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Kakinada Main Road?",
-        "answer": "Rental rates for retail showroom for rent in Kakinada Main Road, Kakinada average ₹65 to 110 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Kakinada Main Road, Kakinada?",
+        "answer": "High-street retail showrooms near Surya Rao Peta, Cinema Road Junction, Jagannaickpur Bridge in Kakinada Main Road lease at ₹65 to 110 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Kakinada Main Road?",
-        "answer": "Standard commercial lease deeds in Kakinada Main Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Kakinada Main Road?",
+        "answer": "Positioned in Kakinada Main Road (High-Street Retail District), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kakinada Main Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kakinada Main Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Kakinada Main Road compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1398,26 +1398,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Rajahmundry",
     "assetType": "Retail",
     "rentalRate": "₹70 to 125 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Rajahmundry Main Road, Rajahmundry. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Rajahmundry Main Road, Rajahmundry (Textile & Gold Market) along Syama Mini Market, Godavari Bund Road, Fort Gate. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Rajahmundry Main Road is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Rajahmundry Main Road?",
-        "answer": "Rental rates for retail showroom for rent in Rajahmundry Main Road, Rajahmundry average ₹70 to 125 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Rajahmundry Main Road, Rajahmundry?",
+        "answer": "High-street retail showrooms near Syama Mini Market, Godavari Bund Road, Fort Gate in Rajahmundry Main Road lease at ₹70 to 125 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Rajahmundry Main Road?",
-        "answer": "Standard commercial lease deeds in Rajahmundry Main Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Rajahmundry Main Road?",
+        "answer": "Positioned in Rajahmundry Main Road (Textile & Gold Market), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Rajahmundry Main Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Rajahmundry Main Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Rajahmundry Main Road compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1431,26 +1431,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Guntur",
     "assetType": "Retail",
     "rentalRate": "₹60 to 100 per sq.ft",
-    "description": "Prime ground-floor high-street retail showroom with wide glass frontage and heavy consumer footfall available in Guntur Brodipet, Guntur. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "High-visibility ground-floor retail showroom for rent in Guntur Brodipet, Guntur (Commercial & Educational Hub) along Arundelpet Link, Railway Station Road, Main Commercial Street. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Guntur Brodipet is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for retail showroom for rent in Guntur Brodipet?",
-        "answer": "Rental rates for retail showroom for rent in Guntur Brodipet, Guntur average ₹60 to 100 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are retail showroom rental rates in Guntur Brodipet, Guntur?",
+        "answer": "High-street retail showrooms near Arundelpet Link, Railway Station Road, Main Commercial Street in Guntur Brodipet lease at ₹60 to 100 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are the typical lease terms in Guntur Brodipet?",
-        "answer": "Standard commercial lease deeds in Guntur Brodipet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What footfall and signage rights come with showrooms in Guntur Brodipet?",
+        "answer": "Positioned in Guntur Brodipet (Commercial & Educational Hub), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Guntur Brodipet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Guntur Brodipet within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Guntur Brodipet compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -1464,26 +1464,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹60 to 95 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in MVP Colony, Visakhapatnam. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in MVP Colony, Visakhapatnam (Dense Neighborhood Retail) near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in MVP Colony is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in MVP Colony?",
-        "answer": "Rental rates for commercial shop for rent in MVP Colony, Visakhapatnam average ₹60 to 95 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in MVP Colony?",
+        "answer": "Neighborhood commercial shops near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road in MVP Colony range from ₹60 to 95 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in MVP Colony?",
-        "answer": "Standard commercial lease deeds in MVP Colony are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does MVP Colony offer?",
+        "answer": "As part of MVP Colony (Dense Neighborhood Retail), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MVP Colony?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MVP Colony within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in MVP Colony on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in MVP Colony can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1497,26 +1497,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹70 to 125 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Jagadamba Junction, Visakhapatnam. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Jagadamba Junction, Visakhapatnam (Electronics & High-Footfall Retail) near Jagadamba Theatre, South India Shopping Mall, Chitralaya Road, Suryabagh. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Jagadamba Junction is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Jagadamba Junction?",
-        "answer": "Rental rates for commercial shop for rent in Jagadamba Junction, Visakhapatnam average ₹70 to 125 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Jagadamba Junction?",
+        "answer": "Neighborhood commercial shops near Jagadamba Theatre, South India Shopping Mall, Chitralaya Road, Suryabagh in Jagadamba Junction range from ₹70 to 125 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Jagadamba Junction?",
-        "answer": "Standard commercial lease deeds in Jagadamba Junction are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Jagadamba Junction offer?",
+        "answer": "As part of Jagadamba Junction (Electronics & High-Footfall Retail), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Jagadamba Junction?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Jagadamba Junction within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Jagadamba Junction on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Jagadamba Junction can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1530,26 +1530,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹55 to 88 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Daba Gardens, Visakhapatnam. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Daba Gardens, Visakhapatnam (Hardware & IT Peripherals) near All India Radio Station, Saraswati Park, Central Telegraph Office, Prakashraopeta. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Daba Gardens is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Daba Gardens?",
-        "answer": "Rental rates for commercial shop for rent in Daba Gardens, Visakhapatnam average ₹55 to 88 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Daba Gardens?",
+        "answer": "Neighborhood commercial shops near All India Radio Station, Saraswati Park, Central Telegraph Office, Prakashraopeta in Daba Gardens range from ₹55 to 88 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Daba Gardens?",
-        "answer": "Standard commercial lease deeds in Daba Gardens are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Daba Gardens offer?",
+        "answer": "As part of Daba Gardens (Hardware & IT Peripherals), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Daba Gardens?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Daba Gardens within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Daba Gardens on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Daba Gardens can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1563,26 +1563,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹50 to 85 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Gajuwaka, Visakhapatnam. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Gajuwaka is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Gajuwaka?",
-        "answer": "Rental rates for commercial shop for rent in Gajuwaka, Visakhapatnam average ₹50 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Gajuwaka?",
+        "answer": "Neighborhood commercial shops near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road in Gajuwaka range from ₹50 to 85 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Gajuwaka offer?",
+        "answer": "As part of Gajuwaka (Industrial Core & Retail Hub), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Gajuwaka on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Gajuwaka can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1596,26 +1596,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹40 to 65 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Kurmannapalem, Visakhapatnam. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Kurmannapalem, Visakhapatnam (Steel Plant Commercial Gateway) near Steel Plant Main Gate, Duvvada Railway Station Road, Vadlapudi Junction. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Kurmannapalem is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Kurmannapalem?",
-        "answer": "Rental rates for commercial shop for rent in Kurmannapalem, Visakhapatnam average ₹40 to 65 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Kurmannapalem?",
+        "answer": "Neighborhood commercial shops near Steel Plant Main Gate, Duvvada Railway Station Road, Vadlapudi Junction in Kurmannapalem range from ₹40 to 65 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Kurmannapalem?",
-        "answer": "Standard commercial lease deeds in Kurmannapalem are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Kurmannapalem offer?",
+        "answer": "As part of Kurmannapalem (Steel Plant Commercial Gateway), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kurmannapalem?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kurmannapalem within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Kurmannapalem on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Kurmannapalem can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1629,26 +1629,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹65 to 110 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Governorpet, Vijayawada. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Governorpet, Vijayawada (Wholesale & Electronics Hub) near Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Governorpet is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Governorpet?",
-        "answer": "Rental rates for commercial shop for rent in Governorpet, Vijayawada average ₹65 to 110 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Governorpet?",
+        "answer": "Neighborhood commercial shops near Museum Road, Prakasam Road, Gandhi Nagar Link, Eluru Road in Governorpet range from ₹65 to 110 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Governorpet?",
-        "answer": "Standard commercial lease deeds in Governorpet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Governorpet offer?",
+        "answer": "As part of Governorpet (Wholesale & Electronics Hub), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Governorpet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Governorpet within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Governorpet on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Governorpet can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1662,26 +1662,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹52 to 85 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Patamata, Vijayawada. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Patamata, Vijayawada (High-Density Residential-Commercial) near Pantakaluva Road, High School Road, Benz Circle Link. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Patamata is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Patamata?",
-        "answer": "Rental rates for commercial shop for rent in Patamata, Vijayawada average ₹52 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Patamata?",
+        "answer": "Neighborhood commercial shops near Pantakaluva Road, High School Road, Benz Circle Link in Patamata range from ₹52 to 85 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Patamata?",
-        "answer": "Standard commercial lease deeds in Patamata are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Patamata offer?",
+        "answer": "As part of Patamata (High-Density Residential-Commercial), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Patamata?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Patamata within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Patamata on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Patamata can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1695,26 +1695,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Rajahmundry",
     "assetType": "Retail",
     "rentalRate": "₹70 to 125 per sq.ft",
-    "description": "Compact ground-floor and mezzanine neighborhood commercial shop with direct street frontage and daily pedestrian footfall in Rajahmundry Main Road, Rajahmundry. Suited for pharmacies, clinics, QSR outlets, electronics, and service retail with municipal trade license readiness.",
+    "description": "Compact ground-floor commercial shop for rent in Rajahmundry Main Road, Rajahmundry (Textile & Gold Market) near Syama Mini Market, Godavari Bund Road, Fort Gate. With direct street-level access and steady daily pedestrian and two-wheeler traffic, this commercial shop in Rajahmundry Main Road is ideal for local retail brands, pharmacies, clinics, QSR counters, and service outlets.",
     "specs": {
       "typicalSizes": "250 sq.ft to 1,800 sq.ft (Ground / Mezzanine Retail Unit)",
-      "powerBackup": "Commercial 3-Phase Meter & Inverter/DG Provision",
+      "powerBackup": "3-Phase Commercial Meter & Inverter/DG Provision",
       "parking": "Street-Front Customer Two-Wheeler & Car Bay Access",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "11 to 36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial shop for rent in Rajahmundry Main Road?",
-        "answer": "Rental rates for commercial shop for rent in Rajahmundry Main Road, Rajahmundry average ₹70 to 125 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the monthly rent for a commercial shop in Rajahmundry Main Road?",
+        "answer": "Neighborhood commercial shops near Syama Mini Market, Godavari Bund Road, Fort Gate in Rajahmundry Main Road range from ₹70 to 125 per sq.ft per month based on frontage width and ground-floor access."
       },
       {
-        "question": "What are the typical lease terms in Rajahmundry Main Road?",
-        "answer": "Standard commercial lease deeds in Rajahmundry Main Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What kind of footfall and signage visibility does Rajahmundry Main Road offer?",
+        "answer": "As part of Rajahmundry Main Road (Textile & Gold Market), street-facing units capture consistent neighborhood footfall and permit storefront fascia signage."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Rajahmundry Main Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Rajahmundry Main Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Can I lease a commercial shop in Rajahmundry Main Road on an 11-month agreement?",
+        "answer": "Yes. Smaller commercial shops in Rajahmundry Main Road can be leased under 11-month Leave & License agreements or 24 to 36-month registered leases with GVMC trade license readiness."
       }
     ]
   },
@@ -1728,26 +1728,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Autonagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Autonagar, Visakhapatnam (Heavy Logistics & PEB Hub) with connectivity to Phase 1 to Phase 6 Belts, 100ft Road, Port Connectivity Road, APIIC Zone. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Autonagar is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Autonagar?",
-        "answer": "Rental rates for warehouse for lease in Autonagar, Visakhapatnam average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Autonagar?",
+        "answer": "Logistics warehouses and PEB godowns in Autonagar lease at ₹16 to 26 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Phase 1 to Phase 6 Belts, 100ft Road, Port Connectivity Road, APIIC Zone."
       },
       {
-        "question": "What are the typical lease terms in Autonagar?",
-        "answer": "Standard commercial lease deeds in Autonagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Autonagar support?",
+        "answer": "Warehouses in Autonagar provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Autonagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Autonagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Autonagar?",
+        "answer": "Industrial and 3PL warehouse leases in Autonagar typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1761,26 +1761,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹50 to 85 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Gajuwaka, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) with connectivity to High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Gajuwaka is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Gajuwaka?",
-        "answer": "Rental rates for warehouse for lease in Gajuwaka, Visakhapatnam average ₹50 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Gajuwaka?",
+        "answer": "Logistics warehouses and PEB godowns in Gajuwaka lease at ₹50 to 85 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Gajuwaka support?",
+        "answer": "Warehouses in Gajuwaka provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Gajuwaka?",
+        "answer": "Industrial and 3PL warehouse leases in Gajuwaka typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1794,26 +1794,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 24 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Sheela Nagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Sheela Nagar, Visakhapatnam (Airport Highway Commercial) with connectivity to Port Connectivity Flyover, NH-16 Strip, BHPV Crossroad. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Sheela Nagar is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Sheela Nagar?",
-        "answer": "Rental rates for warehouse for lease in Sheela Nagar, Visakhapatnam average ₹16 to 24 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Sheela Nagar?",
+        "answer": "Logistics warehouses and PEB godowns in Sheela Nagar lease at ₹16 to 24 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Port Connectivity Flyover, NH-16 Strip, BHPV Crossroad."
       },
       {
-        "question": "What are the typical lease terms in Sheela Nagar?",
-        "answer": "Standard commercial lease deeds in Sheela Nagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Sheela Nagar support?",
+        "answer": "Warehouses in Sheela Nagar provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Sheela Nagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Sheela Nagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Sheela Nagar?",
+        "answer": "Industrial and 3PL warehouse leases in Sheela Nagar typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1827,26 +1827,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Pendurthi, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Pendurthi, Visakhapatnam (Outer Ring Road Logistics Node) with connectivity to Pendurthi Railway Station, BRTS Corridor, Chodavaram Road, Sontyam Junction. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Pendurthi is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Pendurthi?",
-        "answer": "Rental rates for warehouse for lease in Pendurthi, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Pendurthi?",
+        "answer": "Logistics warehouses and PEB godowns in Pendurthi lease at ₹14 to 22 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Pendurthi Railway Station, BRTS Corridor, Chodavaram Road, Sontyam Junction."
       },
       {
-        "question": "What are the typical lease terms in Pendurthi?",
-        "answer": "Standard commercial lease deeds in Pendurthi are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Pendurthi support?",
+        "answer": "Warehouses in Pendurthi provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Pendurthi?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Pendurthi within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Pendurthi?",
+        "answer": "Industrial and 3PL warehouse leases in Pendurthi typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1860,26 +1860,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Anandapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Anandapuram, Visakhapatnam (Northern Highway Logistics Node) with connectivity to NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Anandapuram is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Anandapuram?",
-        "answer": "Rental rates for warehouse for lease in Anandapuram, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Anandapuram?",
+        "answer": "Logistics warehouses and PEB godowns in Anandapuram lease at ₹14 to 22 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road."
       },
       {
-        "question": "What are the typical lease terms in Anandapuram?",
-        "answer": "Standard commercial lease deeds in Anandapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Anandapuram support?",
+        "answer": "Warehouses in Anandapuram provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Anandapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Anandapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Anandapuram?",
+        "answer": "Industrial and 3PL warehouse leases in Anandapuram typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1893,26 +1893,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹12 to 20 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Tagarapuvalasa, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Tagarapuvalasa, Visakhapatnam (Bhogapuram Airport Gateway) with connectivity to Gosthani River Bridge, Chittivalasa Mill Belt, NH-16 Commercial Stretch. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Tagarapuvalasa is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Tagarapuvalasa?",
-        "answer": "Rental rates for warehouse for lease in Tagarapuvalasa, Visakhapatnam average ₹12 to 20 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Tagarapuvalasa?",
+        "answer": "Logistics warehouses and PEB godowns in Tagarapuvalasa lease at ₹12 to 20 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Gosthani River Bridge, Chittivalasa Mill Belt, NH-16 Commercial Stretch."
       },
       {
-        "question": "What are the typical lease terms in Tagarapuvalasa?",
-        "answer": "Standard commercial lease deeds in Tagarapuvalasa are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Tagarapuvalasa support?",
+        "answer": "Warehouses in Tagarapuvalasa provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Tagarapuvalasa?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Tagarapuvalasa within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Tagarapuvalasa?",
+        "answer": "Industrial and 3PL warehouse leases in Tagarapuvalasa typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1926,26 +1926,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 28 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Bhogapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Bhogapuram, Visakhapatnam (Aerotropolis Commercial District) with connectivity to Airport Terminal Gate, GMR Aerocity Zone, NH-16 Aerotropolis Expressway. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Bhogapuram is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Bhogapuram?",
-        "answer": "Rental rates for warehouse for lease in Bhogapuram, Visakhapatnam average ₹16 to 28 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Bhogapuram?",
+        "answer": "Logistics warehouses and PEB godowns in Bhogapuram lease at ₹16 to 28 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Airport Terminal Gate, GMR Aerocity Zone, NH-16 Aerotropolis Expressway."
       },
       {
-        "question": "What are the typical lease terms in Bhogapuram?",
-        "answer": "Standard commercial lease deeds in Bhogapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Bhogapuram support?",
+        "answer": "Warehouses in Bhogapuram provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Bhogapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Bhogapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Bhogapuram?",
+        "answer": "Industrial and 3PL warehouse leases in Bhogapuram typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1959,26 +1959,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Atchutapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Atchutapuram, Visakhapatnam (PCPIR & Multi-Product SEZ) with connectivity to APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Atchutapuram is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Atchutapuram?",
-        "answer": "Rental rates for warehouse for lease in Atchutapuram, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Atchutapuram?",
+        "answer": "Logistics warehouses and PEB godowns in Atchutapuram lease at ₹14 to 22 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road."
       },
       {
-        "question": "What are the typical lease terms in Atchutapuram?",
-        "answer": "Standard commercial lease deeds in Atchutapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Atchutapuram support?",
+        "answer": "Warehouses in Atchutapuram provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Atchutapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Atchutapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Atchutapuram?",
+        "answer": "Industrial and 3PL warehouse leases in Atchutapuram typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -1992,26 +1992,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Parawada, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Parawada, Visakhapatnam (Pharma City & Cold Storage) with connectivity to JN Pharma City, NTPC Simhadri Belt, Vennelapalem Junction. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Parawada is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Parawada?",
-        "answer": "Rental rates for warehouse for lease in Parawada, Visakhapatnam average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Parawada?",
+        "answer": "Logistics warehouses and PEB godowns in Parawada lease at ₹16 to 25 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to JN Pharma City, NTPC Simhadri Belt, Vennelapalem Junction."
       },
       {
-        "question": "What are the typical lease terms in Parawada?",
-        "answer": "Standard commercial lease deeds in Parawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Parawada support?",
+        "answer": "Warehouses in Parawada provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Parawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Parawada within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Parawada?",
+        "answer": "Industrial and 3PL warehouse leases in Parawada typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2025,26 +2025,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Warehouse",
     "rentalRate": "₹40 to 65 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Kurmannapalem, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Kurmannapalem, Visakhapatnam (Steel Plant Commercial Gateway) with connectivity to Steel Plant Main Gate, Duvvada Railway Station Road, Vadlapudi Junction. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Kurmannapalem is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Kurmannapalem?",
-        "answer": "Rental rates for warehouse for lease in Kurmannapalem, Visakhapatnam average ₹40 to 65 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Kurmannapalem?",
+        "answer": "Logistics warehouses and PEB godowns in Kurmannapalem lease at ₹40 to 65 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Steel Plant Main Gate, Duvvada Railway Station Road, Vadlapudi Junction."
       },
       {
-        "question": "What are the typical lease terms in Kurmannapalem?",
-        "answer": "Standard commercial lease deeds in Kurmannapalem are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Kurmannapalem support?",
+        "answer": "Warehouses in Kurmannapalem provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kurmannapalem?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kurmannapalem within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Kurmannapalem?",
+        "answer": "Industrial and 3PL warehouse leases in Kurmannapalem typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2058,26 +2058,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Auto Nagar Vijayawada, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Auto Nagar Vijayawada, Vijayawada (Industrial & Automobile Hub) with connectivity to 100ft Road, Kanuru Road Junction, Industrial Estate Gate. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Auto Nagar Vijayawada is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Auto Nagar Vijayawada?",
-        "answer": "Rental rates for warehouse for lease in Auto Nagar Vijayawada, Vijayawada average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Auto Nagar Vijayawada?",
+        "answer": "Logistics warehouses and PEB godowns in Auto Nagar Vijayawada lease at ₹16 to 25 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to 100ft Road, Kanuru Road Junction, Industrial Estate Gate."
       },
       {
-        "question": "What are the typical lease terms in Auto Nagar Vijayawada?",
-        "answer": "Standard commercial lease deeds in Auto Nagar Vijayawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Auto Nagar Vijayawada support?",
+        "answer": "Warehouses in Auto Nagar Vijayawada provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Auto Nagar Vijayawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Auto Nagar Vijayawada within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Auto Nagar Vijayawada?",
+        "answer": "Industrial and 3PL warehouse leases in Auto Nagar Vijayawada typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2091,26 +2091,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Gannavaram, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Gannavaram, Vijayawada (Airport & IT Corridor) with connectivity to Vijayawada International Airport, Medha Tech Park, NH-16 Expressway. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Gannavaram is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Gannavaram?",
-        "answer": "Rental rates for warehouse for lease in Gannavaram, Vijayawada average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Gannavaram?",
+        "answer": "Logistics warehouses and PEB godowns in Gannavaram lease at ₹16 to 26 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Vijayawada International Airport, Medha Tech Park, NH-16 Expressway."
       },
       {
-        "question": "What are the typical lease terms in Gannavaram?",
-        "answer": "Standard commercial lease deeds in Gannavaram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Gannavaram support?",
+        "answer": "Warehouses in Gannavaram provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gannavaram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gannavaram within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Gannavaram?",
+        "answer": "Industrial and 3PL warehouse leases in Gannavaram typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2124,26 +2124,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Warehouse",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Enikepadu, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Enikepadu, Vijayawada (Highway Commercial Corridor) with connectivity to Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Enikepadu is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Enikepadu?",
-        "answer": "Rental rates for warehouse for lease in Enikepadu, Vijayawada average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Enikepadu?",
+        "answer": "Logistics warehouses and PEB godowns in Enikepadu lease at ₹16 to 25 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link."
       },
       {
-        "question": "What are the typical lease terms in Enikepadu?",
-        "answer": "Standard commercial lease deeds in Enikepadu are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Enikepadu support?",
+        "answer": "Warehouses in Enikepadu provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Enikepadu?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Enikepadu within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Enikepadu?",
+        "answer": "Industrial and 3PL warehouse leases in Enikepadu typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2157,26 +2157,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Warehouse",
     "rentalRate": "₹15 to 22 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Gollapudi, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Gollapudi, Vijayawada (Western Wholesale Wholesale Market) with connectivity to Wholesale Market Yard, NH-65 Bypass, Bhavanipuram Link. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Gollapudi is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Gollapudi?",
-        "answer": "Rental rates for warehouse for lease in Gollapudi, Vijayawada average ₹15 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Gollapudi?",
+        "answer": "Logistics warehouses and PEB godowns in Gollapudi lease at ₹15 to 22 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Wholesale Market Yard, NH-65 Bypass, Bhavanipuram Link."
       },
       {
-        "question": "What are the typical lease terms in Gollapudi?",
-        "answer": "Standard commercial lease deeds in Gollapudi are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Gollapudi support?",
+        "answer": "Warehouses in Gollapudi provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gollapudi?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gollapudi within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Gollapudi?",
+        "answer": "Industrial and 3PL warehouse leases in Gollapudi typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2190,26 +2190,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Warehouse",
     "rentalRate": "₹13 to 20 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Kankipadu, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Kankipadu, Vijayawada (Agro-Logistics & Highway Node) with connectivity to Machilipatnam Highway, Penamaluru Link, Market Yard. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Kankipadu is ideal for regional 3PL fulfillment centers, e-commerce hubs, FMCG distributors, and air-cargo consolidators.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "15,000 sq.ft to 1,20,000 sq.ft (High-Bay Logistics Hub)",
+      "powerBackup": "HT Power Connection & 100% DG Redundancy",
+      "parking": "40-Foot Trailer Turning Radius & Multiple Loading Docks",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 to 84 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Kankipadu?",
-        "answer": "Rental rates for warehouse for lease in Kankipadu, Vijayawada average ₹13 to 20 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Kankipadu?",
+        "answer": "Logistics warehouses and PEB godowns in Kankipadu lease at ₹13 to 20 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Machilipatnam Highway, Penamaluru Link, Market Yard."
       },
       {
-        "question": "What are the typical lease terms in Kankipadu?",
-        "answer": "Standard commercial lease deeds in Kankipadu are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Kankipadu support?",
+        "answer": "Warehouses in Kankipadu provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kankipadu?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kankipadu within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Kankipadu?",
+        "answer": "Industrial and 3PL warehouse leases in Kankipadu typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2223,26 +2223,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Kakinada",
     "assetType": "Warehouse",
     "rentalRate": "₹15 to 24 per sq.ft",
-    "description": "Modern logistics warehouse and distribution godown with high bay clearance and container access available in Kakinada Port Road, Kakinada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, dock levelers, 30ft clear ceiling height, and dedicated multi-axle container truck staging apron.",
+    "description": "High-bay logistics warehouse and industrial godown for lease in Kakinada Port Road, Kakinada (Deep-Water Port & SEZ) with connectivity to Kakinada Deep Water Port, ADB Road, Port Railway Siding. Equipped with 30ft clear height, dock access, and heavy-duty flooring, this warehouse in Kakinada Port Road is ideal for port-linked EXIM cargo handlers, cold-chain distributors, pharma stockists, and industrial suppliers.",
     "specs": {
-      "typicalSizes": "10,000 sq.ft to 1,50,000 sq.ft (30ft Clear Height)",
-      "powerBackup": "Dedicated HT Transformer & 100% DG Backup",
-      "parking": "Heavy Multi-Axle Truck Bays & Dedicated Container Staging Apron",
+      "typicalSizes": "10,000 sq.ft to 60,000 sq.ft (30ft Clear Height PEB)",
+      "powerBackup": "Dedicated HT Transformer & Industrial DG Backup",
+      "parking": "Multi-Axle Container Apron & Raised Dock Levelers",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for warehouse for lease in Kakinada Port Road?",
-        "answer": "Rental rates for warehouse for lease in Kakinada Port Road, Kakinada average ₹15 to 24 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What are warehouse lease rates per sq.ft in Kakinada Port Road?",
+        "answer": "Logistics warehouses and PEB godowns in Kakinada Port Road lease at ₹15 to 24 per sq.ft per month depending on clear height, dock leveler count, and highway proximity to Kakinada Deep Water Port, ADB Road, Port Railway Siding."
       },
       {
-        "question": "What are the typical lease terms in Kakinada Port Road?",
-        "answer": "Standard commercial lease deeds in Kakinada Port Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "What power load and truck turning radius do warehouses in Kakinada Port Road support?",
+        "answer": "Warehouses in Kakinada Port Road provide 3-phase/HT industrial power connections and wide concrete aprons engineered for 40-foot multi-axle container truck turning and simultaneous dock loading."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kakinada Port Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kakinada Port Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What are standard lock-in and Fire NOC norms for warehouses in Kakinada Port Road?",
+        "answer": "Industrial and 3PL warehouse leases in Kakinada Port Road typically carry a 36 to 60-month lock-in with Fire NOC compliance and 3 to 6 months refundable deposit."
       }
     ]
   },
@@ -2256,26 +2256,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Autonagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Autonagar, Visakhapatnam (Heavy Logistics & PEB Hub) near Phase 1 to Phase 6 Belts, 100ft Road, Port Connectivity Road, APIIC Zone. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Autonagar is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Autonagar?",
-        "answer": "Rental rates for peb industrial shed for lease in Autonagar, Visakhapatnam average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Autonagar?",
+        "answer": "PEB industrial sheds in Autonagar average ₹16 to 26 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Autonagar?",
-        "answer": "Standard commercial lease deeds in Autonagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Autonagar support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near Phase 1 to Phase 6 Belts, 100ft Road, Port Connectivity Road, APIIC Zone in Autonagar support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Autonagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Autonagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Autonagar?",
+        "answer": "PEB industrial leases in Autonagar typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2289,26 +2289,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹50 to 85 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Gajuwaka, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Gajuwaka is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Gajuwaka?",
-        "answer": "Rental rates for peb industrial shed for lease in Gajuwaka, Visakhapatnam average ₹50 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Gajuwaka?",
+        "answer": "PEB industrial sheds in Gajuwaka average ₹50 to 85 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Gajuwaka support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road in Gajuwaka support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Gajuwaka?",
+        "answer": "PEB industrial leases in Gajuwaka typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2322,26 +2322,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Atchutapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Atchutapuram, Visakhapatnam (PCPIR & Multi-Product SEZ) near APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Atchutapuram is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Atchutapuram?",
-        "answer": "Rental rates for peb industrial shed for lease in Atchutapuram, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Atchutapuram?",
+        "answer": "PEB industrial sheds in Atchutapuram average ₹14 to 22 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Atchutapuram?",
-        "answer": "Standard commercial lease deeds in Atchutapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Atchutapuram support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road in Atchutapuram support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Atchutapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Atchutapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Atchutapuram?",
+        "answer": "PEB industrial leases in Atchutapuram typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2355,26 +2355,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Parawada, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Parawada, Visakhapatnam (Pharma City & Cold Storage) near JN Pharma City, NTPC Simhadri Belt, Vennelapalem Junction. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Parawada is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Parawada?",
-        "answer": "Rental rates for peb industrial shed for lease in Parawada, Visakhapatnam average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Parawada?",
+        "answer": "PEB industrial sheds in Parawada average ₹16 to 25 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Parawada?",
-        "answer": "Standard commercial lease deeds in Parawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Parawada support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near JN Pharma City, NTPC Simhadri Belt, Vennelapalem Junction in Parawada support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Parawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Parawada within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Parawada?",
+        "answer": "PEB industrial leases in Parawada typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2388,26 +2388,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Anandapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Anandapuram, Visakhapatnam (Northern Highway Logistics Node) near NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Anandapuram is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Anandapuram?",
-        "answer": "Rental rates for peb industrial shed for lease in Anandapuram, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Anandapuram?",
+        "answer": "PEB industrial sheds in Anandapuram average ₹14 to 22 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Anandapuram?",
-        "answer": "Standard commercial lease deeds in Anandapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Anandapuram support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road in Anandapuram support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Anandapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Anandapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Anandapuram?",
+        "answer": "PEB industrial leases in Anandapuram typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2421,26 +2421,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Industrial",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Pendurthi, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Pendurthi, Visakhapatnam (Outer Ring Road Logistics Node) near Pendurthi Railway Station, BRTS Corridor, Chodavaram Road, Sontyam Junction. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Pendurthi is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Pendurthi?",
-        "answer": "Rental rates for peb industrial shed for lease in Pendurthi, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Pendurthi?",
+        "answer": "PEB industrial sheds in Pendurthi average ₹14 to 22 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Pendurthi?",
-        "answer": "Standard commercial lease deeds in Pendurthi are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Pendurthi support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near Pendurthi Railway Station, BRTS Corridor, Chodavaram Road, Sontyam Junction in Pendurthi support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Pendurthi?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Pendurthi within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Pendurthi?",
+        "answer": "PEB industrial leases in Pendurthi typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2454,26 +2454,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Industrial",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Auto Nagar Vijayawada, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Auto Nagar Vijayawada, Vijayawada (Industrial & Automobile Hub) near 100ft Road, Kanuru Road Junction, Industrial Estate Gate. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Auto Nagar Vijayawada is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Auto Nagar Vijayawada?",
-        "answer": "Rental rates for peb industrial shed for lease in Auto Nagar Vijayawada, Vijayawada average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Auto Nagar Vijayawada?",
+        "answer": "PEB industrial sheds in Auto Nagar Vijayawada average ₹16 to 25 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Auto Nagar Vijayawada?",
-        "answer": "Standard commercial lease deeds in Auto Nagar Vijayawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Auto Nagar Vijayawada support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near 100ft Road, Kanuru Road Junction, Industrial Estate Gate in Auto Nagar Vijayawada support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Auto Nagar Vijayawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Auto Nagar Vijayawada within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Auto Nagar Vijayawada?",
+        "answer": "PEB industrial leases in Auto Nagar Vijayawada typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2487,26 +2487,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Industrial",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Enikepadu, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Enikepadu, Vijayawada (Highway Commercial Corridor) near Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Enikepadu is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Enikepadu?",
-        "answer": "Rental rates for peb industrial shed for lease in Enikepadu, Vijayawada average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Enikepadu?",
+        "answer": "PEB industrial sheds in Enikepadu average ₹16 to 25 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Enikepadu?",
-        "answer": "Standard commercial lease deeds in Enikepadu are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Enikepadu support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link in Enikepadu support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Enikepadu?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Enikepadu within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Enikepadu?",
+        "answer": "PEB industrial leases in Enikepadu typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2520,26 +2520,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Kakinada",
     "assetType": "Industrial",
     "rentalRate": "₹15 to 24 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Kakinada Port Road, Kakinada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Kakinada Port Road, Kakinada (Deep-Water Port & SEZ) near Kakinada Deep Water Port, ADB Road, Port Railway Siding. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Kakinada Port Road is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Kakinada Port Road?",
-        "answer": "Rental rates for peb industrial shed for lease in Kakinada Port Road, Kakinada average ₹15 to 24 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Kakinada Port Road?",
+        "answer": "PEB industrial sheds in Kakinada Port Road average ₹15 to 24 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Kakinada Port Road?",
-        "answer": "Standard commercial lease deeds in Kakinada Port Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Kakinada Port Road support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near Kakinada Deep Water Port, ADB Road, Port Railway Siding in Kakinada Port Road support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kakinada Port Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kakinada Port Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Kakinada Port Road?",
+        "answer": "PEB industrial leases in Kakinada Port Road typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2553,26 +2553,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Tirupati",
     "assetType": "Industrial",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Pre-Engineered Building industrial shed with 100-percent power backup, crane provision, and wide column spacing available in Tirupati Renigunta Road, Tirupati. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, heavy industrial power load, overhead crane gantries, and dedicated container vehicle staging bays.",
+    "description": "Pre-Engineered Building (PEB) industrial shed for lease in Tirupati Renigunta Road, Tirupati (Airport & Industrial Corridor) near Tirupati Airport Road, Electronic SEZ, Ramanuja Circle. Built with wide column spacing, crane-gantry provisions, and industrial flooring, this PEB shed in Tirupati Renigunta Road is ideal for light-to-heavy manufacturing, fabrication units, assembly plants, and industrial warehousing.",
     "specs": {
-      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (EOT Crane Provision)",
-      "powerBackup": "Heavy-Duty Industrial HT Power & 100% DG Backup",
+      "typicalSizes": "8,000 sq.ft to 85,000 sq.ft (Clear-Span PEB & EOT Crane Ready)",
+      "powerBackup": "Heavy Industrial HT Power Sanction & DG Backup",
       "parking": "Heavy Commercial Vehicle Staging & Trailer Loading Bays",
       "securityDeposit": "3 to 6 Months Rent",
       "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for peb industrial shed for lease in Tirupati Renigunta Road?",
-        "answer": "Rental rates for peb industrial shed for lease in Tirupati Renigunta Road, Tirupati average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for a PEB industrial shed in Tirupati Renigunta Road?",
+        "answer": "PEB industrial sheds in Tirupati Renigunta Road average ₹16 to 26 per sq.ft per month depending on eave height, crane capacity, and sanctioned HT power load."
       },
       {
-        "question": "What are the typical lease terms in Tirupati Renigunta Road?",
-        "answer": "Standard commercial lease deeds in Tirupati Renigunta Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do PEB sheds in Tirupati Renigunta Road support heavy HT power loads and container trucks?",
+        "answer": "Yes. Industrial sheds near Tirupati Airport Road, Electronic SEZ, Ramanuja Circle in Tirupati Renigunta Road support dedicated HT transformer sanctions, EOT crane girders, and multi-axle trailer bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Tirupati Renigunta Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Tirupati Renigunta Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What lease tenure is standard for PEB manufacturing sheds in Tirupati Renigunta Road?",
+        "answer": "PEB industrial leases in Tirupati Renigunta Road typically span 5 to 9 years with a 36-month lock-in to amortize machinery installation."
       }
     ]
   },
@@ -2586,30 +2586,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹75 to 120 per sq.ft",
-    "description": "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for corporate headquarters, banks, hospitals, diagnostic centers, and educational institutes available in Dwarakanagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Dwarakanagar, Visakhapatnam (Central Business District) near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Dwarakanagar is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "6,000 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "Are Ground Plus 3 (G+3) commercial buildings available for lease in Dwarakanagar?",
-        "answer": "Yes. NMB Leasing offers standalone Ground Plus 3 (G+3) commercial buildings in Dwarakanagar ranging from 6,000 to 35,000 sq.ft, complete with passenger elevators, 100% DG power backup, basement parking, and GVMC commercial occupancy certificates."
+        "question": "What is the whole-building lease rate in Dwarakanagar, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Diamond Park, RTC Complex, 4th Lane Commercial Belt, Hotel Green Park in Dwarakanagar lease at ₹75 to 120 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What is the rental rate for commercial building for lease in Dwarakanagar?",
-        "answer": "Rental rates for commercial building for lease in Dwarakanagar, Visakhapatnam average ₹75 to 120 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "Do standalone building leases in Dwarakanagar include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Dwarakanagar receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "What are the typical lease terms in Dwarakanagar?",
-        "answer": "Standard commercial lease deeds in Dwarakanagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
-      },
-      {
-        "question": "How fast can NMB arrange a property site visit in Dwarakanagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Dwarakanagar within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Dwarakanagar compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Dwarakanagar."
       }
     ]
   },
@@ -2623,30 +2619,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹80 to 140 per sq.ft",
-    "description": "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and luxury retail flagships available in Siripuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Siripuram, Visakhapatnam (Uptown Commercial District) near Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Siripuram is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "6,000 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "Are Ground Plus 3 (G+3) commercial buildings available for lease in Siripuram?",
-        "answer": "Yes. Standalone Ground Plus 3 (G+3) commercial buildings with high-street road frontage are available for long-term lease in Siripuram, suitable for flagship retail brands, diagnostic centers, and corporate regional offices."
+        "question": "What is the whole-building lease rate in Siripuram, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Siripuram Circle, Dutt Island, VIP Road Junction, VUDA Complex in Siripuram lease at ₹80 to 140 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What is the rental rate for commercial building for lease in Siripuram?",
-        "answer": "Rental rates for commercial building for lease in Siripuram, Visakhapatnam average ₹80 to 140 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "Do standalone building leases in Siripuram include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Siripuram receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "What are the typical lease terms in Siripuram?",
-        "answer": "Standard commercial lease deeds in Siripuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
-      },
-      {
-        "question": "How fast can NMB arrange a property site visit in Siripuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Siripuram within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Siripuram compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Siripuram."
       }
     ]
   },
@@ -2660,30 +2652,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹45 to 70 per sq.ft",
-    "description": "Standalone Ground Plus 3 (G+3) or G+4 commercial building ideal for IT/ITeS companies, engineering centers, hospitals, and educational academies available in Madhurawada, Visakhapatnam near the IT corridor and TCS campus. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Madhurawada, Visakhapatnam (IT & GCC Growth Corridor) near Hill No. 3 IT SEZ, Cricket Stadium, Kommadi Junction, Mithilapuri Vuda Colony. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Madhurawada is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "6,000 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "Are Ground Plus 3 (G+3) commercial buildings available near TCS in Madhurawada?",
-        "answer": "Yes. NMB Leasing manages independent Ground Plus 3 (G+3) commercial buildings in Madhurawada within 5 to 10 minutes of TCS and Rushikonda IT SEZ, featuring large floorplates and dedicated power substations."
+        "question": "What is the whole-building lease rate in Madhurawada, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Hill No. 3 IT SEZ, Cricket Stadium, Kommadi Junction, Mithilapuri Vuda Colony in Madhurawada lease at ₹45 to 70 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What is the rental rate for commercial building for lease in Madhurawada?",
-        "answer": "Rental rates for commercial building for lease in Madhurawada, Visakhapatnam average ₹45 to 70 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "Do standalone building leases in Madhurawada include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Madhurawada receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "What are the typical lease terms in Madhurawada?",
-        "answer": "Standard commercial lease deeds in Madhurawada are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
-      },
-      {
-        "question": "How fast can NMB arrange a property site visit in Madhurawada?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Madhurawada within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Madhurawada compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Madhurawada."
       }
     ]
   },
@@ -2697,26 +2685,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹50 to 85 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Gajuwaka, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Gajuwaka, Visakhapatnam (Industrial Core & Retail Hub) near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Gajuwaka is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Gajuwaka?",
-        "answer": "Rental rates for commercial building for lease in Gajuwaka, Visakhapatnam average ₹50 to 85 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Gajuwaka, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near High School Road, Steel Plant Road, Gajuwaka Junction, Kanithi Road in Gajuwaka lease at ₹50 to 85 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Gajuwaka?",
-        "answer": "Standard commercial lease deeds in Gajuwaka are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Gajuwaka include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Gajuwaka receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gajuwaka?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gajuwaka within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Gajuwaka compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Gajuwaka."
       }
     ]
   },
@@ -2730,26 +2718,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹60 to 95 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in MVP Colony, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in MVP Colony, Visakhapatnam (Dense Neighborhood Retail) near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in MVP Colony is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in MVP Colony?",
-        "answer": "Rental rates for commercial building for lease in MVP Colony, Visakhapatnam average ₹60 to 95 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in MVP Colony, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near AS Raja Grounds, Sector 1 to Sector 12, Samata College Road, TTD Temple Road in MVP Colony lease at ₹60 to 95 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in MVP Colony?",
-        "answer": "Standard commercial lease deeds in MVP Colony are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in MVP Colony include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in MVP Colony receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MVP Colony?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MVP Colony within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in MVP Colony compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in MVP Colony."
       }
     ]
   },
@@ -2763,26 +2751,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹50 to 80 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Seethammadhara, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Seethammadhara, Visakhapatnam (Corporate Suites & Clinics) near HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Seethammadhara is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Seethammadhara?",
-        "answer": "Rental rates for commercial building for lease in Seethammadhara, Visakhapatnam average ₹50 to 80 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Seethammadhara, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near HB Colony Road, North Extension, Satyam Junction, Gurudwara Link Road in Seethammadhara lease at ₹50 to 80 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Seethammadhara?",
-        "answer": "Standard commercial lease deeds in Seethammadhara are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Seethammadhara include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Seethammadhara receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Seethammadhara?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Seethammadhara within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Seethammadhara compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Seethammadhara."
       }
     ]
   },
@@ -2796,26 +2784,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹65 to 105 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Asilmetta, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Asilmetta, Visakhapatnam (Central Transit & Coaching Hub) near Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Asilmetta is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Asilmetta?",
-        "answer": "Rental rates for commercial building for lease in Asilmetta, Visakhapatnam average ₹65 to 105 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Asilmetta, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Sampath Vinayaka Temple Road, Flyover Junction, DRM Office Road in Asilmetta lease at ₹65 to 105 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Asilmetta?",
-        "answer": "Standard commercial lease deeds in Asilmetta are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Asilmetta include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Asilmetta receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Asilmetta?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Asilmetta within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Asilmetta compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Asilmetta."
       }
     ]
   },
@@ -2829,26 +2817,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Building",
     "rentalRate": "₹60 to 95 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Ramnagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Ramnagar, Visakhapatnam (Healthcare & Legal District) near Apollo Hospital Road, Lions Club, Collectorate Link Road. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Ramnagar is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Ramnagar?",
-        "answer": "Rental rates for commercial building for lease in Ramnagar, Visakhapatnam average ₹60 to 95 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Ramnagar, Visakhapatnam?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Apollo Hospital Road, Lions Club, Collectorate Link Road in Ramnagar lease at ₹60 to 95 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Ramnagar?",
-        "answer": "Standard commercial lease deeds in Ramnagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Ramnagar include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Ramnagar receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Ramnagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Ramnagar within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Ramnagar compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Ramnagar."
       }
     ]
   },
@@ -2862,26 +2850,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Building",
     "rentalRate": "₹85 to 150 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Benz Circle, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Benz Circle, Vijayawada (Financial & Commercial Heart) near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Benz Circle is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Benz Circle?",
-        "answer": "Rental rates for commercial building for lease in Benz Circle, Vijayawada average ₹85 to 150 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Benz Circle, Vijayawada?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near MVR Mall, DV Manor Hotel, Ring Road Junction, Trendset Mall in Benz Circle lease at ₹85 to 150 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Benz Circle?",
-        "answer": "Standard commercial lease deeds in Benz Circle are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Benz Circle include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Benz Circle receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Benz Circle?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Benz Circle within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Benz Circle compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Benz Circle."
       }
     ]
   },
@@ -2895,26 +2883,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Building",
     "rentalRate": "₹80 to 140 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in MG Road, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in MG Road, Vijayawada (High-Street Retail Boulevard) near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in MG Road is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in MG Road?",
-        "answer": "Rental rates for commercial building for lease in MG Road, Vijayawada average ₹80 to 140 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in MG Road, Vijayawada?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near PVP Square, Sub-Collector Office, Besant Road Link, Raghavaiah Park in MG Road lease at ₹80 to 140 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in MG Road?",
-        "answer": "Standard commercial lease deeds in MG Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in MG Road include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in MG Road receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in MG Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in MG Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in MG Road compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in MG Road."
       }
     ]
   },
@@ -2928,26 +2916,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Guntur",
     "assetType": "Building",
     "rentalRate": "₹60 to 100 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Guntur Brodipet, Guntur. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Guntur Brodipet, Guntur (Commercial & Educational Hub) near Arundelpet Link, Railway Station Road, Main Commercial Street. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Guntur Brodipet is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Guntur Brodipet?",
-        "answer": "Rental rates for commercial building for lease in Guntur Brodipet, Guntur average ₹60 to 100 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Guntur Brodipet, Guntur?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Arundelpet Link, Railway Station Road, Main Commercial Street in Guntur Brodipet lease at ₹60 to 100 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Guntur Brodipet?",
-        "answer": "Standard commercial lease deeds in Guntur Brodipet are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Guntur Brodipet include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Guntur Brodipet receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Guntur Brodipet?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Guntur Brodipet within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Guntur Brodipet compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Guntur Brodipet."
       }
     ]
   },
@@ -2961,26 +2949,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Kakinada",
     "assetType": "Building",
     "rentalRate": "₹65 to 110 per sq.ft",
-    "description": "Standalone G+3 or G+4 commercial building ideal for corporate headquarters, banks, hospitals, and educational institutes available in Kakinada Main Road, Kakinada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Standalone G+3 / G+4 commercial building for lease in Kakinada Main Road, Kakinada (High-Street Retail District) near Surya Rao Peta, Cinema Road Junction, Jagannaickpur Bridge. Offering exclusive entrance control, full facade signage rights, and multi-floor layouts, this standalone building in Kakinada Main Road is ideal for multi-specialty hospitals, diagnostic centers, regional banks, coaching institutes, and corporate headquarters.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
-      "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "typicalSizes": "6,000 sq.ft to 30,000 sq.ft (Standalone G+3 / G+4 Building)",
+      "powerBackup": "Dedicated Passenger Lift, HT Power & 100% DG Backup",
+      "parking": "Exclusive Stilt / Basement Multi-Car & Two-Wheeler Parking",
+      "securityDeposit": "4 to 6 Months Rent",
+      "lockInPeriod": "36 to 60 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial building for lease in Kakinada Main Road?",
-        "answer": "Rental rates for commercial building for lease in Kakinada Main Road, Kakinada average ₹65 to 110 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the whole-building lease rate in Kakinada Main Road, Kakinada?",
+        "answer": "Standalone G+3 and G+4 commercial buildings near Surya Rao Peta, Cinema Road Junction, Jagannaickpur Bridge in Kakinada Main Road lease at ₹65 to 110 per sq.ft per month based on total built-up area, lift provision, and main-road frontage."
       },
       {
-        "question": "What are the typical lease terms in Kakinada Main Road?",
-        "answer": "Standard commercial lease deeds in Kakinada Main Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Do standalone building leases in Kakinada Main Road include exclusive signage and parking?",
+        "answer": "Yes. Whole-building tenants in Kakinada Main Road receive 100% exterior facade signage rights and exclusive use of stilt/basement parking bays."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kakinada Main Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kakinada Main Road within 2 to 4 hours of your WhatsApp request."
+        "question": "Are G+3 / G+4 buildings in Kakinada Main Road compliant for hospitals and banks?",
+        "answer": "NMB Leasing verifies commercial occupancy certificates, Fire NOCs, lift/staircase widths, and sanctioned power loads before recommending any standalone building in Kakinada Main Road."
       }
     ]
   },
@@ -2994,30 +2982,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Land",
     "rentalRate": "₹20 to 40 per sq.ft",
-    "description": "Highway commercial land and open plot with arterial NH-16 frontage suitable for automobile 3S dealerships, logistics yards, equipment staging, and fuel stations available in Anandapuram, Visakhapatnam. Clear legal titles with wide heavy-vehicle ingress and egress.",
+    "description": "Prime commercial land for lease in Anandapuram, Visakhapatnam (Northern Highway Logistics Node) positioned near NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Anandapuram is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "0.5 Acres to 15 Acres (20,000 to 6,00,000 sq.ft)",
-      "powerBackup": "High-Tension (HT) Line Access",
-      "parking": "Heavy Vehicle & Container Parking Yard",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "How can I find commercial land for lease in Vizag?",
-        "answer": "NMB Leasing manages verified commercial open plots and highway land bits for lease in Visakhapatnam along the NH-16 growth corridor (Anandapuram, Tagarapuvalasa, and Bhogapuram), suitable for logistics staging, container yards, and dealerships."
+        "question": "What is the lease rate for commercial land in Anandapuram?",
+        "answer": "Commercial highway and urban plots near NH-16 Junction, Bheemili Crossroad, Tarluvada Data Center Zone, Sontyam Road in Anandapuram lease at ₹20 to 40 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What is the rental rate for commercial land for lease in Anandapuram?",
-        "answer": "Rental rates for commercial land for lease in Anandapuram, Visakhapatnam average ₹20 to 40 per sq.ft per month, depending on highway frontage width and hardstanding gravel/asphalt paving."
+        "question": "Is commercial land in Anandapuram suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Anandapuram support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "What are the typical lease terms for commercial land in Vizag?",
-        "answer": "Commercial land lease deeds along NH-16 are typically signed for 5 to 15 years with a 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
-      },
-      {
-        "question": "How fast can NMB arrange a land site visit in Anandapuram?",
-        "answer": "Our Dwarakanagar commercial advisory desk coordinates in-person site inspections in Anandapuram within 2 to 4 hours of your request."
+        "question": "What tenure is standard for commercial ground leases in Anandapuram?",
+        "answer": "Commercial land leases in Anandapuram typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3031,30 +3015,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Land",
     "rentalRate": "₹20 to 40 per sq.ft",
-    "description": "Highway commercial plot with arterial NH-16 frontage suitable for automobile 3S dealerships, logistics staging, container yards, and transit depots available in Tagarapuvalasa, Visakhapatnam near the Bhogapuram airport approach.",
+    "description": "Prime commercial land for lease in Tagarapuvalasa, Visakhapatnam (Bhogapuram Airport Gateway) positioned near Gosthani River Bridge, Chittivalasa Mill Belt, NH-16 Commercial Stretch. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Tagarapuvalasa is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "0.5 Acres to 10 Acres (20,000 to 4,00,000 sq.ft)",
-      "powerBackup": "HT Commercial Power Sanction",
-      "parking": "Heavy Container Truck Yard",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "Is highway land for lease available near Bhogapuram in Tagarapuvalasa?",
-        "answer": "Yes. Prime highway commercial land bits with direct NH-16 arterial access are available for lease in Tagarapuvalasa, providing strategic staging between Visakhapatnam and Bhogapuram Airport."
+        "question": "What is the lease rate for commercial land in Tagarapuvalasa?",
+        "answer": "Commercial highway and urban plots near Gosthani River Bridge, Chittivalasa Mill Belt, NH-16 Commercial Stretch in Tagarapuvalasa lease at ₹20 to 40 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What is the rental rate for commercial land for lease in Tagarapuvalasa?",
-        "answer": "Rental rates for commercial land in Tagarapuvalasa average ₹20 to 40 per sq.ft per month."
+        "question": "Is commercial land in Tagarapuvalasa suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Tagarapuvalasa support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "What are the typical lease terms in Tagarapuvalasa?",
-        "answer": "Standard commercial land lease deeds in Tagarapuvalasa are signed for 5 to 10 years with a 36-month lock-in period."
-      },
-      {
-        "question": "How fast can NMB arrange a property site visit in Tagarapuvalasa?",
-        "answer": "Our consultants coordinate on-site walkthroughs within 2 to 4 hours of your inquiry."
+        "question": "What tenure is standard for commercial ground leases in Tagarapuvalasa?",
+        "answer": "Commercial land leases in Tagarapuvalasa typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3068,30 +3048,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Land",
     "rentalRate": "₹20 to 40 per sq.ft",
-    "description": "Prime commercial land and open plot with arterial frontage along the Bhogapuram International Airport approach road, suitable for aero-cargo staging, 3PL logistics depots, hotel development, and fleet yards.",
+    "description": "Prime commercial land for lease in Bhogapuram, Visakhapatnam (Aerotropolis Commercial District) positioned near Airport Terminal Gate, GMR Aerocity Zone, NH-16 Aerotropolis Expressway. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Bhogapuram is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1 Acre to 25 Acres",
-      "powerBackup": "HT Industrial Power Available",
-      "parking": "Aero-Logistics Container Fleet Yard",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What commercial land is available for lease near Bhogapuram Airport?",
-        "answer": "NMB Leasing manages over 30 acres of verified highway commercial land and logistics staging plots adjacent to the upcoming Bhogapuram International Airport (VTZ) and GMR Aerocity."
+        "question": "What is the lease rate for commercial land in Bhogapuram?",
+        "answer": "Commercial highway and urban plots near Airport Terminal Gate, GMR Aerocity Zone, NH-16 Aerotropolis Expressway in Bhogapuram lease at ₹20 to 40 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What is the rental rate for commercial land for lease in Bhogapuram?",
-        "answer": "Commercial land lease rates in Bhogapuram average ₹20 to 40 per sq.ft per month for long-term registered institutional leases."
+        "question": "Is commercial land in Bhogapuram suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Bhogapuram support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "What are the typical lease terms in Bhogapuram?",
-        "answer": "Standard long-term land leases are signed for 5 to 15 years with 36-month lock-in periods."
-      },
-      {
-        "question": "How fast can NMB arrange a property site visit in Bhogapuram?",
-        "answer": "Walkthroughs are coordinated within 2 to 4 hours directly by our commercial leasing desk."
+        "question": "What tenure is standard for commercial ground leases in Bhogapuram?",
+        "answer": "Commercial land leases in Bhogapuram typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3105,26 +3081,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Land",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Atchutapuram, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Atchutapuram, Visakhapatnam (PCPIR & Multi-Product SEZ) positioned near APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Atchutapuram is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Atchutapuram?",
-        "answer": "Rental rates for commercial land for lease in Atchutapuram, Visakhapatnam average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Atchutapuram?",
+        "answer": "Commercial highway and urban plots near APSEZ Corridor, Brandix Apparel City, Rambilli Coastal Zone, Pudimadaka Road in Atchutapuram lease at ₹14 to 22 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Atchutapuram?",
-        "answer": "Standard commercial lease deeds in Atchutapuram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Atchutapuram suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Atchutapuram support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Atchutapuram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Atchutapuram within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Atchutapuram?",
+        "answer": "Commercial land leases in Atchutapuram typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3138,26 +3114,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Land",
     "rentalRate": "₹16 to 24 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Sheela Nagar, Visakhapatnam. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Sheela Nagar, Visakhapatnam (Airport Highway Commercial) positioned near Port Connectivity Flyover, NH-16 Strip, BHPV Crossroad. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Sheela Nagar is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Sheela Nagar?",
-        "answer": "Rental rates for commercial land for lease in Sheela Nagar, Visakhapatnam average ₹16 to 24 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Sheela Nagar?",
+        "answer": "Commercial highway and urban plots near Port Connectivity Flyover, NH-16 Strip, BHPV Crossroad in Sheela Nagar lease at ₹16 to 24 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Sheela Nagar?",
-        "answer": "Standard commercial lease deeds in Sheela Nagar are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Sheela Nagar suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Sheela Nagar support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Sheela Nagar?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Sheela Nagar within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Sheela Nagar?",
+        "answer": "Commercial land leases in Sheela Nagar typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3171,26 +3147,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Land",
     "rentalRate": "₹16 to 25 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Enikepadu, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Enikepadu, Vijayawada (Highway Commercial Corridor) positioned near Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Enikepadu is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Enikepadu?",
-        "answer": "Rental rates for commercial land for lease in Enikepadu, Vijayawada average ₹16 to 25 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Enikepadu?",
+        "answer": "Commercial highway and urban plots near Ramavarappadu Ring, NH-16 Stretch, Prasadampadu Link in Enikepadu lease at ₹16 to 25 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Enikepadu?",
-        "answer": "Standard commercial lease deeds in Enikepadu are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Enikepadu suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Enikepadu support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Enikepadu?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Enikepadu within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Enikepadu?",
+        "answer": "Commercial land leases in Enikepadu typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3204,26 +3180,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Land",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Gannavaram, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Gannavaram, Vijayawada (Airport & IT Corridor) positioned near Vijayawada International Airport, Medha Tech Park, NH-16 Expressway. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Gannavaram is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Gannavaram?",
-        "answer": "Rental rates for commercial land for lease in Gannavaram, Vijayawada average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Gannavaram?",
+        "answer": "Commercial highway and urban plots near Vijayawada International Airport, Medha Tech Park, NH-16 Expressway in Gannavaram lease at ₹16 to 26 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Gannavaram?",
-        "answer": "Standard commercial lease deeds in Gannavaram are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Gannavaram suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Gannavaram support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Gannavaram?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Gannavaram within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Gannavaram?",
+        "answer": "Commercial land leases in Gannavaram typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3237,26 +3213,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Land",
     "rentalRate": "₹13 to 20 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Kankipadu, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Kankipadu, Vijayawada (Agro-Logistics & Highway Node) positioned near Machilipatnam Highway, Penamaluru Link, Market Yard. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Kankipadu is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Kankipadu?",
-        "answer": "Rental rates for commercial land for lease in Kankipadu, Vijayawada average ₹13 to 20 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Kankipadu?",
+        "answer": "Commercial highway and urban plots near Machilipatnam Highway, Penamaluru Link, Market Yard in Kankipadu lease at ₹13 to 20 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Kankipadu?",
-        "answer": "Standard commercial lease deeds in Kankipadu are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Kankipadu suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Kankipadu support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Kankipadu?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Kankipadu within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Kankipadu?",
+        "answer": "Commercial land leases in Kankipadu typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3270,26 +3246,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Land",
     "rentalRate": "₹14 to 22 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Ibrahimpatnam, Vijayawada. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Ibrahimpatnam, Vijayawada (Power & River Gateway) positioned near Ferry Ghat, Ring Road Junction, NTTPS Gate. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Ibrahimpatnam is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Ibrahimpatnam?",
-        "answer": "Rental rates for commercial land for lease in Ibrahimpatnam, Vijayawada average ₹14 to 22 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Ibrahimpatnam?",
+        "answer": "Commercial highway and urban plots near Ferry Ghat, Ring Road Junction, NTTPS Gate in Ibrahimpatnam lease at ₹14 to 22 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Ibrahimpatnam?",
-        "answer": "Standard commercial lease deeds in Ibrahimpatnam are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Ibrahimpatnam suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Ibrahimpatnam support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Ibrahimpatnam?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Ibrahimpatnam within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Ibrahimpatnam?",
+        "answer": "Commercial land leases in Ibrahimpatnam typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3303,26 +3279,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Tirupati",
     "assetType": "Land",
     "rentalRate": "₹16 to 26 per sq.ft",
-    "description": "Highway commercial plot with arterial frontage suitable for automobile 3S dealerships, logistics yards, and fuel stations available in Tirupati Renigunta Road, Tirupati. Maintained with approved sanction plans, fire safety NOC, high-tension power connectivity, and dedicated vehicular parking.",
+    "description": "Prime commercial land for lease in Tirupati Renigunta Road, Tirupati (Airport & Industrial Corridor) positioned near Tirupati Airport Road, Electronic SEZ, Ramanuja Circle. Offering wide road frontage and clear non-agricultural conversion, this commercial plot in Tirupati Renigunta Road is ideal for automotive 3S dealerships, heavy equipment yards, container freight depots, and build-to-suit showrooms.",
     "specs": {
-      "typicalSizes": "1,200 sq.ft to 35,000 sq.ft",
-      "powerBackup": "100% DG Generator Redundancy",
-      "parking": "Dedicated Stilt & Basement Parking",
+      "typicalSizes": "10,000 sq.ft to 1,00,000+ sq.ft (Highway / Corner Plot)",
+      "powerBackup": "Adjacent HT / 3-Phase Grid Connection Access",
+      "parking": "Open Container Staging Yard / 3S Dealership Forecourt",
       "securityDeposit": "3 to 6 Months Rent",
-      "lockInPeriod": "24 to 36 Months"
+      "lockInPeriod": "60 to 120 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for commercial land for lease in Tirupati Renigunta Road?",
-        "answer": "Rental rates for commercial land for lease in Tirupati Renigunta Road, Tirupati average ₹16 to 26 per sq.ft per month, depending on exact floor location, frontage, and fit-out state."
+        "question": "What is the lease rate for commercial land in Tirupati Renigunta Road?",
+        "answer": "Commercial highway and urban plots near Tirupati Airport Road, Electronic SEZ, Ramanuja Circle in Tirupati Renigunta Road lease at ₹16 to 26 per sq.ft per sq.ft per month depending on frontage width and zoning."
       },
       {
-        "question": "What are the typical lease terms in Tirupati Renigunta Road?",
-        "answer": "Standard commercial lease deeds in Tirupati Renigunta Road are signed for 3 to 9 years with a 24 to 36-month lock-in period, paired with a standard 5% annual or 15% triennial rent escalation."
+        "question": "Is commercial land in Tirupati Renigunta Road suitable for automotive 3S dealerships and container yards?",
+        "answer": "Yes. Plots in Tirupati Renigunta Road support heavy vehicle entry, NHAI/main-road access setbacks, and custom temporary or PEB structures."
       },
       {
-        "question": "How fast can NMB arrange a property site visit in Tirupati Renigunta Road?",
-        "answer": "With our central office in Dwarakanagar, Visakhapatnam, our consultants coordinate in-person property walkthroughs in Tirupati Renigunta Road within 2 to 4 hours of your WhatsApp request."
+        "question": "What tenure is standard for commercial ground leases in Tirupati Renigunta Road?",
+        "answer": "Commercial land leases in Tirupati Renigunta Road typically run 5 to 15 years via registered lease deeds with 36 to 60-month lock-in terms."
       }
     ]
   },
@@ -3336,26 +3312,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹38 to 62 per sq.ft",
-    "description": "Ground-floor high-street retail showroom with wide glass frontage and main-road visibility available in Gopalapatnam, Visakhapatnam. Maintained with approved commercial sanction plans, fire safety compliance, 3-phase power connectivity, and customer parking access.",
+    "description": "High-visibility ground-floor retail showroom for rent in Gopalapatnam, Visakhapatnam (Western Suburb Commercial) along Petrol Bunk Junction, Railway Station Road, Simhachalam Foothills. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Gopalapatnam is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,000 sq.ft to 8,000 sq.ft",
-      "powerBackup": "Commercial HT/3-Phase Power & DG Provision",
-      "parking": "Dedicated Customer Forecourt & Roadside Parking",
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
       "securityDeposit": "4 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for a retail showroom in Gopalapatnam?",
-        "answer": "Retail showroom rents in Gopalapatnam, Visakhapatnam average ₹38 to 62 per sq.ft per month depending on main-road frontage, corner visibility, and floorplate depth."
+        "question": "What are retail showroom rental rates in Gopalapatnam, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Petrol Bunk Junction, Railway Station Road, Simhachalam Foothills in Gopalapatnam lease at ₹38 to 62 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are standard retail showroom lease terms in Gopalapatnam?",
-        "answer": "Retail showroom leases in Gopalapatnam typically run 3 to 9 years with a 36-month lock-in period and 5% annual or 15% triennial escalation."
+        "question": "What footfall and signage rights come with showrooms in Gopalapatnam?",
+        "answer": "Positioned in Gopalapatnam (Western Suburb Commercial), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a retail site visit in Gopalapatnam?",
-        "answer": "From our Dwarakanagar advisory office, our consultants coordinate showroom walkthroughs in Gopalapatnam within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Gopalapatnam compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -3369,26 +3345,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹40 to 65 per sq.ft",
-    "description": "Ground-floor high-street retail showroom with wide glass frontage and main-road visibility available in Marripalem, Visakhapatnam. Maintained with approved commercial sanction plans, fire safety compliance, 3-phase power connectivity, and customer parking access.",
+    "description": "High-visibility ground-floor retail showroom for rent in Marripalem, Visakhapatnam (VUDA Layout Commercial) along VUDA Layout Commercial Complex, NAD Link Road, Post Office Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Marripalem is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,000 sq.ft to 8,000 sq.ft",
-      "powerBackup": "Commercial HT/3-Phase Power & DG Provision",
-      "parking": "Dedicated Customer Forecourt & Roadside Parking",
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
       "securityDeposit": "4 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for a retail showroom in Marripalem?",
-        "answer": "Retail showroom rents in Marripalem, Visakhapatnam average ₹40 to 65 per sq.ft per month depending on main-road frontage, corner visibility, and floorplate depth."
+        "question": "What are retail showroom rental rates in Marripalem, Visakhapatnam?",
+        "answer": "High-street retail showrooms near VUDA Layout Commercial Complex, NAD Link Road, Post Office Road in Marripalem lease at ₹40 to 65 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are standard retail showroom lease terms in Marripalem?",
-        "answer": "Retail showroom leases in Marripalem typically run 3 to 9 years with a 36-month lock-in period and 5% annual or 15% triennial escalation."
+        "question": "What footfall and signage rights come with showrooms in Marripalem?",
+        "answer": "Positioned in Marripalem (VUDA Layout Commercial), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a retail site visit in Marripalem?",
-        "answer": "From our Dwarakanagar advisory office, our consultants coordinate showroom walkthroughs in Marripalem within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Marripalem compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -3402,26 +3378,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Visakhapatnam",
     "assetType": "Retail",
     "rentalRate": "₹38 to 60 per sq.ft",
-    "description": "Ground-floor high-street retail showroom with wide glass frontage and main-road visibility available in Kancharapalem, Visakhapatnam. Maintained with approved commercial sanction plans, fire safety compliance, 3-phase power connectivity, and customer parking access.",
+    "description": "High-visibility ground-floor retail showroom for rent in Kancharapalem, Visakhapatnam (Railway Logistics & Wholesale) along Railway Overhead Bridge, Urvasi Junction, Gavara Kancharapalem. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in Kancharapalem is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,000 sq.ft to 8,000 sq.ft",
-      "powerBackup": "Commercial HT/3-Phase Power & DG Provision",
-      "parking": "Dedicated Customer Forecourt & Roadside Parking",
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
       "securityDeposit": "4 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for a retail showroom in Kancharapalem?",
-        "answer": "Retail showroom rents in Kancharapalem, Visakhapatnam average ₹38 to 60 per sq.ft per month depending on main-road frontage, corner visibility, and floorplate depth."
+        "question": "What are retail showroom rental rates in Kancharapalem, Visakhapatnam?",
+        "answer": "High-street retail showrooms near Railway Overhead Bridge, Urvasi Junction, Gavara Kancharapalem in Kancharapalem lease at ₹38 to 60 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are standard retail showroom lease terms in Kancharapalem?",
-        "answer": "Retail showroom leases in Kancharapalem typically run 3 to 9 years with a 36-month lock-in period and 5% annual or 15% triennial escalation."
+        "question": "What footfall and signage rights come with showrooms in Kancharapalem?",
+        "answer": "Positioned in Kancharapalem (Railway Logistics & Wholesale), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a retail site visit in Kancharapalem?",
-        "answer": "From our Dwarakanagar advisory office, our consultants coordinate showroom walkthroughs in Kancharapalem within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in Kancharapalem compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   },
@@ -3435,26 +3411,26 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     "cityName": "Vijayawada",
     "assetType": "Retail",
     "rentalRate": "₹60 to 105 per sq.ft",
-    "description": "Ground-floor high-street retail showroom with wide glass frontage and main-road visibility available in One Town, Vijayawada. Maintained with approved commercial sanction plans, fire safety compliance, 3-phase power connectivity, and customer parking access.",
+    "description": "High-visibility ground-floor retail showroom for rent in One Town, Vijayawada (Heritage Trading District) along Brahmin Street, Kaleswara Rao Market, Durga Ghat Road. Featuring wide glass frontage, high-load 3-phase power, and clear commercial zoning, this retail showroom in One Town is ideal for consumer electronics dealers, branded footwear/apparel outlets, diagnostic chains, and QSR franchises.",
     "specs": {
-      "typicalSizes": "1,000 sq.ft to 8,000 sq.ft",
-      "powerBackup": "Commercial HT/3-Phase Power & DG Provision",
-      "parking": "Dedicated Customer Forecourt & Roadside Parking",
+      "typicalSizes": "800 sq.ft to 4,500 sq.ft (Ground-Floor Main Road Frontage)",
+      "powerBackup": "Commercial 3-Phase Power & Signage Load Provision",
+      "parking": "Frontage Customer Two-Wheeler & Car Parking",
       "securityDeposit": "4 to 6 Months Rent",
-      "lockInPeriod": "36 to 60 Months"
+      "lockInPeriod": "36 Months"
     },
     "faqs": [
       {
-        "question": "What is the rental rate for a retail showroom in One Town?",
-        "answer": "Retail showroom rents in One Town, Vijayawada average ₹60 to 105 per sq.ft per month depending on main-road frontage, corner visibility, and floorplate depth."
+        "question": "What are retail showroom rental rates in One Town, Vijayawada?",
+        "answer": "High-street retail showrooms near Brahmin Street, Kaleswara Rao Market, Durga Ghat Road in One Town lease at ₹60 to 105 per sq.ft per month depending on corner frontage, carpet efficiency, and floor height."
       },
       {
-        "question": "What are standard retail showroom lease terms in One Town?",
-        "answer": "Retail showroom leases in One Town typically run 3 to 9 years with a 36-month lock-in period and 5% annual or 15% triennial escalation."
+        "question": "What footfall and signage rights come with showrooms in One Town?",
+        "answer": "Positioned in One Town (Heritage Trading District), ground-floor showrooms benefit from strong daily consumer footfall and include full exterior fascia signage rights subject to GVMC/municipal norms."
       },
       {
-        "question": "How fast can NMB arrange a retail site visit in One Town?",
-        "answer": "From our Dwarakanagar advisory office, our consultants coordinate showroom walkthroughs in One Town within 2 to 4 hours of your WhatsApp request."
+        "question": "Are showrooms in One Town compliant for GVMC trade licenses and FSSAI/Fire NOC?",
+        "answer": "Yes. NMB Leasing pre-verifies commercial zoning, Fire NOC status, and municipal tax records so retail and F&B tenants can secure trade licenses and FSSAI approvals smoothly."
       }
     ]
   }
