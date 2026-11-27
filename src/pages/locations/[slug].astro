@@ -107,7 +107,17 @@ const nearbyLocations = LOCATIONS
       
       <!-- Left Column -->
       <div class="lg:col-span-8 space-y-10 min-w-0">
-        
+
+        <!-- AEO Quick Answer Capsule (Built strictly from existing location rate fields) -->
+        <section class="bg-amber-50/70 rounded-3xl p-5 sm:p-7 border border-amber-200/80 shadow-xs space-y-2">
+          <div class="text-[11px] font-black uppercase tracking-wider text-amber-800">
+            Quick Commercial Summary: {loc.name}, {loc.city}
+          </div>
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed font-medium">
+            Commercial spaces for rent and lease in {loc.name}, {loc.city} ({loc.zone}) include Grade-A offices ({loc.officeRent && loc.officeRent !== 'NA' ? `₹${loc.officeRent}/sq.ft` : 'custom pricing'}), retail showrooms ({loc.retailRent && loc.retailRent !== 'NA' ? `₹${loc.retailRent}/sq.ft` : 'custom pricing'}),{loc.warehouseRent && !loc.warehouseRent.toLowerCase().includes('no warehouse') && loc.warehouseRent !== 'NA' ? ` and PEB warehouses (₹${loc.warehouseRent}/sq.ft)` : ' and standalone commercial buildings'}. Standard agreements cover 11-month Leave &amp; License or 3–9 year registered leases with zero tenant brokerage via NMB Leasing Solutions.
+          </p>
+        </section>
+
         <!-- Locality Overview Card -->
         <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">
           <div class="flex items-center gap-2">
