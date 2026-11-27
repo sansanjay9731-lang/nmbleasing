@@ -1,0 +1,276 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS } from '../../data/locations';
+import { COMMERCIAL_SPACES } from '../../data/commercialSpaces';
+
+const corridorSlugs = [
+  'anandapuram-visakhapatnam',
+  'tagarapuvalasa-visakhapatnam',
+  'bhogapuram-visakhapatnam',
+  'sheela-nagar-visakhapatnam',
+  'pendurthi-visakhapatnam',
+];
+
+const landMap = new Map(
+  COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('commercial-land-for-lease-in-')).map((c) => [
+    c.locationName.toLowerCase(),
+    c,
+  ])
+);
+
+const corridorNodes = corridorSlugs
+  .map((slug) => {
+    const loc = LOCATIONS.find((l) => l.slug === slug);
+    if (!loc) return null;
+    const land = landMap.get(loc.name.toLowerCase());
+    return {
+      ...loc,
+      landRent: land ? land.rentalRate : 'On Request',
+    };
+  })
+  .filter(Boolean);
+
+const nh16Blogs = [
+  {
+    slug: "anandapuram-tagarapuvalasa-corridor-commercial-land-and-lease-trends",
+    title: "Anandapuram to Tagarapuvalasa Corridor: Highway Commercial Land, 3S Dealerships & Freight Yards"
+  },
+  {
+    slug: "warehouse-for-lease-in-visakhapatnam-nh16-autonagar-gajuwaka",
+    title: "Warehouse for Lease in Visakhapatnam: NH-16, Autonagar, and Gajuwaka Logistics Corridors"
+  },
+  {
+    slug: "automotive-showroom-highway-commercial-land-lease-nh16",
+    title: "Automotive Showroom Highway Commercial Land Lease on NH-16: Frontage, Setbacks & 3S Mandates"
+  }
+];
+
+const faqs = [
+  {
+    question: "What are commercial warehouse lease rates along the NH-16 corridor in Visakhapatnam?",
+    answer: "Per NMB Leasing Solutions location benchmarks, PEB logistics warehouses along Anandapuram, Tagarapuvalasa, Bhogapuram, and Pendurthi lease at ₹20 to ₹40 per sq.ft per month, while Sheela Nagar ranges from ₹16 to ₹24 per sq.ft."
+  },
+  {
+    question: "How does Bhogapuram International Airport impact NH-16 commercial leasing?",
+    answer: "Operationalization of Bhogapuram International Airport and the 793-acre GMR Aerocity drives sustained demand for air-cargo transit sheds, aviation EPC offices, highway retail, and hospitality along Tagarapuvalasa and Anandapuram."
+  },
+  {
+    question: "Can automotive 3S dealerships lease commercial highway plots on NH-16?",
+    answer: "Yes. National automotive dealerships and heavy equipment yards regularly execute 5 to 15-year commercial land leases between Anandapuram and Tagarapuvalasa with NHAI highway access setbacks."
+  },
+  {
+    question: "Which NH-16 node is closest to Visakhapatnam Airport and Port for city distribution?",
+    answer: "Sheela Nagar (₹16 to ₹24/sq.ft warehouse) sits directly on the airport-to-Gajuwaka logistics link, making it ideal for fast-turnaround urban 3PL and container staging."
+  },
+  {
+    question: "Why is Anandapuram Junction a major logistics node on NH-16?",
+    answer: "Anandapuram connects NH-16 directly to the Outer Ring Road and Pendurthi bypass, enabling 40-foot multi-axle trailers to bypass central city traffic."
+  },
+  {
+    question: "What is the typical lease term for NH-16 commercial land and container yards?",
+    answer: "Highway commercial land and open container yards along NH-16 typically use 5 to 15-year registered ground leases with a 36 to 60-month lock-in and periodic rent escalations."
+  },
+  {
+    question: "What approvals are required before leasing commercial highway land in Andhra Pradesh?",
+    answer: "Occupiers should verify non-agricultural land conversion (NALA), clear single-owner title/EC, NHAI service-road access, and local VMRDA/GVMC zoning compliance."
+  },
+  {
+    question: "Does NMB Leasing charge brokerage to tenants on NH-16 corridor leases?",
+    answer: "No. NMB Leasing Solutions advises corporate logistics, retail, and automotive occupiers on NH-16 corridor mandates with zero tenant brokerage."
+  }
+];
+
+const whatsappUrl = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20Solutions%2C%20I%20am%20looking%20for%20commercial%20property%20or%20warehouse%20space%20on%20the%20NH-16%20corridor.";
+---
+
+<Layout
+  title="NH-16 Commercial Corridor: Anandapuram to Bhogapuram Lease Guide | NMB Leasing"
+  description="Commercial property, PEB warehouses, highway showrooms, and commercial land for lease along the Visakhapatnam NH-16 corridor (Anandapuram, Tagarapuvalasa, Bhogapuram, Sheela Nagar, Pendurthi)."
+>
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-400 mb-5 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <a href="/locations" class="hover:text-amber-400 transition-colors">Locations</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">NH-16 Corridor</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        <span>Visakhapatnam Highway &amp; Aerotropolis Belt</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight max-w-4xl mb-6">
+        NH-16 Commercial Corridor: Anandapuram to Bhogapuram Lease Guide
+      </h1>
+
+      <div class="bg-slate-900/90 border border-amber-400/30 rounded-2xl p-5 sm:p-6 max-w-4xl shadow-xl">
+        <div class="text-[10.5px] font-black uppercase tracking-widest text-amber-400 mb-1.5">
+          Executive Summary
+        </div>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
+          NMB Leasing Solutions advises logistics operators, automotive 3S dealerships, and enterprise occupiers across the Visakhapatnam NH-16 commercial corridor—spanning Sheela Nagar, Pendurthi, Anandapuram, Tagarapuvalasa, and Bhogapuram. Warehouse rents range from ₹16–40 per sq.ft, highway retail ranges from ₹38–90 per sq.ft, and commercial plots lease at ₹16–40 per sq.ft.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+
+    <!-- Narrative Section -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Five Strategic Nodes Along the Visakhapatnam NH-16 Growth Belt
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        The NH-16 commercial corridor forms Visakhapatnam's primary freight, automotive, and aerotropolis spine. On the western and airport approach, <strong>Sheela Nagar</strong> and <strong>Pendurthi</strong> anchor urban distribution hubs, container staging yards, and Outer Ring Road logistics access without inner-city heavy-vehicle restrictions.
+      </p>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        Moving north along the six-lane expressway, <strong>Anandapuram Junction</strong> serves as the multimodal interchange for regional 3PL fulfillment and 3S automotive dealerships, while <strong>Tagarapuvalasa</strong> and <strong>Bhogapuram</strong> form the northern gateway to the new international airport and GMR Aerocity.
+      </p>
+    </section>
+
+    <!-- Per-Node Rate Table -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-5">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Verified Corridor Rates
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          NH-16 Per-Node Commercial Lease Benchmarks
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+              <th class="p-3.5 sm:p-4">Corridor Node</th>
+              <th class="p-3.5 sm:p-4">Warehouse rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Retail rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Commercial Land rate (₹/sq.ft/mo)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {corridorNodes.map((node, idx) => node && (
+              <tr class={`hover:bg-amber-50/30 ${idx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}`}>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-900">
+                  <a href={`/locations/${node.slug}`} class="hover:text-amber-600 transition-colors">{node.name}</a>
+                </td>
+                <td class="p-3.5 sm:p-4 font-black text-amber-700">₹{node.warehouseRent}</td>
+                <td class="p-3.5 sm:p-4 font-semibold text-slate-700">₹{node.retailRent}</td>
+                <td class="p-3.5 sm:p-4 font-semibold text-slate-700">{node.landRent}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Bhogapuram Airport Impact -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Bhogapuram International Airport &amp; GMR Aerocity Impact
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        With Bhogapuram International Airport and the 793-acre GMR Aerocity transforming northern Visakhapatnam into an aviation and cargo gateway, corporate demand along Tagarapuvalasa and Anandapuram has shifted toward compliant, long-tenure leases. Air-cargo handlers, EPC contractors, aviation support desks, and highway hospitality brands are prioritizing pre-cleared commercial plots and ready PEB sheds with direct NH-16 service-road access.
+      </p>
+    </section>
+
+    <!-- Internal Links: 5 Corridor Location Pages + 3 NH-16 Blog Posts -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h2 class="text-lg font-black text-slate-900 border-l-4 border-amber-500 pl-3 mb-4">
+            5 NH-16 Corridor Location Hubs
+          </h2>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            {corridorNodes.map((node) => node && (
+              <li>
+                <a href={`/locations/${node.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                  {node.name}, {node.city} — {node.zone}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-lg font-black text-slate-900 border-l-4 border-amber-500 pl-3 mb-4">
+            NH-16 Research &amp; Market Guides
+          </h2>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            {nh16Blogs.map((post) => (
+              <li>
+                <a href={`/blog/${post.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                  {post.title} →
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-6">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Frequently asked questions
+      </h2>
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-5 open:bg-white open:shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer list-none font-bold text-slate-900 text-xs sm:text-sm">
+              <span>{faq.question}</span>
+              <span class="text-amber-600 font-black ml-4 shrink-0 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
+              {faq.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-7 sm:p-10 border border-amber-500/25 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <h2 class="text-xl sm:text-2xl font-black">Explore NH-16 Corridor Commercial Mandates</h2>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-xl">
+          Speak with our Dwarakanagar advisory desk for highway frontage plots, PEB warehouses, and Bhogapuram airport zone listings.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          WhatsApp Advisory Desk
+        </a>
+        <a href="tel:+917989697898" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 px-5 rounded-xl border border-slate-700 transition-all">
+          Call +91 79896 97898
+        </a>
+        <a href="/requirement-wizard" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          Requirement Wizard →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://nmbleasingsolutions.com/locations/nh-16-corridor#webpage",
+    "url": "https://nmbleasingsolutions.com/locations/nh-16-corridor",
+    "name": "NH-16 Commercial Corridor: Anandapuram to Bhogapuram Lease Guide",
+    "description": "Commercial property, PEB warehouses, and highway commercial land for lease along the Visakhapatnam NH-16 corridor.",
+    "isPartOf": { "@id": "https://nmbleasingsolutions.com/#website" },
+    "about": { "@id": "https://nmbleasingsolutions.com/#organization" },
+    "mainEntity": {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+      }))
+    }
+  })} />
+</Layout>

@@ -1,0 +1,260 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS } from '../../data/locations';
+
+const officeRents = LOCATIONS.filter((l) => l.officeRent && l.officeRent !== 'NA').map((l) => l.officeRent);
+const retailRents = LOCATIONS.filter((l) => l.retailRent && l.retailRent !== 'NA').map((l) => l.retailRent);
+const warehouseRents = LOCATIONS.filter(
+  (l) => l.warehouseRent && l.warehouseRent !== 'NA' && !l.warehouseRent.toLowerCase().includes('no warehouse')
+).map((l) => l.warehouseRent);
+
+const categoryMatrix = [
+  {
+    category: "Office Space (Bare-Shell & Plug-and-Play)",
+    hubUrl: "/commercial-spaces/office-space-for-lease",
+    rateRange: `₹${officeRents.length ? '20 to 85 (Bare-Shell) · ₹70 to 120 (Plug & Play)' : 'On Request'}`,
+    leaseTerm: "11-Month Leave & License or 3 to 9-Year Registered Lease",
+    submarkets: "Dwarakanagar, Siripuram, Madhurawada, Rushikonda, VIP Road, Benz Circle (Vijayawada)"
+  },
+  {
+    category: "Retail Space (Showrooms & Shops)",
+    hubUrl: "/commercial-spaces/retail-space-for-lease",
+    rateRange: `₹${retailRents.length ? '38 to 200' : 'On Request'}`,
+    leaseTerm: "3 to 9-Year Registered Lease (36 to 60-Month Lock-In)",
+    submarkets: "VIP Road, Siripuram, Dwarakanagar, MVP Colony, Jagadamba Junction, MG Road (Vijayawada)"
+  },
+  {
+    category: "Warehouse & PEB Industrial Sheds",
+    hubUrl: "/commercial-spaces/warehouse-for-lease",
+    rateRange: `₹${warehouseRents.length ? '16 to 40' : 'On Request'}`,
+    leaseTerm: "3 to 9-Year Registered Lease (36 to 60-Month Lock-In)",
+    submarkets: "Autonagar, Gajuwaka, Anandapuram, Pendurthi, Bhogapuram, Atchutapuram, Parawada"
+  },
+  {
+    category: "Standalone Commercial Buildings (G+3 / G+4)",
+    hubUrl: "/commercial-spaces/commercial-building-for-lease",
+    rateRange: "₹45 to 150",
+    leaseTerm: "5 to 9-Year Registered Lease (36-Month Lock-In)",
+    submarkets: "Dwarakanagar, Siripuram, Madhurawada, MVP Colony, Asilmetta, Benz Circle"
+  },
+  {
+    category: "Commercial Highway Land & Yards",
+    hubUrl: "/locations/nh-16-corridor",
+    rateRange: "₹13 to 40",
+    leaseTerm: "5 to 15-Year Long-Term Ground Lease",
+    submarkets: "Anandapuram, Tagarapuvalasa, Bhogapuram, Sheela Nagar, Enikepadu"
+  }
+];
+
+const faqs = [
+  {
+    question: "What is the difference between a commercial lease and a commercial rent agreement in AP?",
+    answer: "Commercial rent typically uses an 11-month Leave & License agreement under Section 52 of the Indian Easements Act, 1882, while a commercial lease spans 3 to 9+ years via a compulsorily registered deed under the Transfer of Property Act, 1882."
+  },
+  {
+    question: "What are the stamp duty and registration charges for commercial leases in Andhra Pradesh?",
+    answer: "Under G.O.Ms. No. 588, commercial lease stamp duty is 1% of Average Annual Rent (A.A.R.) for 1–5 year terms and 2% for 5–10 year terms. Under G.O.Ms. No. 463, the registration fee is 0.1% of A.A.R."
+  },
+  {
+    question: "What security deposit is required for commercial property in Visakhapatnam?",
+    answer: "Standard commercial security deposits in Visakhapatnam and Vijayawada range from 3 to 6 months of base rent depending on asset class, lease duration, and fit-out investment."
+  },
+  {
+    question: "Does NMB Leasing Solutions charge brokerage to corporate tenants?",
+    answer: "No. NMB Leasing Solutions works with zero upfront fees and zero tenant brokerage on commercial office, retail, warehouse, and standalone building mandates."
+  },
+  {
+    question: "What is a standard lock-in period and rent escalation in AP commercial leases?",
+    answer: "Registered commercial leases typically include a 24 to 36-month mutual lock-in period and either a 5% annual or 15% triennial rent escalation clause."
+  },
+  {
+    question: "Which cities in Andhra Pradesh does NMB Leasing cover?",
+    answer: "Headquartered in Dwarakanagar, Visakhapatnam, NMB Leasing advises occupiers across Visakhapatnam, Vijayawada, Kakinada, Rajahmundry, Guntur, Vizianagaram, Srikakulam, Tirupati, and Eluru."
+  },
+  {
+    question: "What compliance documents do corporate tenants verify before signing a lease?",
+    answer: "Occupiers should verify clear landlord title/Encumbrance Certificate (EC), sanctioned GVMC or municipal commercial plan, Occupancy Certificate, Fire NOC, and sanctioned HT/3-phase power load."
+  },
+  {
+    question: "Can startups and small teams lease commercial space without a 3-year lock-in?",
+    answer: "Yes. Furnished plug-and-play offices and compact retail units are frequently structured under flexible 11-month Leave & License agreements or shorter 12 to 24-month terms."
+  }
+];
+
+const whatsappUrl = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20Solutions%2C%20I%20am%20looking%20for%20commercial%20property%20for%20lease%20in%20Andhra%20Pradesh.";
+---
+
+<Layout
+  title="Commercial Property for Lease in Visakhapatnam, Vijayawada & AP | NMB Leasing"
+  description="Master directory for commercial property, office space, retail showrooms, PEB warehouses, and G+3 buildings for lease across Visakhapatnam, Vijayawada, and Andhra Pradesh."
+>
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-400 mb-5 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <a href="/commercial-spaces" class="hover:text-amber-400 transition-colors">Commercial Spaces</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Commercial Property for Lease</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        <span>Andhra Pradesh Master Leasing Directory</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight max-w-4xl mb-6">
+        Commercial Property for Lease in Visakhapatnam, Vijayawada &amp; Andhra Pradesh
+      </h1>
+
+      <div class="bg-slate-900/90 border border-amber-400/30 rounded-2xl p-5 sm:p-6 max-w-4xl shadow-xl">
+        <div class="text-[10.5px] font-black uppercase tracking-widest text-amber-400 mb-1.5">
+          Executive Summary
+        </div>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
+          NMB Leasing Solutions is a Visakhapatnam-based commercial real estate consultancy advising occupiers on commercial property for lease across Andhra Pradesh. Whether you need Grade-A offices, high-street retail showrooms, standalone G+3 buildings, PEB warehouses, or NH-16 commercial land, use our specialist hubs below to compare verified submarket rates and lease terms.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+
+    <!-- Category Matrix Table -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-5">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Asset Class Overview
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Commercial Real Estate Category Matrix
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+              <th class="p-3.5 sm:p-4">Asset Category</th>
+              <th class="p-3.5 sm:p-4">Typical rate range (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Typical lease term</th>
+              <th class="p-3.5 sm:p-4">Primary submarkets</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {categoryMatrix.map((row, idx) => (
+              <tr class={`hover:bg-amber-50/30 ${idx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}`}>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-900">
+                  <a href={row.hubUrl} class="text-amber-700 hover:text-amber-800 underline">{row.category}</a>
+                </td>
+                <td class="p-3.5 sm:p-4 font-black text-slate-800">{row.rateRange}</td>
+                <td class="p-3.5 sm:p-4 text-slate-700">{row.leaseTerm}</td>
+                <td class="p-3.5 sm:p-4 text-slate-600 text-xs">{row.submarkets}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Specialist Hub Routing -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-6">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Specialist Category Hubs
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Explore Specialist Leasing Hubs
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href="/commercial-spaces/office-space-for-lease" class="p-5 rounded-2xl border border-slate-200 hover:border-amber-400 bg-slate-50/60 hover:bg-amber-50/30 transition-all block space-y-1.5">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-700">Hub 1 · Corporate</div>
+          <div class="text-base font-black text-slate-900">Office Space for Lease →</div>
+          <p class="text-xs text-slate-600">Bare-shell &amp; plug-and-play office rates across Visakhapatnam and Vijayawada.</p>
+        </a>
+        <a href="/commercial-spaces/warehouse-for-lease" class="p-5 rounded-2xl border border-slate-200 hover:border-amber-400 bg-slate-50/60 hover:bg-amber-50/30 transition-all block space-y-1.5">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-700">Hub 2 · Industrial</div>
+          <div class="text-base font-black text-slate-900">Warehouse &amp; PEB Sheds →</div>
+          <p class="text-xs text-slate-600">Logistics godowns and PEB industrial sheds along NH-16, Autonagar, and Parawada.</p>
+        </a>
+        <a href="/commercial-spaces/retail-space-for-lease" class="p-5 rounded-2xl border border-slate-200 hover:border-amber-400 bg-slate-50/60 hover:bg-amber-50/30 transition-all block space-y-1.5">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-700">Hub 4 · High-Street</div>
+          <div class="text-base font-black text-slate-900">Retail Space &amp; Showrooms →</div>
+          <p class="text-xs text-slate-600">Flagship showrooms and neighborhood retail shops in Siripuram, VIP Road, and MVP Colony.</p>
+        </a>
+        <a href="/commercial-spaces/commercial-building-for-lease" class="p-5 rounded-2xl border border-slate-200 hover:border-amber-400 bg-slate-50/60 hover:bg-amber-50/30 transition-all block space-y-1.5">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-700">Hub 5 · Standalone</div>
+          <div class="text-base font-black text-slate-900">Commercial Buildings (G+3 / G+4) →</div>
+          <p class="text-xs text-slate-600">Whole-building leases for hospitals, banks, institutes, and regional headquarters.</p>
+        </a>
+        <a href="/locations/nh-16-corridor" class="p-5 rounded-2xl border border-slate-200 hover:border-amber-400 bg-slate-50/60 hover:bg-amber-50/30 transition-all block space-y-1.5">
+          <div class="text-xs font-black uppercase tracking-wider text-amber-700">Hub 6 · Growth Belt</div>
+          <div class="text-base font-black text-slate-900">NH-16 Commercial Corridor →</div>
+          <p class="text-xs text-slate-600">Anandapuram to Bhogapuram highway yards, airport logistics, and commercial plots.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-6">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Frequently asked questions
+      </h2>
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-5 open:bg-white open:shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer list-none font-bold text-slate-900 text-xs sm:text-sm">
+              <span>{faq.question}</span>
+              <span class="text-amber-600 font-black ml-4 shrink-0 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
+              {faq.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-7 sm:p-10 border border-amber-500/25 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <h2 class="text-xl sm:text-2xl font-black">Consult Our Commercial Leasing Desk</h2>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-xl">
+          Direct landlord coordination across Visakhapatnam, Vijayawada, and Andhra Pradesh. Zero brokerage for tenants.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          WhatsApp Advisory Desk
+        </a>
+        <a href="tel:+917989697898" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 px-5 rounded-xl border border-slate-700 transition-all">
+          Call +91 79896 97898
+        </a>
+        <a href="/requirement-wizard" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          Requirement Wizard →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://nmbleasingsolutions.com/commercial-spaces/commercial-property-for-lease#webpage",
+    "url": "https://nmbleasingsolutions.com/commercial-spaces/commercial-property-for-lease",
+    "name": "Commercial Property for Lease in Visakhapatnam, Vijayawada & Andhra Pradesh",
+    "description": "Master commercial property leasing hub covering offices, retail showrooms, warehouses, G+3 buildings, and highway land in Andhra Pradesh.",
+    "isPartOf": { "@id": "https://nmbleasingsolutions.com/#website" },
+    "about": { "@id": "https://nmbleasingsolutions.com/#organization" },
+    "mainEntity": {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+      }))
+    }
+  })} />
+</Layout>

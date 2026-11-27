@@ -1,0 +1,259 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS } from '../../data/locations';
+import { COMMERCIAL_SPACES } from '../../data/commercialSpaces';
+
+const corridorNodes = [
+  'Autonagar',
+  'Gajuwaka',
+  'Pendurthi',
+  'Anandapuram',
+  'Tagarapuvalasa',
+  'Bhogapuram',
+  'Atchutapuram',
+  'Parawada',
+];
+
+const locationMap = new Map(LOCATIONS.map((l) => [l.name.toLowerCase(), l]));
+const pebMap = new Map(
+  COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('peb-industrial-shed-for-lease-in-')).map((c) => [
+    c.locationName.toLowerCase(),
+    c,
+  ])
+);
+
+const rateRows = corridorNodes
+  .map((node) => {
+    const loc = locationMap.get(node.toLowerCase());
+    if (!loc || !loc.warehouseRent || loc.warehouseRent === 'NA' || loc.warehouseRent.toLowerCase().includes('no warehouse')) {
+      return null;
+    }
+    const peb = pebMap.get(node.toLowerCase());
+    return {
+      name: loc.name,
+      slug: loc.slug,
+      warehouseRent: loc.warehouseRent,
+      pebRent: peb ? peb.rentalRate : 'Build-to-Suit Quote',
+      notes: `${loc.zone} · 30ft clear height & multi-axle container apron`,
+    };
+  })
+  .filter(Boolean);
+
+const warehouseSpokes = COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('warehouse-for-lease-in-'));
+const pebSpokes = COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('peb-industrial-shed-for-lease-in-'));
+
+const faqs = [
+  {
+    question: "What is the minimum lease term for a warehouse in Visakhapatnam?",
+    answer: "Commercial warehouses and PEB industrial sheds in Visakhapatnam typically carry a 3 to 9-year registered lease deed with a 24 to 36-month lock-in period and 5% annual or 15% triennial rent escalation."
+  },
+  {
+    question: "What is the difference between a standard godown and a PEB warehouse?",
+    answer: "A standard RCC or brick godown is suited for regional stockists and light storage, whereas a Pre-Engineered Building (PEB) warehouse offers 30ft+ clear ceiling height, wide column-free spans, heavy-duty FM2 flooring, dock levelers, and EOT crane provisions for 3PL and manufacturing."
+  },
+  {
+    question: "What power load is available in Autonagar, Gajuwaka, and Parawada warehouses?",
+    answer: "Industrial corridors such as Autonagar, Gajuwaka, Atchutapuram, and Parawada support dedicated High-Tension (HT) transformer sanctions and 100% diesel generator (DG) backup for cold storage and automated racking."
+  },
+  {
+    question: "Do NH-16 warehouses support 40-foot container truck and dock access?",
+    answer: "Yes. Grade-A logistics facilities along NH-16 (Anandapuram, Pendurthi, Sheela Nagar, and Autonagar) include multi-axle container turning aprons, raised loading docks, and hydraulic dock leveler bays."
+  },
+  {
+    question: "Is GST applicable on commercial warehouse rent in Andhra Pradesh?",
+    answer: "Yes. Commercial warehouse and industrial shed leasing is subject to 18% GST when the landlord is GST-registered, which registered corporate tenants and 3PL operators typically offset via Input Tax Credit (ITC)."
+  },
+  {
+    question: "Which Visakhapatnam corridors are best suited for 3PL and e-commerce fulfillment?",
+    answer: "Autonagar and Sheela Nagar suit city-hub distribution near Visakhapatnam Port and the airport, while Anandapuram, Pendurthi, and Bhogapuram serve large-format NH-16 regional fulfillment and air-cargo transit."
+  },
+  {
+    question: "What security deposit is standard for industrial and warehouse leases?",
+    answer: "Landlords across Visakhapatnam and Vijayawada industrial zones generally require 3 to 6 months of base rent as a refundable interest-free security deposit."
+  },
+  {
+    question: "Does NMB Leasing charge brokerage to warehouse tenants?",
+    answer: "No. NMB Leasing Solutions coordinates site inspections, power/Fire NOC checks, and lease structuring with zero brokerage for corporate occupiers and 3PL operators."
+  }
+];
+
+const whatsappUrl = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20Solutions%2C%20I%20am%20looking%20for%20warehouse%20or%20PEB%20industrial%20space%20for%20lease%20in%20Andhra%20Pradesh.";
+---
+
+<Layout
+  title="Warehouse & Industrial Space for Lease on Visakhapatnam NH-16 | NMB Leasing"
+  description="Lease PEB warehouses, logistics godowns, and industrial sheds across Autonagar, Gajuwaka, Anandapuram, Pendurthi, Atchutapuram, and Parawada. Rates ₹16 to ₹40/sq.ft."
+>
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-400 mb-5 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <a href="/commercial-spaces" class="hover:text-amber-400 transition-colors">Commercial Spaces</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Warehouse for Lease</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        <span>Andhra Pradesh Industrial &amp; Logistics Hub</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight max-w-4xl mb-6">
+        Warehouse &amp; Industrial Space for Lease on the Visakhapatnam NH-16 Corridor
+      </h1>
+
+      <div class="bg-slate-900/90 border border-amber-400/30 rounded-2xl p-5 sm:p-6 max-w-4xl shadow-xl">
+        <div class="text-[10.5px] font-black uppercase tracking-widest text-amber-400 mb-1.5">
+          Executive Summary
+        </div>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
+          NMB Leasing Solutions advises 3PL operators, manufacturers, and distributors on warehouse and industrial space for lease along the Visakhapatnam NH-16 corridor. Standard logistics warehouses across Autonagar, Gajuwaka, Atchutapuram, and Parawada lease at ₹20–30 per sq.ft, while NH-16 highway nodes (Anandapuram, Pendurthi, Bhogapuram) range from ₹20–40 per sq.ft, alongside Pre-Engineered Building (PEB) industrial sheds.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+
+    <!-- Rate Table -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-5">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Corridor Rental Benchmarks
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Warehouse &amp; PEB Industrial Shed Rates by Corridor Node
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+              <th class="p-3.5 sm:p-4">Corridor Node</th>
+              <th class="p-3.5 sm:p-4">Warehouse rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">PEB shed rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Ceiling height / access notes</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {rateRows.map((row, idx) => row && (
+              <tr class={`hover:bg-amber-50/30 ${idx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}`}>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-900">
+                  <a href={`/locations/${row.slug}`} class="hover:text-amber-600 transition-colors">{row.name}</a>
+                </td>
+                <td class="p-3.5 sm:p-4 font-black text-amber-700">₹{row.warehouseRent}</td>
+                <td class="p-3.5 sm:p-4 font-semibold text-slate-700">{row.pebRent}</td>
+                <td class="p-3.5 sm:p-4 text-slate-600 text-xs">{row.notes}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Spokes Section -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-8">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Dedicated Logistics &amp; Industrial Spokes
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Warehouse &amp; PEB Industrial Submarkets
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-base font-black text-slate-900 border-l-4 border-amber-500 pl-3 mb-4">
+            Warehouses for Lease ({warehouseSpokes.length} Corridors)
+          </h3>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            {warehouseSpokes.map((item) => (
+              <li>
+                <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                  {item.locationName} ({item.cityName}) — {item.rentalRate}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-base font-black text-slate-900 border-l-4 border-amber-500 pl-3 mb-4">
+            PEB Industrial Sheds for Lease ({pebSpokes.length} Corridors)
+          </h3>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            {pebSpokes.map((item) => (
+              <li>
+                <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                  {item.locationName} ({item.cityName}) — {item.rentalRate}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-6">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Frequently asked questions
+      </h2>
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-5 open:bg-white open:shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer list-none font-bold text-slate-900 text-xs sm:text-sm">
+              <span>{faq.question}</span>
+              <span class="text-amber-600 font-black ml-4 shrink-0 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
+              {faq.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-7 sm:p-10 border border-amber-500/25 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <h2 class="text-xl sm:text-2xl font-black">Source Verified Warehousing on NH-16</h2>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-xl">
+          Share your clear height, dock leveler, and power load specs with our Dwarakanagar industrial leasing desk.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          WhatsApp Advisory Desk
+        </a>
+        <a href="tel:+917989697898" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 px-5 rounded-xl border border-slate-700 transition-all">
+          Call +91 79896 97898
+        </a>
+        <a href="/requirement-wizard" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all">
+          Requirement Wizard →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://nmbleasingsolutions.com/commercial-spaces/warehouse-for-lease#webpage",
+    "url": "https://nmbleasingsolutions.com/commercial-spaces/warehouse-for-lease",
+    "name": "Warehouse & Industrial Space for Lease on the Visakhapatnam NH-16 Corridor",
+    "description": "PEB warehouses, logistics godowns, and industrial sheds for lease across Visakhapatnam NH-16, Autonagar, Gajuwaka, Anandapuram, and Parawada.",
+    "isPartOf": { "@id": "https://nmbleasingsolutions.com/#website" },
+    "about": { "@id": "https://nmbleasingsolutions.com/#organization" },
+    "mainEntity": {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": { "@type": "Answer", "text": f.answer }
+      }))
+    }
+  })} />
+</Layout>
