@@ -1,0 +1,330 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { LOCATIONS } from '../../data/locations';
+import { COMMERCIAL_SPACES } from '../../data/commercialSpaces';
+
+const officeLocations = LOCATIONS.filter((loc) => loc.officeRent && loc.officeRent !== 'NA');
+const locationZoneMap = new Map(LOCATIONS.map((loc) => [loc.name.toLowerCase(), loc.zone]));
+
+const bareShellSpokes = COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('office-space-for-rent-in-'));
+const plugAndPlaySpokes = COMMERCIAL_SPACES.filter((c) => c.slug.startsWith('plug-and-play-office-for-rent-in-'));
+
+const vizagBareShell = bareShellSpokes.filter((c) => c.cityName === 'Visakhapatnam');
+const vizagPlugAndPlay = plugAndPlaySpokes.filter((c) => c.cityName === 'Visakhapatnam');
+
+const vijayawadaBareShell = bareShellSpokes.filter((c) => c.cityName === 'Vijayawada');
+const vijayawadaPlugAndPlay = plugAndPlaySpokes.filter((c) => c.cityName === 'Vijayawada');
+
+const kakinadaOfficeHubs = LOCATIONS.filter((l) => l.city === 'Kakinada' && l.officeRent && l.officeRent !== 'NA');
+
+const faqs = [
+  {
+    question: "What is the average office rent in Visakhapatnam?",
+    answer: "Grade-A bare-shell office space in Visakhapatnam typically ranges from ₹40 to ₹80 per sq.ft per month across Dwarakanagar, Siripuram, VIP Road, Madhurawada, and Rushikonda, while furnished plug-and-play offices range from ₹70 to ₹120 per sq.ft per month."
+  },
+  {
+    question: "What is the difference between bare-shell and plug-and-play office space?",
+    answer: "Bare-shell office space provides an unfinished commercial floorplate with basic power and HVAC provisions, allowing custom corporate fit-outs on 3 to 9-year registered leases. Plug-and-play offices come pre-fitted with workstations, cabins, conference rooms, and fiber connectivity for immediate move-in."
+  },
+  {
+    question: "How long is a typical commercial office lease in Andhra Pradesh?",
+    answer: "Standard registered commercial office leases in Andhra Pradesh run 3 to 9 years with a 24 to 36-month lock-in period and 5% annual or 15% triennial rent escalation. Short-term flexible setups use 11-month Leave & License agreements."
+  },
+  {
+    question: "What is an 11-month Leave & License agreement?",
+    answer: "An 11-month Leave & License agreement under Section 52 of the Indian Easements Act, 1882 grants revocable permission to occupy a commercial office without creating long-term tenancy rights, and is exempt from compulsory Sub-Registrar registration under Section 17(1)(d) of the Registration Act, 1908."
+  },
+  {
+    question: "How much does office fitout cost in Visakhapatnam?",
+    answer: "Corporate interior fit-out capex for a bare-shell office in Visakhapatnam averages around ₹1,800 per sq.ft with a 60 to 90-day execution lead time. For tenures under 36 months, plug-and-play offices often result in lower total 3-year cash outflow by avoiding upfront interior capex."
+  },
+  {
+    question: "Do you charge brokerage to tenants?",
+    answer: "No. NMB Leasing Solutions operates with zero upfront fees and zero tenant brokerage on verified commercial office mandates across Visakhapatnam, Vijayawada, and Andhra Pradesh."
+  },
+  {
+    question: "What documents do I need to lease an office in Andhra Pradesh?",
+    answer: "Corporate tenants typically provide Certificate of Incorporation, company PAN, GST registration, Board Resolution / authorization letter, and authorized signatory KYC. For registered leases over 11 months, biometric attendance is required at the Sub-Registrar Office."
+  },
+  {
+    question: "Can I get a short-term furnished office on lease?",
+    answer: "Yes. Furnished plug-and-play offices in Dwarakanagar, Siripuram, Madhurawada, Rushikonda, and Benz Circle (Vijayawada) are available on 11-month Leave & License or 24-month agreements for 10 to 50+ seat teams."
+  }
+];
+
+const whatsappUrl = "https://wa.me/917989697898?text=Hello%20NMB%20Leasing%20Solutions%2C%20I%20am%20looking%20for%20commercial%20office%20space%20for%20lease%20in%20Andhra%20Pradesh.";
+---
+
+<Layout
+  title="Office Space for Lease in Visakhapatnam & Andhra Pradesh | NMB Leasing"
+  description="Corporate office space for lease and rent across Visakhapatnam (Dwarakanagar, Siripuram, Madhurawada, Rushikonda) and Vijayawada (Benz Circle, MG Road). Bare-shell ₹40–80/sq.ft, plug-and-play ₹70–120/sq.ft."
+>
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-14 px-4 sm:px-6 lg:px-8 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto">
+      <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs text-slate-400 mb-5 font-medium">
+        <a href="/" class="hover:text-amber-400 transition-colors">Home</a>
+        <span class="text-slate-600">/</span>
+        <a href="/commercial-spaces" class="hover:text-amber-400 transition-colors">Commercial Spaces</a>
+        <span class="text-slate-600">/</span>
+        <span class="text-amber-300 font-semibold">Office Space for Lease</span>
+      </nav>
+
+      <div class="inline-flex items-center gap-2 bg-amber-400/10 border border-amber-400/30 text-amber-300 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+        <span>Andhra Pradesh Office Leasing Hub</span>
+      </div>
+
+      <!-- 1. H1 -->
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white leading-tight tracking-tight max-w-4xl mb-6">
+        Office Space for Lease in Visakhapatnam &amp; Andhra Pradesh
+      </h1>
+
+      <!-- 2. 40-60 Word Answer Capsule -->
+      <div class="bg-slate-900/90 border border-amber-400/30 rounded-2xl p-5 sm:p-6 max-w-4xl shadow-xl">
+        <div class="text-[10.5px] font-black uppercase tracking-widest text-amber-400 mb-1.5">
+          Executive Summary
+        </div>
+        <p class="text-xs sm:text-sm text-slate-200 leading-relaxed font-normal">
+          NMB Leasing Solutions advises corporate tenants on Grade-A office space for lease across Visakhapatnam's Dwarakanagar, Siripuram, Madhurawada, and Rushikonda corridors, and in Vijayawada's Benz Circle and MG Road business districts. Bare-shell offices range from ₹40–80 per sq.ft per month; plug-and-play offices range from ₹70–120 per sq.ft. Lease terms range from 3-year registered deeds to 11-month Leave &amp; License agreements.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-14">
+
+    <!-- 3. Submarket Rate Table (Strictly from src/data/locations.ts officeRent & plugAndPlayRent) -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-5">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Cross-Submarket Benchmarks
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Commercial Office Lease &amp; Rent Rates by Submarket
+        </h2>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+              <th class="p-3.5 sm:p-4">Submarket</th>
+              <th class="p-3.5 sm:p-4">Bare-shell rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Plug-and-play rate (₹/sq.ft/mo)</th>
+              <th class="p-3.5 sm:p-4">Notes</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            {officeLocations.map((loc, idx) => (
+              <tr class={`hover:bg-amber-50/30 ${idx % 2 === 1 ? 'bg-slate-50/50' : 'bg-white'}`}>
+                <td class="p-3.5 sm:p-4 font-bold text-slate-900">
+                  <a href={`/locations/${loc.slug}`} class="hover:text-amber-600 transition-colors">
+                    {loc.name}
+                  </a>
+                </td>
+                <td class="p-3.5 sm:p-4 font-black text-amber-700">₹{loc.officeRent}</td>
+                <td class="p-3.5 sm:p-4 font-semibold text-slate-700">
+                  {loc.plugAndPlayRent && loc.plugAndPlayRent !== 'NA' ? `₹${loc.plugAndPlayRent}` : 'Custom Fit-Out on Demand'}
+                </td>
+                <td class="p-3.5 sm:p-4 text-slate-600 text-xs">{loc.city} · {loc.zone}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 4. Section: Which office format fits your business? -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-4">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Which office format fits your business?
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        Choosing between a bare-shell commercial office lease and a furnished plug-and-play office depends on your occupancy horizon, headcount stability, and upfront capital budget. Bare-shell floorplates give enterprise teams and regional headquarters full architectural control over server cages, reception branding, and cabin layouts under 3 to 9-year registered lease deeds.
+      </p>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        In Visakhapatnam, interior fit-out capex for a bare-shell office averages roughly ₹1,800 per sq.ft alongside a 60 to 90-day contractor lead time. For tenures up to 36 months, furnished plug-and-play offices eliminate that upfront capex (₹0 fit-out outlay) and deliver day-1 operational readiness—making them the lower-risk choice for satellite teams, IT vendor pods, and growing branch offices.
+      </p>
+      <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+        Once an enterprise commits to a 48 to 60+ month horizon, the lower monthly base rent of a bare-shell lease typically amortizes the initial fit-out investment. Read our full 3-year financial model in{' '}
+        <a href="/blog/plug-and-play-office-space-in-vizag-vs-bare-shell-lease" class="text-amber-700 font-bold underline hover:text-amber-800">
+          Plug-and-Play Office Space vs Bare-Shell Lease in Visakhapatnam
+        </a>.
+      </p>
+    </section>
+
+    <!-- 5. Section: Office submarkets we advise on -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-8">
+      <div>
+        <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+          Dedicated Submarket Spokes
+        </span>
+        <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+          Office submarkets we advise on
+        </h2>
+      </div>
+
+      <!-- Visakhapatnam -->
+      <div class="space-y-4">
+        <h3 class="text-base sm:text-lg font-black text-slate-900 border-l-4 border-amber-500 pl-3">
+          Visakhapatnam Office Submarkets
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Bare-Shell &amp; Corporate Office Spaces</h4>
+            <ul class="space-y-2 text-xs sm:text-sm">
+              {vizagBareShell.map((item) => (
+                <li>
+                  <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                    {item.locationName} — {locationZoneMap.get(item.locationName.toLowerCase()) || 'Visakhapatnam Office Corridor'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Furnished Plug &amp; Play Offices</h4>
+            <ul class="space-y-2 text-xs sm:text-sm">
+              {vizagPlugAndPlay.map((item) => (
+                <li>
+                  <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                    {item.locationName} (Plug &amp; Play) — {locationZoneMap.get(item.locationName.toLowerCase()) || 'Visakhapatnam Office Corridor'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vijayawada -->
+      <div class="space-y-4 pt-4 border-t border-slate-100">
+        <h3 class="text-base sm:text-lg font-black text-slate-900 border-l-4 border-amber-500 pl-3">
+          Vijayawada Office Submarkets
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Bare-Shell &amp; Corporate Office Spaces</h4>
+            <ul class="space-y-2 text-xs sm:text-sm">
+              {vijayawadaBareShell.map((item) => (
+                <li>
+                  <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                    {item.locationName} — {locationZoneMap.get(item.locationName.toLowerCase()) || 'Vijayawada Business District'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Furnished Plug &amp; Play Offices</h4>
+            <ul class="space-y-2 text-xs sm:text-sm">
+              {vijayawadaPlugAndPlay.map((item) => (
+                <li>
+                  <a href={`/commercial-spaces/${item.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                    {item.locationName} (Plug &amp; Play) — {locationZoneMap.get(item.locationName.toLowerCase()) || 'Vijayawada Business District'}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kakinada -->
+      <div class="space-y-3 pt-4 border-t border-slate-100">
+        <h3 class="text-base sm:text-lg font-black text-slate-900 border-l-4 border-amber-500 pl-3">
+          Kakinada Office Submarkets
+        </h3>
+        <ul class="space-y-2 text-xs sm:text-sm">
+          {kakinadaOfficeHubs.map((hub) => (
+            <li>
+              <a href={`/locations/${hub.slug}`} class="text-slate-800 hover:text-amber-700 font-semibold transition-colors">
+                {hub.name} — {hub.zone} (₹{hub.officeRent}/sq.ft)
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Section: Frequently asked questions -->
+    <section class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/90 shadow-sm space-y-6">
+      <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+        Frequently asked questions
+      </h2>
+      <div class="space-y-4">
+        {faqs.map((faq) => (
+          <details class="group rounded-2xl border border-slate-200 bg-slate-50/70 p-5 open:bg-white open:shadow-sm transition-all">
+            <summary class="flex items-center justify-between cursor-pointer list-none font-bold text-slate-900 text-xs sm:text-sm">
+              <span>{faq.question}</span>
+              <span class="text-amber-600 font-black ml-4 shrink-0 group-open:rotate-45 transition-transform">+</span>
+            </summary>
+            <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mt-3 pt-3 border-t border-slate-100">
+              {faq.answer}
+            </p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <!-- 7. CTA: WhatsApp + phone + link to /requirement-wizard -->
+    <section class="bg-gradient-to-r from-[#030712] via-[#081426] to-[#0f2240] text-white rounded-3xl p-7 sm:p-10 border border-amber-500/25 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="space-y-2 text-center md:text-left">
+        <h2 class="text-xl sm:text-2xl font-black">Shortlist Office Space in Visakhapatnam or Vijayawada</h2>
+        <p class="text-xs sm:text-sm text-slate-300 max-w-xl">
+          Connect directly with our Dwarakanagar commercial advisory desk for floorplates, rent sheets, and site walkthroughs. Zero brokerage for tenants.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <a
+          href={whatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-[#25d366] hover:bg-[#20ba5a] text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all"
+        >
+          WhatsApp Advisory Desk
+        </a>
+        <a
+          href="tel:+917989697898"
+          class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 px-5 rounded-xl border border-slate-700 transition-all"
+        >
+          Call +91 79896 97898
+        </a>
+        <a
+          href="/requirement-wizard"
+          class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs py-3 px-5 rounded-xl shadow-lg transition-all"
+        >
+          Requirement Wizard →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. Schema: WebPage with nested FAQPage (no RealEstateAgent) -->
+  <script type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://nmbleasingsolutions.com/commercial-spaces/office-space-for-lease#webpage",
+    "url": "https://nmbleasingsolutions.com/commercial-spaces/office-space-for-lease",
+    "name": "Office Space for Lease in Visakhapatnam & Andhra Pradesh",
+    "description": "Corporate office space for lease and rent across Visakhapatnam and Vijayawada. Bare-shell and plug-and-play office rates, formats, and submarket spokes.",
+    "isPartOf": {
+      "@id": "https://nmbleasingsolutions.com/#website"
+    },
+    "about": {
+      "@id": "https://nmbleasingsolutions.com/#organization"
+    },
+    "mainEntity": {
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.question,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": f.answer
+        }
+      }))
+    }
+  })} />
+</Layout>
