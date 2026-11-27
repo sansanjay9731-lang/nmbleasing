@@ -24,17 +24,17 @@ export const COMMERCIAL_SPACES: CommercialSpacePage[] = [
     slug: "office-space-near-tcs-vizag",
     title: "Office Space for Rent Near TCS Vizag (Madhurawada & Rushikonda)",
     metaTitle: "Office Space for Rent Near TCS Vizag | Madhurawada & Rushikonda | NMB Leasing",
-    metaDescription: "Lease bare-shell (₹50–₹70/sq.ft) and furnished plug-and-play (₹70–₹100/sq.ft) office space within 5–15 minutes of TCS Rushikonda Hill No. 2 and Madhurawada IT Park, Visakhapatnam. Direct leasing desk.",
+    metaDescription: "Lease bare-shell (₹50 to ₹70/sq.ft) and furnished plug-and-play (₹70 to ₹100/sq.ft) office space within 5 to 15 minutes of TCS Rushikonda Hill No. 2 and Madhurawada IT Park, Visakhapatnam. Direct leasing desk.",
     categoryTitle: "Office Space Near TCS Vizag",
     locationName: "Madhurawada & Rushikonda",
     cityName: "Visakhapatnam",
     assetType: "Office",
     rentalRate: "₹50 to ₹100 per sq.ft",
-    description: "Commercial office spaces for IT vendors, staffing partners, and GCC teams within 5 to 15 minutes of TCS Rushikonda Hill No. 2 and the Madhurawada-Gambheeram IT corridor in Visakhapatnam. Bare-shell floorplates (1,200 to 25,000 sq.ft) lease at ₹50 to ₹70/sq.ft and furnished plug-and-play suites at ₹70 to ₹100/sq.ft with 100% DG backup and dual-ISP fiber.",
+    description: "Commercial office spaces for IT vendors, staffing partners, and GCC teams within 5 to 15 minutes of TCS Rushikonda Hill No. 2 and the Madhurawada-Gambheeram IT corridor in Visakhapatnam. Per NMB Leasing Solutions Advisory Desk records (November 2026), bare-shell floorplates (1,200 to 25,000 sq.ft) lease at ₹50 to ₹70/sq.ft and furnished plug-and-play suites at ₹70 to ₹100/sq.ft with 100% DG backup and dual-ISP fiber.",
     specs: {"typicalSizes": "1,200 sq.ft to 25,000 sq.ft", "powerBackup": "Dedicated HT Transformer & 100% DG Backup", "parking": "Dedicated Stilt & Basement Parking", "securityDeposit": "3 to 6 Months Rent", "lockInPeriod": "24 to 36 Months"},
     faqs: [
       {"question": "How close are NMB commercial office listings to TCS Vizag?", "answer": "Our Madhurawada and Rushikonda IT corridor listings are located within 5 to 15 minutes of TCS Pioneer Facility (Rushikonda Hill No. 2) and the upcoming 30-acre Gambheeram-Madhurawada campus."},
-      {"question": "What are the office rental rates near TCS in Madhurawada and Rushikonda?", "answer": "Bare-shell commercial floorplates near TCS Vizag range from ₹50 to ₹70 per sq.ft monthly, while furnished plug-and-play IT offices lease between ₹70 and ₹100 per sq.ft per month."},
+      {"question": "What are the office rental rates near TCS in Madhurawada and Rushikonda?", "answer": "Based on NMB Leasing Solutions Advisory Desk transaction records (as of November 2026), bare-shell commercial floorplates near TCS Vizag range from ₹50 to ₹70 per sq.ft monthly, while furnished plug-and-play IT offices lease between ₹70 and ₹100 per sq.ft per month."},
       {"question": "Can small vendor teams lease plug-and-play offices under an 11-month agreement?", "answer": "Yes. Agile 10 to 40-seat furnished pods near TCS Vizag can be leased under 11-month Leave and License agreements, while larger 5,000 to 25,000 sq.ft floorplates use 3 to 9-year registered lease deeds."},
       {"question": "How quickly can NMB Leasing arrange a site visit near TCS Vizag?", "answer": "From our Dwarakanagar advisory office, we coordinate guided walkthroughs in Madhurawada and Rushikonda within 2 to 4 hours of your WhatsApp inquiry, with zero brokerage for corporate tenants."}
     ]
