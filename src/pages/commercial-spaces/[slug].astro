@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { COMMERCIAL_SPACES, type CommercialSpacePage } from '../../data/commercialSpaces';
+import { LOCATIONS } from '../../data/locations';
 
 export function getStaticPaths() {
   return COMMERCIAL_SPACES.map((space) => ({
@@ -14,6 +15,11 @@ interface Props {
 }
 
 const { space } = Astro.props;
+
+const matchedLocation = LOCATIONS.find(
+  (l) => l.name.toLowerCase() === space.locationName.toLowerCase() && l.city.toLowerCase() === space.cityName.toLowerCase()
+);
+const showOfficeComparison = space.slug.startsWith('office-space-for-rent-in-') && matchedLocation;
 
 // Contextual WhatsApp pre-filled enquiry message
 const whatsappMsg = encodeURIComponent(
@@ -199,6 +205,51 @@ const relatedSpaces = COMMERCIAL_SPACES
             </a>
           </div>
         </section>
+
+        {showOfficeComparison && matchedLocation && (
+          <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-5">
+            <div>
+              <span class="text-xs font-bold text-amber-600 uppercase tracking-widest block mb-1">
+                Office Format Comparison
+              </span>
+              <h2 class="text-xl sm:text-2xl font-black text-slate-900">
+                Bare-Shell vs Plug-and-Play Office Space in {space.locationName}
+              </h2>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="bg-slate-900 text-white text-[11px] uppercase tracking-wider font-bold">
+                    <th class="p-3.5 sm:p-4">Office Format</th>
+                    <th class="p-3.5 sm:p-4">Monthly Rate in {space.locationName} (₹/sq.ft/mo)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100">
+                  <tr class="bg-white">
+                    <td class="p-3.5 sm:p-4 font-bold text-slate-900">Bare-Shell Corporate Office</td>
+                    <td class="p-3.5 sm:p-4 font-black text-amber-700">
+                      {matchedLocation.officeRent && matchedLocation.officeRent !== 'NA' ? `₹${matchedLocation.officeRent}` : 'Custom Pricing'}
+                    </td>
+                  </tr>
+                  <tr class="bg-slate-50/50">
+                    <td class="p-3.5 sm:p-4 font-bold text-slate-900">Furnished Plug-and-Play Office</td>
+                    <td class="p-3.5 sm:p-4 font-black text-slate-800">
+                      {matchedLocation.plugAndPlayRent && matchedLocation.plugAndPlayRent !== 'NA' ? `₹${matchedLocation.plugAndPlayRent}` : 'Custom Fit-Out on Demand'}
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Comparing submarkets across Andhra Pradesh? Explore our{' '}
+              <a href="/commercial-spaces/office-space-for-lease" class="text-amber-700 font-bold underline hover:text-amber-800">
+                Andhra Pradesh Office Space for Lease Hub →
+              </a>
+            </p>
+          </section>
+        )}
 
         <!-- FAQs -->
         <section class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm space-y-6">

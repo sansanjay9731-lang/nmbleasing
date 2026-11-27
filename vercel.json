@@ -87,6 +87,24 @@
       "source": "/property/:slug*",
       "destination": "/properties",
       "permanent": true
-    }
+    },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-siripuram", "destination": "/commercial-spaces/office-space-for-rent-in-siripuram", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-madhurawada", "destination": "/commercial-spaces/office-space-for-rent-in-madhurawada", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-vip-road", "destination": "/commercial-spaces/office-space-for-rent-in-vip-road", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-mvp-colony", "destination": "/commercial-spaces/office-space-for-rent-in-mvp-colony", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-seethammadhara", "destination": "/commercial-spaces/office-space-for-rent-in-seethammadhara", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-asilmetta", "destination": "/commercial-spaces/office-space-for-rent-in-asilmetta", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-cbm-compound", "destination": "/commercial-spaces/office-space-for-rent-in-cbm-compound", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-waltair-uplands", "destination": "/commercial-spaces/office-space-for-rent-in-waltair-uplands", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-gannavaram", "destination": "/commercial-spaces/office-space-for-rent-in-gannavaram", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-labbipet", "destination": "/commercial-spaces/office-space-for-rent-in-labbipet", "permanent": true },
+    { "source": "/commercial-spaces/plug-and-play-office-for-rent-in-gajuwaka", "destination": "/commercial-spaces/office-space-for-rent-in-gajuwaka", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-dwarakanagar", "destination": "/commercial-spaces/retail-showroom-for-rent-in-dwarakanagar", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-akkayyapalem", "destination": "/commercial-spaces/retail-showroom-for-rent-in-akkayyapalem", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-seethammadhara", "destination": "/commercial-spaces/retail-showroom-for-rent-in-seethammadhara", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-gopalapatnam", "destination": "/commercial-spaces/retail-showroom-for-rent-in-gopalapatnam", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-marripalem", "destination": "/commercial-spaces/retail-showroom-for-rent-in-marripalem", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-kancharapalem", "destination": "/commercial-spaces/retail-showroom-for-rent-in-kancharapalem", "permanent": true },
+    { "source": "/commercial-spaces/commercial-shop-for-rent-in-one-town", "destination": "/commercial-spaces/retail-showroom-for-rent-in-one-town", "permanent": true }
   ]
 }

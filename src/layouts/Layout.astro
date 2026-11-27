@@ -11,8 +11,13 @@ interface Props {
 const {
   title = "NMB Leasing Solutions | Commercial Property Consultants Visakhapatnam & AP",
   description = "Commercial property consultancy in Visakhapatnam & Andhra Pradesh. Specializing in office spaces, retail showrooms, warehouses & land for rent and lease across Vizag & Vijayawada.",
-  canonicalUrl = Astro.url.href
+  canonicalUrl: rawCanonicalUrl = Astro.url.href
 } = Astro.props;
+
+const strippedCanonical = rawCanonicalUrl.split('?')[0].split('#')[0];
+const canonicalUrl = strippedCanonical === 'https://nmbleasingsolutions.com/' || strippedCanonical === 'https://nmbleasingsolutions.com'
+  ? 'https://nmbleasingsolutions.com/'
+  : strippedCanonical.replace(/\/+$/, '');
 
 const PHONE = "+91 79896 97898";
 const PHONE_CLEAN = "+917989697898";
