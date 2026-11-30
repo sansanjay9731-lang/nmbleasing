@@ -490,6 +490,42 @@ export const PROPERTIES: Property[] = [
       'Power supply will be arranged by the landlord as per tenant requirement',
       'Direct blacktop road access suitable for logistics, stockyards, and commercial yards'
     ]
+  },
+  {
+    id: 'p-16',
+    slug: 'anandapuram-highway-800-sqyds-commercial-land-vizag',
+    listingCode: 'NMB-VZG-LND-16',
+    title: '800 Sq.Yds (7,200 Sq.Ft) Highway Commercial Land in Anandapuram',
+    dealType: 'both',
+    propertyType: 'land',
+    city: 'Visakhapatnam',
+    microLocation: 'Anandapuram (Highway)',
+    floor: 'Open Commercial Land',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 7200,
+    ratePerSqFt: 0,
+    approxTotalPerMonth: 0,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Bare Shell',
+    badge: '800 Sq.Yds | Highway',
+    imageUrl: '/images/properties/anandapuram-highway-7200-land/photo-1.jpg',
+    gallery: [
+      '/images/properties/anandapuram-highway-7200-land/photo-1.jpg',
+      '/images/properties/anandapuram-highway-7200-land/photo-2.jpg',
+      '/images/properties/anandapuram-highway-7200-land/photo-3.jpg',
+      '/images/properties/anandapuram-highway-7200-land/photo-4.jpg',
+      '/images/properties/anandapuram-highway-7200-land/photo-5.jpg'
+    ],
+    tags: ['800 Sq.Yds (7,200 Sq.Ft)', 'Boundary Wall', 'Gate Available', 'Highway'],
+    description: 'Leveled 800 sq.yds (7,200 sq.ft) commercial land plot on the Anandapuram Highway corridor in Visakhapatnam. Enclosed with a full boundary wall and entry gate, with power supply to be arranged as per tenant requirements. Ideal for commercial showrooms, automobile yards, EV charging stations, or highway retail.',
+    highlights: [
+      '800 sq.yds total plot area (7,200 sq.ft) along Anandapuram Highway, Visakhapatnam',
+      'Full perimeter boundary wall and entry gate already constructed',
+      'Power connection will be arranged by the landlord as per requirement',
+      'Cleared and leveled plot ready for immediate commercial land lease'
+    ]
   }
 ];
 
