@@ -385,6 +385,39 @@ export const PROPERTIES: Property[] = [
       '10 kVA power connection available (landlord will enhance by 5 kVA extra if required)',
       'Passenger lift available + washrooms will be constructed by the landlord'
     ]
+  },
+  {
+    id: 'p-13',
+    slug: 'siripuram-junction-3rd-floor-office-vizag',
+    listingCode: 'NMB-VZG-OFF-13',
+    title: '3,000 Sq.Ft 3rd Floor Corporate Office Space at Siripuram Junction',
+    dealType: 'both',
+    propertyType: 'office',
+    city: 'Visakhapatnam',
+    microLocation: 'Siripuram Junction',
+    floor: '3rd Floor',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 3000,
+    ratePerSqFt: 0,
+    approxTotalPerMonth: 0,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Furnished',
+    badge: 'Siripuram Junction',
+    imageUrl: '/images/properties/siripuram-jn-3rd-floor-office/photo-1.jpg',
+    gallery: [
+      '/images/properties/siripuram-jn-3rd-floor-office/photo-1.jpg',
+      '/images/properties/siripuram-jn-3rd-floor-office/photo-2.jpg'
+    ],
+    tags: ['3rd Floor', '2,500 Sq.Ft Carpet', '10 ft Ceiling', 'Siripuram Jn'],
+    description: 'Prime 3rd floor commercial office space at Siripuram Junction, Visakhapatnam offering 3,000 sq.ft built-up area (2,500 sq.ft carpet area). Features 10 ft ceiling height, 2x2 vitrified tile flooring, dedicated washrooms, and power supply expandable by the landlord if higher load is required.',
+    highlights: [
+      '3,000 sq.ft built-up area (2,500 sq.ft carpet) on the 3rd Floor at Siripuram Junction',
+      '10 ft ceiling height with 2x2 vitrified tile flooring',
+      'Dedicated washrooms available on the floor',
+      'Power connection available with landlord provision to enhance load on requirement'
+    ]
   }
 ];
 
