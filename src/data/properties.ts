@@ -418,6 +418,42 @@ export const PROPERTIES: Property[] = [
       'Dedicated washrooms available on the floor',
       'Power connection available with landlord provision to enhance load on requirement'
     ]
+  },
+  {
+    id: 'p-14',
+    slug: 'asilmetta-junction-4th-floor-plug-and-play-office-vizag',
+    listingCode: 'NMB-VZG-OFF-14',
+    title: '4,000 Sq.Ft Plug & Play Office Space at Asilmetta Junction',
+    dealType: 'both',
+    propertyType: 'office',
+    city: 'Visakhapatnam',
+    microLocation: 'Asilmetta Junction',
+    floor: '4th Floor',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 4000,
+    ratePerSqFt: 0,
+    approxTotalPerMonth: 0,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Plug & Play',
+    badge: 'Plug & Play',
+    imageUrl: '/images/properties/asilmetta-jn-4th-floor-office/photo-1.jpg',
+    gallery: [
+      '/images/properties/asilmetta-jn-4th-floor-office/photo-1.jpg',
+      '/images/properties/asilmetta-jn-4th-floor-office/photo-2.jpg',
+      '/images/properties/asilmetta-jn-4th-floor-office/photo-3.jpg',
+      '/images/properties/asilmetta-jn-4th-floor-office/photo-4.jpg',
+      '/images/properties/asilmetta-jn-4th-floor-office/photo-5.jpg'
+    ],
+    tags: ['4th Floor', 'Plug & Play', '3,500 Sq.Ft Carpet', 'Asilmetta Jn'],
+    description: 'Ready-to-occupy 4th floor plug-and-play office space at Asilmetta Junction, Visakhapatnam offering 4,000 sq.ft built-up area (3,500 sq.ft carpet area). Features 10 ft ceiling height, 2x2 vitrified tile flooring, installed workstations, dedicated washrooms, and power supply expandable by the landlord if higher load is required.',
+    highlights: [
+      '4,000 sq.ft built-up area (3,500 sq.ft carpet) on the 4th Floor at Asilmetta Junction',
+      'Plug-and-play configuration suitable for immediate IT, BPO, or corporate operations',
+      '10 ft ceiling height with 2x2 vitrified tile flooring and dedicated washrooms',
+      'Power supply available with landlord provision to enhance load on requirement'
+    ]
   }
 ];
 
