@@ -348,6 +348,43 @@ export const PROPERTIES: Property[] = [
       'Big vehicle access and movement along both front side and right side with multiple roller shutters',
       'North-facing building / East-facing premises with restroom facility available on site'
     ]
+  },
+  {
+    id: 'p-12',
+    slug: 'ramnagar-4th-floor-commercial-office-vizag',
+    listingCode: 'NMB-VZG-OFF-12',
+    title: '2,600 Sq.Ft Top Floor Commercial Office Space in Ramnagar',
+    dealType: 'both',
+    propertyType: 'office',
+    city: 'Visakhapatnam',
+    microLocation: 'Ramnagar',
+    floor: '4th Floor (Top)',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 2600,
+    ratePerSqFt: 70,
+    approxTotalPerMonth: 182000,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Bare Shell',
+    badge: '4th Floor + Lift',
+    mapsUrl: 'https://share.google/PoEfSMfvYpTctCN1P',
+    imageUrl: '/images/properties/ramnagar-4th-floor-office/photo-1.jpg',
+    gallery: [
+      '/images/properties/ramnagar-4th-floor-office/photo-1.jpg',
+      '/images/properties/ramnagar-4th-floor-office/photo-2.jpg',
+      '/images/properties/ramnagar-4th-floor-office/photo-3.jpg',
+      '/images/properties/ramnagar-4th-floor-office/photo-4.jpg',
+      '/images/properties/ramnagar-4th-floor-office/photo-5.jpg'
+    ],
+    tags: ['4th Floor (Top)', '2,100 Sq.Ft Carpet', '10-15 kVA Power', 'Lift Available'],
+    description: 'Bare-shell 4th floor (top floor) commercial office space in Ramnagar, Visakhapatnam offering 2,600 sq.ft built-up area (2,100 sq.ft carpet area) with 35 ft frontage and 60 ft depth at ₹70/sq.ft. Equipped with elevator access, 10 kVA power supply (expandable by an additional 5 kVA by landlord if required), and washrooms to be constructed by the landlord.',
+    highlights: [
+      '2,600 sq.ft built-up area (2,100 sq.ft carpet) on 4th Floor (Top) at ₹70/sq.ft (₹1,82,000/month)',
+      '35 ft frontage x 60 ft depth bare-shell layout ready for custom office fit-out',
+      '10 kVA power connection available (landlord will enhance by 5 kVA extra if required)',
+      'Passenger lift available + washrooms will be constructed by the landlord'
+    ]
   }
 ];
 
