@@ -271,6 +271,45 @@ export const PROPERTIES: Property[] = [
       '3-phase 10 KW power connection (expandable by landlord on requirement)',
       'Washroom constructed by landlord inside premises + stilt/cellar parking for cars and two-wheelers'
     ]
+  },
+  {
+    id: 'p-10',
+    slug: 'ground-floor-office-showroom-vizag',
+    listingCode: 'NMB-VZG-OFF-10',
+    title: 'Ground Floor Office & Showroom Space (32 ft Frontage)',
+    dealType: 'both',
+    propertyType: 'office',
+    city: 'Visakhapatnam',
+    microLocation: 'Main Road Commercial Frontage',
+    floor: 'Ground Floor',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 800,
+    ratePerSqFt: 100,
+    approxTotalPerMonth: 80000,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Warm Shell',
+    badge: 'Showroom / Office',
+    mapsUrl: 'https://share.google/00i966625OBwU08le',
+    imageUrl: '/images/properties/vizag-ground-floor-showroom-office/photo-1.jpg',
+    gallery: [
+      '/images/properties/vizag-ground-floor-showroom-office/photo-1.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-2.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-3.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-4.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-5.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-6.jpg',
+      '/images/properties/vizag-ground-floor-showroom-office/photo-7.jpg'
+    ],
+    tags: ['Ground Floor', '32 ft Frontage', 'Showroom / Office', '3-Phase Power'],
+    description: 'High-visibility ground floor commercial space suitable for both corporate office and retail showroom use in Visakhapatnam. Offers 800 sq.ft built-up area (608 sq.ft carpet area) with a wide 32 ft frontage and 19 ft depth, 10 ft ceiling height, 2x2 ivory vitrified tile flooring, adjacent washroom, and 3-phase power (expandable by landlord on requirement).',
+    highlights: [
+      '800 sq.ft built-up area (608 sq.ft carpet) on Ground Floor at ₹80,000/month',
+      'Wide 32 ft frontage x 19 ft depth, ideal for both office and retail showroom',
+      '10 ft ceiling height with 2x2 ivory vitrified tile flooring and track lighting provision',
+      '3-phase power supply (additional KW load provided by landlord if required) + washroom beside premises'
+    ]
   }
 ];
 
