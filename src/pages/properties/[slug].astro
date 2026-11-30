@@ -160,6 +160,19 @@ const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p
           <div class="text-xs text-slate-500 leading-relaxed pt-2">
             Power supply is pre-sanctioned with APCPDCL commercial tariffs. 100% full DG generator redundancy covers lighting, computer terminals, and air-conditioning compressors.
           </div>
+          {property.mapsUrl && (
+            <div class="pt-2">
+              <a
+                href={property.mapsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold text-xs px-4 py-2.5 rounded-xl border border-slate-700 transition-colors"
+              >
+                <span>View Property Pin on Google Maps</span>
+                <span>→</span>
+              </a>
+            </div>
+          )}
         </div>
 
         <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-4">

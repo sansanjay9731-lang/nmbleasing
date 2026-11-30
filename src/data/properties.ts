@@ -16,6 +16,7 @@ export interface Property {
   tags: string[];
   imageUrl: string;
   gallery?: string[];
+  mapsUrl?: string;
   description: string;
   highlights: string[];
   badge?: string;
@@ -228,6 +229,47 @@ export const PROPERTIES: Property[] = [
       'Dual-use suitability for corporate office or guest house',
       'Dedicated stilt-level parking and wide road frontage near NAD Junction',
       'Quick connectivity to Visakhapatnam Airport, NH-16, and Naval corridors'
+    ]
+  },
+  {
+    id: 'p-9',
+    slug: 'muralinagar-main-road-commercial-floors-vizag',
+    listingCode: 'NMB-MRN-RET-09',
+    floor: 'Upper Ground + 1st Floor',
+    verifiedDate: 'November 2026',
+    title: 'Main Road Commercial Space (Upper Ground + 1st Floor, 2,700 Sq.Ft)',
+    dealType: 'lease',
+    propertyType: 'retail',
+    city: 'Visakhapatnam',
+    microLocation: 'Main Road, Muralinagar',
+    areaSqFt: 2700,
+    ratePerSqFt: 74,
+    approxTotalPerMonth: 200000,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Warm Shell',
+    badge: 'Main Road Frontage',
+    mapsUrl: 'https://maps.app.goo.gl/sSh9q7geK95LGDBd6?g_st=ac',
+    imageUrl: '/images/properties/muralinagar-main-road-ug-first/photo-1.jpg',
+    gallery: [
+      '/images/properties/muralinagar-main-road-ug-first/photo-1.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-2.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-3.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-4.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-5.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-6.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-7.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-8.jpg',
+      '/images/properties/muralinagar-main-road-ug-first/photo-9.jpg'
+    ],
+    tags: ['Upper Ground + 1st Floor', '2,500 Sq.Ft Carpet', '10 KW 3-Phase', 'Stilt/Cellar Parking'],
+    description: 'Prime main-road commercial space spanning Upper Ground + 1st Floor (2,500 sq.ft carpet / 2,700 sq.ft built-up) in Muralinagar, Visakhapatnam. Features 10 ft ceiling height, 2x4 vitrified tile flooring, 10 KW 3-phase power (expandable by landlord), landlord-constructed washrooms, and stilt/cellar car and two-wheeler parking.',
+    highlights: [
+      'Total 2,700 sq.ft built-up area (2,500 sq.ft carpet) across Upper Ground + 1st Floor at ₹2,00,000/month',
+      '10 ft clear ceiling height with 2x4 vitrified tiles and elevator provision',
+      '3-phase 10 KW power connection (expandable by landlord on requirement)',
+      'Washroom constructed by landlord inside premises + stilt/cellar parking for cars and two-wheelers'
     ]
   }
 ];
