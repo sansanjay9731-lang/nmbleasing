@@ -454,6 +454,42 @@ export const PROPERTIES: Property[] = [
       '10 ft ceiling height with 2x2 vitrified tile flooring and dedicated washrooms',
       'Power supply available with landlord provision to enhance load on requirement'
     ]
+  },
+  {
+    id: 'p-15',
+    slug: 'anandapuram-dhorathota-road-1-5-acre-commercial-land-vizag',
+    listingCode: 'NMB-VZG-LND-15',
+    title: '1.5 Acres (72,000 Sq.Ft) Commercial & Industrial Land on Dhorathota Road, Anandapuram',
+    dealType: 'both',
+    propertyType: 'land',
+    city: 'Visakhapatnam',
+    microLocation: 'Anandapuram (Dhorathota Road)',
+    floor: 'Open Land Parcel',
+    verifiedDate: '2026-11-30',
+    areaSqFt: 72000,
+    ratePerSqFt: 0,
+    approxTotalPerMonth: 0,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Bare Shell',
+    badge: '1.5 Acres | Gated',
+    imageUrl: '/images/properties/anandapuram-dhorathota-land/photo-1.jpg',
+    gallery: [
+      '/images/properties/anandapuram-dhorathota-land/photo-1.jpg',
+      '/images/properties/anandapuram-dhorathota-land/photo-2.jpg',
+      '/images/properties/anandapuram-dhorathota-land/photo-3.jpg',
+      '/images/properties/anandapuram-dhorathota-land/photo-4.jpg',
+      '/images/properties/anandapuram-dhorathota-land/photo-5.jpg'
+    ],
+    tags: ['1.5 Acres (72,000 Sq.Ft)', 'Boundary Wall', 'Big Gate', 'Dhorathota Road'],
+    description: '1.5 acres (72,000 sq.ft) commercial and industrial land parcel on Dhorathota Road in Anandapuram, Visakhapatnam. Secured with a full perimeter boundary wall and wide main entry gate, with power connection to be arranged as per tenant requirements. Ideal for open yard storage, logistics fleet parking, stockyard, or built-to-suit warehousing.',
+    highlights: [
+      '1.5 acres total land area (72,000 sq.ft) on Dhorathota Road, Anandapuram',
+      'Full boundary wall and wide heavy-vehicle entry gate already in place',
+      'Power supply will be arranged by the landlord as per tenant requirement',
+      'Direct blacktop road access suitable for logistics, stockyards, and commercial yards'
+    ]
   }
 ];
 
