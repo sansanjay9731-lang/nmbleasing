@@ -15,6 +15,7 @@ export interface Property {
   furnishing: 'Furnished' | 'Warm Shell' | 'Bare Shell' | 'Plug & Play';
   tags: string[];
   imageUrl: string;
+  gallery?: string[];
   description: string;
   highlights: string[];
   badge?: string;
@@ -191,6 +192,43 @@ export const PROPERTIES: Property[] = [
     tags: ['200ft Highway Frontage', '1 Acre Corner Plot', 'Heavy Commercial Zoning', 'Build-to-Suit'],
     description: 'Prime one-acre commercial plot on the booming northern growth vector of Greater Visakhapatnam. Perfectly suited for automotive 3S dealerships, hospital campuses, logistics yards, or institutional campuses.',
     highlights: ['Unmatched frontage on golden quadrilateral highway', 'Clear freehold title with single ownership', 'Easy container truck ingress and egress', 'Long-term ground lease options available']
+  },
+  {
+    id: 'p-8',
+    slug: 'nad-stilt-g4-building-vizag',
+    listingCode: 'NMB-NAD-BLD-08',
+    floor: 'Stilt + 4 Floors (Entire Building)',
+    verifiedDate: 'November 2026',
+    title: 'Standalone Stilt + 4 Storied Commercial Building (12,000 Sq.Ft)',
+    dealType: 'lease',
+    propertyType: 'office',
+    city: 'Visakhapatnam',
+    microLocation: 'Near NAD Junction',
+    areaSqFt: 12000,
+    ratePerSqFt: 0,
+    approxTotalPerMonth: 0,
+    featured: true,
+    lockInPeriod: '36 Months (Negotiable)',
+    depositMonths: 6,
+    furnishing: 'Bare Shell',
+    badge: 'Entire Building',
+    imageUrl: '/images/properties/nad-stilt-g4-building/photo-1.jpeg',
+    gallery: [
+      '/images/properties/nad-stilt-g4-building/photo-1.jpeg',
+      '/images/properties/nad-stilt-g4-building/photo-2.jpeg',
+      '/images/properties/nad-stilt-g4-building/photo-3.jpeg',
+      '/images/properties/nad-stilt-g4-building/photo-4.jpeg',
+      '/images/properties/nad-stilt-g4-building/photo-5.jpeg',
+      '/images/properties/nad-stilt-g4-building/photo-6.jpeg'
+    ],
+    tags: ['Stilt + 4 Floors', '12,000 Sq.Ft Entire Building', 'Office or Guest House', 'Near NAD Junction'],
+    description: 'Standalone Stilt + 4 storied commercial building offering 12,000 sq.ft of full-building space near NAD Junction, Visakhapatnam. Suitable for corporate office headquarters or company guest house operations.',
+    highlights: [
+      'Entire Stilt + 4 storied standalone structure (12,000 sq.ft)',
+      'Dual-use suitability for corporate office or guest house',
+      'Dedicated stilt-level parking and wide road frontage near NAD Junction',
+      'Quick connectivity to Visakhapatnam Airport, NH-16, and Naval corridors'
+    ]
   }
 ];
 

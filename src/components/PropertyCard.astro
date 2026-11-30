@@ -9,9 +9,12 @@ const { property } = Astro.props;
 const isLease = property.dealType === 'lease';
 const isRent = property.dealType === 'rent';
 
+const isRealPhoto = property.imageUrl.startsWith('/images/properties/');
+const rateDisplay = property.ratePerSqFt > 0 ? `₹${property.ratePerSqFt}/sq.ft` : 'On Request';
+
 // Smart pre-filled WhatsApp message for high conversion
 const whatsappMessage = encodeURIComponent(
-  `Hello NMB Leasing Solutions, I am interested in Listing ID: ${property.listingCode || property.id} (${property.title} in ${property.microLocation}, ${property.city}).\nArea: ${property.areaSqFt} sq.ft | Rate: ₹${property.ratePerSqFt}/sq.ft.\nPlease share the floor plan, photos, and schedule a site visit.`
+  `Hello NMB Leasing Solutions, I am interested in Listing ID: ${property.listingCode || property.id} (${property.title} in ${property.microLocation}, ${property.city}).\nArea: ${property.areaSqFt} sq.ft | Rate: ${rateDisplay}.\nPlease share the floor plan, photos, and schedule a site visit.`
 );
 const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMessage}`;
 ---
@@ -84,9 +87,9 @@ const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMessage}`;
       </span>
     </div>
 
-    <!-- Honest Image Disclaimer (Audited Transparency) -->
+    <!-- Honest Image Label -->
     <div class="absolute bottom-1.5 left-3.5 z-10 text-[9px] text-slate-300/80 bg-black/60 px-2 py-0.5 rounded backdrop-blur border border-white/10">
-      Illustrative architectural visual · Detailed floor plans on request
+      {isRealPhoto ? 'Actual site photo · Floor plans on request' : 'Illustrative architectural visual · Detailed floor plans on request'}
     </div>
   </div>
 
@@ -118,11 +121,15 @@ const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMessage}`;
         </div>
         <div>
           <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Rate / Sq.Ft</span>
-          <span class="font-extrabold text-slate-900 text-sm">₹{property.ratePerSqFt} <span class="text-[11px] font-normal text-slate-500">/mo</span></span>
+          <span class="font-extrabold text-slate-900 text-sm">
+            {property.ratePerSqFt > 0 ? (<>₹{property.ratePerSqFt} <span class="text-[11px] font-normal text-slate-500">/mo</span></>) : 'On Request'}
+          </span>
         </div>
         <div>
           <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Estimated Rent</span>
-          <span class="font-black text-[#0b172a] text-sm">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k <span class="text-[11px] font-normal text-slate-500">/mo</span></span>
+          <span class="font-black text-[#0b172a] text-sm">
+            {property.approxTotalPerMonth > 0 ? (<>₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k <span class="text-[11px] font-normal text-slate-500">/mo</span></>) : 'On Request'}
+          </span>
         </div>
         <div>
           <span class="text-[10px] uppercase tracking-wider font-semibold text-slate-400 block">Deposit / Lock-In</span>

@@ -14,6 +14,8 @@ interface Props {
 }
 
 const { property } = Astro.props;
+const isRealPhoto = property.imageUrl.startsWith('/images/properties/');
+const rateMeta = property.ratePerSqFt > 0 ? `Rate: ₹${property.ratePerSqFt}/sq.ft.` : 'Lease rate on request.';
 
 const whatsappMessage = encodeURIComponent(
   `Hello NMB Leasing Solutions, I would like to schedule an in-person walkthrough for Listing ID: ${property.listingCode || property.id} (${property.title} in ${property.microLocation}, ${property.city}).\nPlease share the detailed dossier and agreement draft.`
@@ -25,7 +27,7 @@ const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p
 
 <Layout 
   title={`${property.title} in ${property.microLocation}, ${property.city} | NMB Leasing`}
-  description={`Verified ${property.furnishing} ${property.propertyType} space (${property.areaSqFt} sq.ft) for rent/lease in ${property.microLocation}, ${property.city}. Rate: ₹${property.ratePerSqFt}/sq.ft. Clear titles.`}
+  description={`${property.furnishing} ${property.propertyType} space (${property.areaSqFt.toLocaleString()} sq.ft) for rent/lease in ${property.microLocation}, ${property.city}. ${rateMeta}`}
 >
   <header class="bg-gradient-to-b from-[#030712] via-[#081426] to-[#0f2240] text-white pt-12 pb-16 px-4 sm:px-6 lg:px-8 border-b border-slate-800 relative">
     <div class="max-w-6xl mx-auto">
@@ -77,12 +79,12 @@ const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p
       </div>
       <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
         <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Monthly Rate</span>
-        <span class="text-xl sm:text-2xl font-black text-amber-600">₹{property.ratePerSqFt}</span>
-        <span class="text-xs text-slate-500 block">per sq.ft / mo</span>
+        <span class="text-xl sm:text-2xl font-black text-amber-600">{property.ratePerSqFt > 0 ? `₹${property.ratePerSqFt}` : 'On Request'}</span>
+        <span class="text-xs text-slate-500 block">{property.ratePerSqFt > 0 ? 'per sq.ft / mo' : 'direct quote'}</span>
       </div>
       <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
         <span class="text-[10.5px] uppercase font-bold text-slate-400 block mb-1">Estimated Outflow</span>
-        <span class="text-xl sm:text-2xl font-black text-slate-900">₹{(property.approxTotalPerMonth / 1000).toFixed(0)}k</span>
+        <span class="text-xl sm:text-2xl font-black text-slate-900">{property.approxTotalPerMonth > 0 ? `₹${(property.approxTotalPerMonth / 1000).toFixed(0)}k` : 'On Request'}</span>
         <span class="text-xs text-slate-500 block">monthly base rent</span>
       </div>
       <div class="p-4 bg-slate-50 rounded-2xl border border-slate-100">
@@ -92,7 +94,7 @@ const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p
       </div>
     </div>
 
-    <!-- Media Showcase with Visual Disclaimer -->
+    <!-- Media Showcase & Site Photo Gallery -->
     <div class="bg-white rounded-3xl overflow-hidden border border-slate-200 shadow-sm">
       <div class="relative h-80 sm:h-96 w-full bg-slate-950">
         <img 
@@ -102,11 +104,30 @@ const relatedProperties = PROPERTIES.filter((p) => p.slug !== property.slug && p
         />
         <div class="absolute bottom-3 left-4 right-4 bg-slate-950/80 backdrop-blur border border-white/10 text-slate-300 text-xs p-3 rounded-2xl flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2">
           <span>
-            <strong class="text-amber-400">Illustrative Architectural Visual:</strong> True spatial layout blueprints, structural drawings, and live video walkthroughs are shared upon verified mandate enquiry.
+            {isRealPhoto ? (
+              <><strong class="text-emerald-400">Actual Site Photos:</strong> Photographs taken on-site at {property.microLocation}, {property.city}. Detailed floor plans and walkthroughs available on request.</>
+            ) : (
+              <><strong class="text-amber-400">Illustrative Architectural Visual:</strong> True spatial layout blueprints, structural drawings, and live video walkthroughs are shared upon mandate enquiry.</>
+            )}
           </span>
-          <span class="text-[11px] text-slate-400 shrink-0 font-medium">Verified by Dwarakanagar Advisory Desk</span>
+          <span class="text-[11px] text-slate-400 shrink-0 font-medium">Dwarakanagar Advisory Desk</span>
         </div>
       </div>
+
+      {property.gallery && property.gallery.length > 1 && (
+        <div class="p-4 sm:p-6 bg-slate-50 border-t border-slate-200">
+          <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+            Site Photo Gallery ({property.gallery.length} Photos)
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3">
+            {property.gallery.map((imgUrl, idx) => (
+              <a href={imgUrl} target="_blank" rel="noopener noreferrer" class="block aspect-square rounded-xl overflow-hidden border border-slate-200 bg-slate-900 hover:ring-2 hover:ring-amber-400 transition-all">
+                <img src={imgUrl} alt={`${property.title} - Site photo ${idx + 1}`} class="w-full h-full object-cover" loading="lazy" />
+              </a>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
 
     <!-- Details Grid: Specs & Legal Checks -->
