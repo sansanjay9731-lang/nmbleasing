@@ -33,11 +33,11 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
       <!-- Main Headline with Metallic Gold Accents -->
       <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight max-w-5xl mx-auto leading-tight sm:leading-none mb-6">
         Verified Commercial Spaces for <br class="hidden sm:inline" />
-        <span class="text-gradient-gold">Rent & Long-Term Lease</span> in AP
+        <span class="text-gradient-gold">Rent & Long-Term Lease</span> in Visakhapatnam
       </h1>
 
       <p class="text-sm sm:text-lg text-slate-300 max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
-        Connecting startups, corporate enterprises, retail brands, and 3PL logistics with verified physical properties across Visakhapatnam, Vijayawada, and Andhra Pradesh.
+        Connecting startups, corporate enterprises, retail brands, and 3PL logistics with verified physical properties across Visakhapatnam's Dwarakanagar, Siripuram, Madhurawada, Rushikonda, and Gajuwaka corridors.
       </p>
 
       <!-- INSTANT WHATSAPP LEAD FUNNEL WIDGET (Zero Friction for Mobile & Desktop) -->
@@ -90,9 +90,9 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
               <option value="Siripuram VIP Boulevard">Siripuram, Vizag</option>
               <option value="MVP Colony Sector">MVP Colony, Vizag</option>
               <option value="Madhurawada IT Corridor">Madhurawada, Vizag</option>
-              <option value="Gajuwaka / Autonagar NH-16">Autonagar / Gajuwaka</option>
-              <option value="Vijayawada Benz Circle">Vijayawada Hub</option>
-              <option value="Any Prime AP Location">Any Prime Location</option>
+              <option value="Rushikonda & TCS Vizag Corridor">Rushikonda / TCS Corridor, Vizag</option>
+              <option value="Gajuwaka / Autonagar NH-16">Autonagar / Gajuwaka, Vizag</option>
+              <option value="Any Prime Visakhapatnam Location">Any Prime Vizag Location</option>
             </select>
           </div>
 
@@ -307,6 +307,15 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
         </a>
       </div>
 
+      <!-- Visakhapatnam Specialist Leasing Hubs Bar -->
+      <div class="flex flex-wrap gap-2.5 mb-8">
+        <a href="/commercial-spaces/office-space-for-lease" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-400 text-xs font-bold text-slate-800 shadow-xs transition-colors">Office Space in Vizag →</a>
+        <a href="/commercial-spaces/office-space-near-tcs-vizag" class="px-3.5 py-2 rounded-xl bg-amber-50 border border-amber-300 hover:border-amber-500 text-xs font-bold text-amber-900 shadow-xs transition-colors">Offices Near TCS Vizag →</a>
+        <a href="/commercial-spaces/retail-space-for-lease" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-400 text-xs font-bold text-slate-800 shadow-xs transition-colors">Retail &amp; Showrooms in Vizag →</a>
+        <a href="/commercial-spaces/warehouse-for-lease" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-400 text-xs font-bold text-slate-800 shadow-xs transition-colors">Warehouses on NH-16 Vizag →</a>
+        <a href="/commercial-spaces/commercial-building-for-lease" class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 hover:border-amber-400 text-xs font-bold text-slate-800 shadow-xs transition-colors">G+3/G+4 Buildings in Vizag →</a>
+      </div>
+
       <!-- Micro-Markets Grid with Images & Counts -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {VIZAG_LOCALITIES.map((loc) => (
@@ -340,31 +349,31 @@ const warehouseProperties = PROPERTIES.filter(p => p.propertyType === 'warehouse
           </a>
         ))}
 
-        <!-- Vijayawada Special Card -->
+        <!-- TCS Vizag & Rushikonda Special Card -->
         <a 
-          href="/properties?city=Vijayawada"
+          href="/commercial-spaces/office-space-near-tcs-vizag"
           class="group rounded-2xl overflow-hidden bg-[#0a172c] text-white border border-amber-500/30 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col"
         >
           <div class="h-36 overflow-hidden relative bg-slate-900">
             <img 
               src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" 
-              alt="Vijayawada Commercial" 
+              alt="TCS Vizag & Rushikonda IT Corridor" 
               loading="lazy" 
               class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/30 to-transparent"></div>
             <span class="absolute top-3 right-3 bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-1 rounded-full">
-              45+ Spaces
+              IT Corridor
             </span>
             <div class="absolute bottom-2.5 left-3 text-white">
-              <div class="text-sm font-bold">Vijayawada Hub</div>
+              <div class="text-sm font-bold">TCS Vizag &amp; Rushikonda</div>
             </div>
           </div>
           
           <div class="p-4 flex-grow flex flex-col justify-between">
-            <p class="text-xs text-slate-300 mb-3">Benz Circle, MG Road & Enikepadu Logistics Corridor</p>
+            <p class="text-xs text-slate-300 mb-3">Hill No. 2 IT SEZ &amp; Madhurawada Vendor Office Pods</p>
             <div class="text-[11px] font-bold text-amber-400 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-              <span>View Vijayawada Inventory →</span>
+              <span>View Offices Near TCS →</span>
             </div>
           </div>
         </a>

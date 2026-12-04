@@ -3,6 +3,9 @@ import Layout from '../../layouts/Layout.astro';
 import { COMMERCIAL_SPACES } from '../../data/commercialSpaces';
 
 const assetTypes = ['All', 'Office', 'Retail', 'Warehouse', 'Industrial', 'Building', 'Land'];
+const sortedSpaces = [...COMMERCIAL_SPACES].sort((a, b) =>
+  (a.cityName === 'Visakhapatnam' ? 0 : 1) - (b.cityName === 'Visakhapatnam' ? 0 : 1)
+);
 ---
 
 <Layout 
@@ -51,7 +54,7 @@ const assetTypes = ['All', 'Office', 'Retail', 'Warehouse', 'Industrial', 'Build
 
     <!-- 115 Spaces Grid -->
     <div id="spaces-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
-      {COMMERCIAL_SPACES.map((space) => (
+      {sortedSpaces.map((space) => (
         <article 
           class="space-card bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between"
           data-type={space.assetType}

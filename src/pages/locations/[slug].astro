@@ -21,10 +21,15 @@ const whatsappMsg = encodeURIComponent(
 );
 const whatsappUrl = `https://wa.me/917989697898?text=${whatsappMsg}`;
 
-// Related nearby locations
-const nearbyLocations = LOCATIONS
-  .filter((l) => l.slug !== loc.slug && (l.city === loc.city || l.zone === loc.zone))
-  .slice(0, 4);
+// Related nearby locations (geo-fenced strictly to Visakhapatnam for Vizag pages)
+const nearbyLocations = loc.city === 'Visakhapatnam'
+  ? LOCATIONS
+      .filter((l) => l.slug !== loc.slug && l.city === 'Visakhapatnam')
+      .sort((a, b) => (a.zone === loc.zone ? 0 : 1) - (b.zone === loc.zone ? 0 : 1))
+      .slice(0, 4)
+  : LOCATIONS
+      .filter((l) => l.slug !== loc.slug && (l.city === loc.city || l.zone === loc.zone))
+      .slice(0, 4);
 ---
 
 <Layout 

@@ -94,9 +94,9 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     "slug": "tcs-infosys-expansion-madhurawada-rushikonda-office-space-demand",
-    "title": "TCS Visakhapatnam: Campus Locations, Address Guide & Office Spaces for Rent Near TCS Vizag",
-    "metaTitle": "TCS Visakhapatnam: Campus Location, Address & Office Space Near TCS Vizag",
-    "metaDescription": "Exact address, campus locations, and guide to TCS Visakhapatnam (Rushikonda Hill No. 2 & Madhurawada). Find verified commercial office space for rent near TCS Vizag.",
+    "title": "TCS Vizag Location & Address: Commercial Office Space Nearby",
+    "metaTitle": "TCS Vizag Location & Address: Commercial Office Space Nearby | NMB Leasing",
+    "metaDescription": "Verified TCS Vizag location & office address (Rushikonda Hill No. 2 & Madhurawada 30-acre campus). Looking for commercial office space near TCS Vizag? View bare-shell & plug-and-play offices.",
     "category": "Megaprojects & Tech Influx",
     "date": "2026-02-20",
     "readTime": "7 min read",
